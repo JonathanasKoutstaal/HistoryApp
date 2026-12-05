@@ -1,0 +1,58 @@
+# Castles of Japan — project guide for Claude Code
+
+An installable web app (PWA) that shows the **100 Fine Castles of Japan** (日本100名城) on a map, with each
+castle's history: construction and builders, sieges and battles, lords and clans, architecture, photos and
+visiting info, plus a chronological list of sieges and battles. The main target is an Android phone; the app is
+hosted on GitHub Pages.
+
+## Stack
+
+- React 19 + TypeScript (strict) + Vite
+- Leaflet for the map (added in the map step)
+- Vitest + Testing Library for unit/component tests; Playwright for end-to-end tests (added later)
+- ESLint (flat config) + Prettier
+- GitHub Actions CI (`.github/workflows/ci.yml`)
+- Node version: see `.nvmrc`
+
+## Commands
+
+| Command          | What it does                                          |
+| ---------------- | ----------------------------------------------------- |
+| `npm run dev`    | Start the dev server                                  |
+| `npm run build`  | Type-check and build to `dist/`                       |
+| `npm run check`  | Format check + lint + type-check + tests (same as CI) |
+| `npm run format` | Auto-format all files with Prettier                   |
+| `npm test`       | Run unit tests once (`npm run test:watch` to watch)   |
+
+Run `npm run check` before every commit; CI runs the same checks and must pass.
+
+## Layout
+
+```
+src/
+  main.tsx        entry point
+  App.tsx         root component
+  index.css       global styles and design tokens (CSS custom properties)
+  test/setup.ts   Vitest setup (jest-dom matchers)
+```
+
+Tests live next to the code they test as `*.test.ts(x)`.
+
+## Conventions
+
+- **Workflow:** one plan step = one branch = one pull request. Branch names: `feat/…`, `fix/…`, `chore/…`,
+  `data/…`. Never commit directly to `main`.
+- **Commits:** Conventional Commits style (`feat: add castle detail screen`).
+- **Code:** functional React components with named exports; no `any`; keep components small and typed.
+- **Styling:** plain CSS with the custom properties in `index.css`; mobile-first.
+- **Accessibility:** semantic HTML, labelled controls, sufficient contrast, usable with one thumb.
+
+## Historical data rules
+
+Accuracy matters more than volume.
+
+- Every castle record lists its sources (Wikipedia/Wikidata, official castle or municipal sites, books).
+- Never invent dates, names or events. When sources disagree or a date is approximate, say so in the data
+  (for example `circa`, or a note) instead of picking one silently.
+- Photos come from Wikimedia Commons and must store author, licence and source URL for attribution.
+- Visiting info (fees, hours, access) goes out of date: store a `lastChecked` date with it.
