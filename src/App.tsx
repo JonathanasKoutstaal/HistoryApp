@@ -1,18 +1,22 @@
-import { castles } from './data/castles.ts';
-
-const withHistory = castles.filter((castle) => castle.content).length;
+import { useCallback, useState } from 'react';
+import { CastleSheet } from './components/CastleSheet.tsx';
+import { Header } from './components/Header.tsx';
+import { castles, getCastle } from './data/castles.ts';
+import type { CastleId } from './data/schema.ts';
+import { CastleMap } from './map/CastleMap.tsx';
 
 export function App() {
+  const [selectedId, setSelectedId] = useState<CastleId>();
+  const selected = selectedId === undefined ? undefined : getCastle(selectedId);
+  const closeSheet = useCallback(() => setSelectedId(undefined), []);
+
   return (
-    <main className="app">
-      <h1 className="app__title">Castles of Japan</h1>
-      <p className="app__subtitle" lang="ja">
-        日本100名城
-      </p>
-      <p className="app__note">
-        {castles.length} castles loaded, {withHistory} with history so far. The map arrives in the
-        next step.
-      </p>
-    </main>
+    <div className="app">
+      <Header />
+      <main className="app__main">
+        <CastleMap castles={castles} selectedId={selectedId} onSelect={setSelectedId} />
+        {selected && <CastleSheet castle={selected} onClose={closeSheet} />}
+      </main>
+    </div>
   );
 }
