@@ -1,0 +1,717 @@
+[
+  {
+    "id": "001-nemuro-peninsula-chashi",
+    "number": 1,
+    "name": "Nemuro Peninsula Chashi Sites",
+    "nameJa": "根室半島チャシ跡群",
+    "prefecture": "Hokkaido"
+  },
+  {
+    "id": "002-goryokaku",
+    "number": 2,
+    "name": "Goryōkaku",
+    "nameJa": "五稜郭",
+    "prefecture": "Hokkaido"
+  },
+  {
+    "id": "003-matsumae",
+    "number": 3,
+    "name": "Matsumae Castle",
+    "nameJa": "松前城",
+    "prefecture": "Hokkaido"
+  },
+  {
+    "id": "004-hirosaki",
+    "number": 4,
+    "name": "Hirosaki Castle",
+    "nameJa": "弘前城",
+    "prefecture": "Aomori"
+  },
+  {
+    "id": "005-ne",
+    "number": 5,
+    "name": "Ne Castle",
+    "nameJa": "根城",
+    "prefecture": "Aomori"
+  },
+  {
+    "id": "006-morioka",
+    "number": 6,
+    "name": "Morioka Castle",
+    "nameJa": "盛岡城",
+    "prefecture": "Iwate"
+  },
+  {
+    "id": "007-taga",
+    "number": 7,
+    "name": "Taga Castle",
+    "nameJa": "多賀城",
+    "alternativeNames": ["Taga Fort"],
+    "prefecture": "Miyagi"
+  },
+  {
+    "id": "008-sendai",
+    "number": 8,
+    "name": "Sendai Castle",
+    "nameJa": "仙台城",
+    "alternativeNames": ["Aoba Castle"],
+    "prefecture": "Miyagi"
+  },
+  {
+    "id": "009-kubota",
+    "number": 9,
+    "name": "Kubota Castle",
+    "nameJa": "久保田城",
+    "prefecture": "Akita"
+  },
+  {
+    "id": "010-yamagata",
+    "number": 10,
+    "name": "Yamagata Castle",
+    "nameJa": "山形城",
+    "prefecture": "Yamagata"
+  },
+  {
+    "id": "011-nihonmatsu",
+    "number": 11,
+    "name": "Nihonmatsu Castle",
+    "nameJa": "二本松城",
+    "prefecture": "Fukushima"
+  },
+  {
+    "id": "012-aizu-wakamatsu",
+    "number": 12,
+    "name": "Aizu-Wakamatsu Castle",
+    "nameJa": "会津若松城",
+    "alternativeNames": ["Tsuruga Castle", "鶴ヶ城"],
+    "prefecture": "Fukushima"
+  },
+  {
+    "id": "013-shirakawa-komine",
+    "number": 13,
+    "name": "Shirakawa Komine Castle",
+    "nameJa": "白河小峰城",
+    "alternativeNames": ["Komine Castle"],
+    "prefecture": "Fukushima"
+  },
+  {
+    "id": "014-mito",
+    "number": 14,
+    "name": "Mito Castle",
+    "nameJa": "水戸城",
+    "prefecture": "Ibaraki"
+  },
+  {
+    "id": "015-ashikaga-clan-residence",
+    "number": 15,
+    "name": "Ashikaga Clan Residence",
+    "nameJa": "足利氏館",
+    "alternativeNames": ["Banna-ji", "鑁阿寺"],
+    "prefecture": "Tochigi"
+  },
+  {
+    "id": "016-minowa",
+    "number": 16,
+    "name": "Minowa Castle",
+    "nameJa": "箕輪城",
+    "prefecture": "Gunma"
+  },
+  {
+    "id": "017-kanayama",
+    "number": 17,
+    "name": "Kanayama Castle",
+    "nameJa": "新田金山城",
+    "alternativeNames": ["Nitta Kanayama Castle"],
+    "prefecture": "Gunma"
+  },
+  {
+    "id": "018-hachigata",
+    "number": 18,
+    "name": "Hachigata Castle",
+    "nameJa": "鉢形城",
+    "prefecture": "Saitama"
+  },
+  {
+    "id": "019-kawagoe",
+    "number": 19,
+    "name": "Kawagoe Castle",
+    "nameJa": "川越城",
+    "prefecture": "Saitama"
+  },
+  {
+    "id": "020-sakura",
+    "number": 20,
+    "name": "Sakura Castle",
+    "nameJa": "佐倉城",
+    "prefecture": "Chiba"
+  },
+  {
+    "id": "021-edo",
+    "number": 21,
+    "name": "Edo Castle",
+    "nameJa": "江戸城",
+    "prefecture": "Tokyo"
+  },
+  {
+    "id": "022-hachioji",
+    "number": 22,
+    "name": "Hachiōji Castle",
+    "nameJa": "八王子城",
+    "prefecture": "Tokyo"
+  },
+  {
+    "id": "023-odawara",
+    "number": 23,
+    "name": "Odawara Castle",
+    "nameJa": "小田原城",
+    "prefecture": "Kanagawa"
+  },
+  {
+    "id": "024-takeda-clan-residence",
+    "number": 24,
+    "name": "Takeda Clan Residence",
+    "nameJa": "武田氏館",
+    "alternativeNames": ["Tsutsujigasaki Castle", "躑躅ヶ崎館"],
+    "prefecture": "Yamanashi"
+  },
+  {
+    "id": "025-kofu",
+    "number": 25,
+    "name": "Kōfu Castle",
+    "nameJa": "甲府城",
+    "prefecture": "Yamanashi"
+  },
+  {
+    "id": "026-matsushiro",
+    "number": 26,
+    "name": "Matsushiro Castle",
+    "nameJa": "松代城",
+    "prefecture": "Nagano"
+  },
+  {
+    "id": "027-ueda",
+    "number": 27,
+    "name": "Ueda Castle",
+    "nameJa": "上田城",
+    "prefecture": "Nagano"
+  },
+  {
+    "id": "028-komoro",
+    "number": 28,
+    "name": "Komoro Castle",
+    "nameJa": "小諸城",
+    "prefecture": "Nagano"
+  },
+  {
+    "id": "029-matsumoto",
+    "number": 29,
+    "name": "Matsumoto Castle",
+    "nameJa": "松本城",
+    "prefecture": "Nagano"
+  },
+  {
+    "id": "030-takato",
+    "number": 30,
+    "name": "Takatō Castle",
+    "nameJa": "高遠城",
+    "prefecture": "Nagano"
+  },
+  {
+    "id": "031-shibata",
+    "number": 31,
+    "name": "Shibata Castle",
+    "nameJa": "新発田城",
+    "prefecture": "Niigata"
+  },
+  {
+    "id": "032-kasugayama",
+    "number": 32,
+    "name": "Kasugayama Castle",
+    "nameJa": "春日山城",
+    "prefecture": "Niigata"
+  },
+  {
+    "id": "033-takaoka",
+    "number": 33,
+    "name": "Takaoka Castle",
+    "nameJa": "高岡城",
+    "prefecture": "Toyama"
+  },
+  {
+    "id": "034-nanao",
+    "number": 34,
+    "name": "Nanao Castle",
+    "nameJa": "七尾城",
+    "prefecture": "Ishikawa"
+  },
+  {
+    "id": "035-kanazawa",
+    "number": 35,
+    "name": "Kanazawa Castle",
+    "nameJa": "金沢城",
+    "prefecture": "Ishikawa"
+  },
+  {
+    "id": "036-maruoka",
+    "number": 36,
+    "name": "Maruoka Castle",
+    "nameJa": "丸岡城",
+    "prefecture": "Fukui"
+  },
+  {
+    "id": "037-ichijodani",
+    "number": 37,
+    "name": "Ichijōdani Castle",
+    "nameJa": "一乗谷城",
+    "prefecture": "Fukui"
+  },
+  {
+    "id": "038-iwamura",
+    "number": 38,
+    "name": "Iwamura Castle",
+    "nameJa": "岩村城",
+    "prefecture": "Gifu"
+  },
+  {
+    "id": "039-gifu",
+    "number": 39,
+    "name": "Gifu Castle",
+    "nameJa": "岐阜城",
+    "prefecture": "Gifu"
+  },
+  {
+    "id": "040-yamanaka",
+    "number": 40,
+    "name": "Yamanaka Castle",
+    "nameJa": "山中城",
+    "prefecture": "Shizuoka"
+  },
+  {
+    "id": "041-sunpu",
+    "number": 41,
+    "name": "Sunpu Castle",
+    "nameJa": "駿府城",
+    "prefecture": "Shizuoka"
+  },
+  {
+    "id": "042-kakegawa",
+    "number": 42,
+    "name": "Kakegawa Castle",
+    "nameJa": "掛川城",
+    "prefecture": "Shizuoka"
+  },
+  {
+    "id": "043-inuyama",
+    "number": 43,
+    "name": "Inuyama Castle",
+    "nameJa": "犬山城",
+    "prefecture": "Aichi"
+  },
+  {
+    "id": "044-nagoya",
+    "number": 44,
+    "name": "Nagoya Castle",
+    "nameJa": "名古屋城",
+    "prefecture": "Aichi"
+  },
+  {
+    "id": "045-okazaki",
+    "number": 45,
+    "name": "Okazaki Castle",
+    "nameJa": "岡崎城",
+    "prefecture": "Aichi"
+  },
+  {
+    "id": "046-nagashino",
+    "number": 46,
+    "name": "Nagashino Castle",
+    "nameJa": "長篠城",
+    "prefecture": "Aichi"
+  },
+  {
+    "id": "047-iga-ueno",
+    "number": 47,
+    "name": "Iga Ueno Castle",
+    "nameJa": "伊賀上野城",
+    "prefecture": "Mie"
+  },
+  {
+    "id": "048-matsusaka",
+    "number": 48,
+    "name": "Matsusaka Castle",
+    "nameJa": "松阪城",
+    "prefecture": "Mie"
+  },
+  {
+    "id": "049-odani",
+    "number": 49,
+    "name": "Odani Castle",
+    "nameJa": "小谷城",
+    "prefecture": "Shiga"
+  },
+  {
+    "id": "050-hikone",
+    "number": 50,
+    "name": "Hikone Castle",
+    "nameJa": "彦根城",
+    "prefecture": "Shiga"
+  },
+  {
+    "id": "051-azuchi",
+    "number": 51,
+    "name": "Azuchi Castle",
+    "nameJa": "安土城",
+    "prefecture": "Shiga"
+  },
+  {
+    "id": "052-kannonji",
+    "number": 52,
+    "name": "Kannonji Castle",
+    "nameJa": "観音寺城",
+    "prefecture": "Shiga"
+  },
+  {
+    "id": "053-nijo",
+    "number": 53,
+    "name": "Nijō Castle",
+    "nameJa": "二条城",
+    "prefecture": "Kyoto"
+  },
+  {
+    "id": "054-osaka",
+    "number": 54,
+    "name": "Osaka Castle",
+    "nameJa": "大坂城",
+    "alternativeNames": ["大阪城"],
+    "prefecture": "Osaka"
+  },
+  {
+    "id": "055-chihaya",
+    "number": 55,
+    "name": "Chihaya Castle",
+    "nameJa": "千早城",
+    "prefecture": "Osaka"
+  },
+  {
+    "id": "056-takeda",
+    "number": 56,
+    "name": "Takeda Castle",
+    "nameJa": "竹田城",
+    "prefecture": "Hyōgo"
+  },
+  {
+    "id": "057-sasayama",
+    "number": 57,
+    "name": "Sasayama Castle",
+    "nameJa": "篠山城",
+    "prefecture": "Hyōgo"
+  },
+  {
+    "id": "058-akashi",
+    "number": 58,
+    "name": "Akashi Castle",
+    "nameJa": "明石城",
+    "prefecture": "Hyōgo"
+  },
+  {
+    "id": "059-himeji",
+    "number": 59,
+    "name": "Himeji Castle",
+    "nameJa": "姫路城",
+    "alternativeNames": ["White Heron Castle", "白鷺城"],
+    "prefecture": "Hyōgo"
+  },
+  {
+    "id": "060-ako",
+    "number": 60,
+    "name": "Akō Castle",
+    "nameJa": "赤穂城",
+    "prefecture": "Hyōgo"
+  },
+  {
+    "id": "061-takatori",
+    "number": 61,
+    "name": "Takatori Castle",
+    "nameJa": "高取城",
+    "prefecture": "Nara"
+  },
+  {
+    "id": "062-wakayama",
+    "number": 62,
+    "name": "Wakayama Castle",
+    "nameJa": "和歌山城",
+    "prefecture": "Wakayama"
+  },
+  {
+    "id": "063-tottori",
+    "number": 63,
+    "name": "Tottori Castle",
+    "nameJa": "鳥取城",
+    "prefecture": "Tottori"
+  },
+  {
+    "id": "064-matsue",
+    "number": 64,
+    "name": "Matsue Castle",
+    "nameJa": "松江城",
+    "prefecture": "Shimane"
+  },
+  {
+    "id": "065-gassan-toda",
+    "number": 65,
+    "name": "Gassan-Toda Castle",
+    "nameJa": "月山富田城",
+    "alternativeNames": ["Gassantoda Castle"],
+    "prefecture": "Shimane"
+  },
+  {
+    "id": "066-tsuwano",
+    "number": 66,
+    "name": "Tsuwano Castle",
+    "nameJa": "津和野城",
+    "prefecture": "Shimane"
+  },
+  {
+    "id": "067-tsuyama",
+    "number": 67,
+    "name": "Tsuyama Castle",
+    "nameJa": "津山城",
+    "prefecture": "Okayama"
+  },
+  {
+    "id": "068-bitchu-matsuyama",
+    "number": 68,
+    "name": "Bitchū Matsuyama Castle",
+    "nameJa": "備中松山城",
+    "prefecture": "Okayama"
+  },
+  {
+    "id": "069-kinojo",
+    "number": 69,
+    "name": "Kinojō",
+    "nameJa": "鬼ノ城",
+    "alternativeNames": ["Ki Castle"],
+    "prefecture": "Okayama"
+  },
+  {
+    "id": "070-okayama",
+    "number": 70,
+    "name": "Okayama Castle",
+    "nameJa": "岡山城",
+    "prefecture": "Okayama"
+  },
+  {
+    "id": "071-fukuyama",
+    "number": 71,
+    "name": "Fukuyama Castle",
+    "nameJa": "福山城",
+    "prefecture": "Hiroshima"
+  },
+  {
+    "id": "072-yoshida-koriyama",
+    "number": 72,
+    "name": "Yoshida-Kōriyama Castle",
+    "nameJa": "郡山城",
+    "alternativeNames": ["吉田郡山城"],
+    "prefecture": "Hiroshima"
+  },
+  {
+    "id": "073-hiroshima",
+    "number": 73,
+    "name": "Hiroshima Castle",
+    "nameJa": "広島城",
+    "prefecture": "Hiroshima"
+  },
+  {
+    "id": "074-iwakuni",
+    "number": 74,
+    "name": "Iwakuni Castle",
+    "nameJa": "岩国城",
+    "prefecture": "Yamaguchi"
+  },
+  {
+    "id": "075-hagi",
+    "number": 75,
+    "name": "Hagi Castle",
+    "nameJa": "萩城",
+    "prefecture": "Yamaguchi"
+  },
+  {
+    "id": "076-tokushima",
+    "number": 76,
+    "name": "Tokushima Castle",
+    "nameJa": "徳島城",
+    "prefecture": "Tokushima"
+  },
+  {
+    "id": "077-takamatsu",
+    "number": 77,
+    "name": "Takamatsu Castle",
+    "nameJa": "高松城",
+    "prefecture": "Kagawa"
+  },
+  {
+    "id": "078-marugame",
+    "number": 78,
+    "name": "Marugame Castle",
+    "nameJa": "丸亀城",
+    "prefecture": "Kagawa"
+  },
+  {
+    "id": "079-imabari",
+    "number": 79,
+    "name": "Imabari Castle",
+    "nameJa": "今治城",
+    "prefecture": "Ehime"
+  },
+  {
+    "id": "080-yuzuki",
+    "number": 80,
+    "name": "Yuzuki Castle",
+    "nameJa": "湯築城",
+    "prefecture": "Ehime"
+  },
+  {
+    "id": "081-iyo-matsuyama",
+    "number": 81,
+    "name": "Matsuyama Castle (Iyo)",
+    "nameJa": "松山城",
+    "prefecture": "Ehime"
+  },
+  {
+    "id": "082-ozu",
+    "number": 82,
+    "name": "Ōzu Castle",
+    "nameJa": "大洲城",
+    "prefecture": "Ehime"
+  },
+  {
+    "id": "083-uwajima",
+    "number": 83,
+    "name": "Uwajima Castle",
+    "nameJa": "宇和島城",
+    "prefecture": "Ehime"
+  },
+  {
+    "id": "084-kochi",
+    "number": 84,
+    "name": "Kōchi Castle",
+    "nameJa": "高知城",
+    "prefecture": "Kōchi"
+  },
+  {
+    "id": "085-fukuoka",
+    "number": 85,
+    "name": "Fukuoka Castle",
+    "nameJa": "福岡城",
+    "prefecture": "Fukuoka"
+  },
+  {
+    "id": "086-ono",
+    "number": 86,
+    "name": "Ōno Castle",
+    "nameJa": "大野城",
+    "prefecture": "Fukuoka"
+  },
+  {
+    "id": "087-hizen-nagoya",
+    "number": 87,
+    "name": "Nagoya Castle (Hizen)",
+    "nameJa": "名護屋城",
+    "prefecture": "Saga"
+  },
+  {
+    "id": "088-yoshinogari",
+    "number": 88,
+    "name": "Yoshinogari Site",
+    "nameJa": "吉野ヶ里",
+    "alternativeNames": ["吉野ヶ里遺跡"],
+    "prefecture": "Saga"
+  },
+  {
+    "id": "089-saga",
+    "number": 89,
+    "name": "Saga Castle",
+    "nameJa": "佐賀城",
+    "prefecture": "Saga"
+  },
+  {
+    "id": "090-hirado",
+    "number": 90,
+    "name": "Hirado Castle",
+    "nameJa": "平戸城",
+    "prefecture": "Nagasaki"
+  },
+  {
+    "id": "091-shimabara",
+    "number": 91,
+    "name": "Shimabara Castle",
+    "nameJa": "島原城",
+    "prefecture": "Nagasaki"
+  },
+  {
+    "id": "092-kumamoto",
+    "number": 92,
+    "name": "Kumamoto Castle",
+    "nameJa": "熊本城",
+    "prefecture": "Kumamoto"
+  },
+  {
+    "id": "093-hitoyoshi",
+    "number": 93,
+    "name": "Hitoyoshi Castle",
+    "nameJa": "人吉城",
+    "prefecture": "Kumamoto"
+  },
+  {
+    "id": "094-oita-funai",
+    "number": 94,
+    "name": "Ōita Funai Castle",
+    "nameJa": "大分府内城",
+    "alternativeNames": ["Funai Castle"],
+    "prefecture": "Ōita"
+  },
+  {
+    "id": "095-oka",
+    "number": 95,
+    "name": "Oka Castle",
+    "nameJa": "岡城",
+    "prefecture": "Ōita"
+  },
+  {
+    "id": "096-obi",
+    "number": 96,
+    "name": "Obi Castle",
+    "nameJa": "飫肥城",
+    "prefecture": "Miyazaki"
+  },
+  {
+    "id": "097-kagoshima",
+    "number": 97,
+    "name": "Kagoshima Castle",
+    "nameJa": "鹿児島城",
+    "alternativeNames": ["Tsurumaru Castle", "鶴丸城"],
+    "prefecture": "Kagoshima"
+  },
+  {
+    "id": "098-nakijin",
+    "number": 98,
+    "name": "Nakijin Castle",
+    "nameJa": "今帰仁城",
+    "prefecture": "Okinawa"
+  },
+  {
+    "id": "099-nakagusuku",
+    "number": 99,
+    "name": "Nakagusuku Castle",
+    "nameJa": "中城城",
+    "prefecture": "Okinawa"
+  },
+  {
+    "id": "100-shuri",
+    "number": 100,
+    "name": "Shuri Castle",
+    "nameJa": "首里城",
+    "prefecture": "Okinawa"
+  }
+]

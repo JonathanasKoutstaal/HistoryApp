@@ -1,0 +1,38 @@
+[
+  {
+    "id": "023-odawara",
+    "wikidataId": "Q1013437",
+    "location": { "lat": 35.250833, "lng": 139.153611 },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/1280px-Odawara-jo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odawara-jo.jpg",
+      "author": "Akonnchiroll",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+  },
+  {
+    "id": "059-himeji",
+    "wikidataId": "Q188754",
+    "location": { "lat": 34.839444, "lng": 134.693611 },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Himeji_Castle%2C_Hy%C5%8Dgo_Prefecture%3B_August_2018_%2804%29.jpg/1280px-Himeji_Castle%2C_Hy%C5%8Dgo_Prefecture%3B_August_2018_%2804%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himeji_Castle,_Hy%C5%8Dgo_Prefecture;_August_2018_(04).jpg",
+      "author": "_steffen",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  {
+    "id": "092-kumamoto",
+    "wikidataId": "Q613355",
+    "location": { "lat": 32.806064, "lng": 130.705972 },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Kumamotojo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumamotojo.jpg",
+      "author": "Birdman at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  }
+]

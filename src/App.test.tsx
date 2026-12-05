@@ -7,4 +7,9 @@ describe('App', () => {
     render(<App />);
     expect(screen.getByRole('heading', { name: 'Castles of Japan' })).toBeInTheDocument();
   });
+
+  it('loads all 100 castles', () => {
+    render(<App />);
+    expect(screen.getByText(/100 castles loaded/)).toBeInTheDocument();
+  });
 });

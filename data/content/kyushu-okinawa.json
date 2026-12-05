@@ -1,0 +1,208 @@
+[
+  {
+    "id": "092-kumamoto",
+    "nicknames": [{ "ja": "銀杏城", "en": "Ginkgo Castle (Ginnan-jō)" }],
+    "summary": "Built by Katō Kiyomasa around 1600, Kumamoto is famous for its steep, curving musha-gaeshi stone walls. In 1877 its government garrison held out against Saigō Takamori's Satsuma army, although the keep and palace had burned at the start of the siege. The keep, rebuilt in concrete in 1960, was badly damaged in the 2016 Kumamoto earthquakes and reopened in 2021; full repair of the castle is expected to take until 2052.",
+    "founded": {
+      "date": { "year": 1469, "circa": true },
+      "by": "Ideta Hidenobu",
+      "note": "Japanese Wikipedia dates Ideta's first castle (Chiba Castle) to the Bunmei era, 1469–1487; English Wikipedia gives 1467."
+    },
+    "designations": ["important-cultural-property", "special-historic-site"],
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "concrete-reconstruction",
+        "heightMetres": 30.3,
+        "note": "The original keep, completed around 1600, had five roofs, six floors and a basement. It burned in 1877."
+      },
+      "features": [
+        "Musha-gaeshi stone walls that curve outwards near the top, making them very hard to climb",
+        "Stone walls covering about 79,000 m²",
+        "13 surviving structures designated Important Cultural Properties",
+        "Kiyomasa's castle had 49 turrets, 18 turret gates and 29 smaller gates",
+        "Honmaru Goten palace, reconstructed in 2008"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Ideta clan",
+        "nameJa": "出田氏",
+        "from": { "year": 1469, "circa": true },
+        "to": { "year": 1496 }
+      },
+      {
+        "name": "Kanokogi clan",
+        "nameJa": "鹿子木氏",
+        "from": { "year": 1496 },
+        "to": { "year": 1550 }
+      },
+      {
+        "name": "Jō clan",
+        "nameJa": "城氏",
+        "from": { "year": 1550 },
+        "to": { "year": 1587 }
+      },
+      {
+        "name": "Sassa clan",
+        "nameJa": "佐々氏",
+        "from": { "year": 1587 },
+        "to": { "year": 1588 },
+        "notableLords": ["Sassa Narimasa"]
+      },
+      {
+        "name": "Katō clan",
+        "nameJa": "加藤氏",
+        "from": { "year": 1588 },
+        "to": { "year": 1632 },
+        "notableLords": ["Katō Kiyomasa", "Katō Tadahiro"]
+      },
+      {
+        "name": "Hosokawa clan",
+        "nameJa": "細川氏",
+        "from": { "year": 1632 },
+        "to": { "year": 1871 },
+        "notableLords": ["Hosokawa Tadatoshi"]
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1469, "circa": true },
+        "type": "construction",
+        "title": "Chiba Castle",
+        "description": "Ideta Hidenobu builds the first castle on the site, known as Chiba Castle."
+      },
+      {
+        "date": { "year": 1496 },
+        "type": "construction",
+        "title": "Kanokogi expansion",
+        "description": "Kanokogi Chikakazu expands the fortifications.",
+        "note": "Japanese Wikipedia dates Kanokogi's castle, then written 隈本城, to 1521–1531."
+      },
+      {
+        "date": { "year": 1587 },
+        "type": "change-of-control",
+        "title": "Handed over to Hideyoshi",
+        "description": "During Toyotomi Hideyoshi's Kyushu campaign, Jō Hisamoto hands over the castle and Sassa Narimasa becomes lord of Higo."
+      },
+      {
+        "date": { "year": 1587, "endYear": 1588 },
+        "type": "siege",
+        "title": "Higo Kokujin uprising",
+        "description": "Local samurai rise against Sassa Narimasa's rule and attack the castle, but its garrison holds. Hideyoshi blames Sassa for the revolt and orders him to commit suicide.",
+        "conflict": {
+          "war": "Higo Kokujin uprising",
+          "attackers": [{ "side": "Higo local samurai (kokujin)" }],
+          "defenders": [{ "side": "Sassa garrison", "commanders": ["Jinbo Ujiharu"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1588 },
+        "type": "change-of-control",
+        "title": "Katō Kiyomasa arrives",
+        "description": "Katō Kiyomasa is given northern Higo and takes over the castle."
+      },
+      {
+        "date": { "year": 1601, "endYear": 1607 },
+        "type": "construction",
+        "title": "Kiyomasa builds Kumamoto Castle",
+        "description": "Kiyomasa builds the great castle that stands today. On its completion in 1607 he changes the name from 隈本 to 熊本.",
+        "note": "Japanese Wikipedia says work began in 1591 and the keep was finished around 1600."
+      },
+      {
+        "date": { "year": 1610 },
+        "type": "construction",
+        "title": "Honmaru Goten palace",
+        "description": "The main palace in the inner bailey is completed."
+      },
+      {
+        "date": { "year": 1632 },
+        "type": "change-of-control",
+        "title": "Hosokawa clan",
+        "description": "Kiyomasa's son Katō Tadahiro is removed from power and Hosokawa Tadatoshi becomes lord. The Hosokawa hold Kumamoto until the end of the domains in 1871."
+      },
+      {
+        "date": { "year": 1877, "month": 2, "day": 19 },
+        "type": "destruction",
+        "title": "Keep and palace burn",
+        "description": "Days before the Satsuma army arrives, a fire of unknown cause destroys the keep and the palace buildings."
+      },
+      {
+        "date": { "year": 1877, "month": 2 },
+        "type": "siege",
+        "title": "Siege of Kumamoto Castle",
+        "description": "Saigō Takamori's rebel army besieges the castle. The government garrison under Tani Tateki holds out until relief forces break through in April. Saigō is said to have remarked that he was beaten not by the government army but by Lord Kiyomasa.",
+        "conflict": {
+          "war": "Satsuma Rebellion",
+          "attackers": [
+            { "side": "Satsuma army", "commanders": ["Saigō Takamori"], "strength": "about 14,000" }
+          ],
+          "defenders": [
+            {
+              "side": "Imperial government garrison",
+              "commanders": ["Tani Tateki"],
+              "strength": "about 4,000"
+            }
+          ],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1933 },
+        "type": "designation",
+        "title": "National Treasures and Historic Site",
+        "description": "13 surviving buildings are designated National Treasures under the law of the time, and the site becomes a National Historic Site."
+      },
+      {
+        "date": { "year": 1955 },
+        "type": "designation",
+        "title": "Special Historic Site",
+        "description": "The castle site is upgraded to a Special Historic Site."
+      },
+      {
+        "date": { "year": 1960, "month": 9 },
+        "type": "reconstruction",
+        "title": "Concrete keep",
+        "description": "The keep is rebuilt in reinforced concrete."
+      },
+      {
+        "date": { "year": 2008 },
+        "type": "reconstruction",
+        "title": "Palace reconstructed",
+        "description": "The reconstructed Honmaru Goten palace opens, celebrated with a ceremony on 20 April 2008."
+      },
+      {
+        "date": { "year": 2016, "month": 4 },
+        "type": "disaster",
+        "title": "Kumamoto earthquakes",
+        "description": "Two strong earthquakes on 14 and 16 April collapse long stretches of stone wall and two turrets, and damage the keep."
+      },
+      {
+        "date": { "year": 2021, "month": 3 },
+        "type": "restoration",
+        "title": "Keep restored",
+        "description": "Restoration of the keep is completed and it reopens to visitors.",
+        "note": "English Wikipedia gives 2019 for the restoration of the main tower; Japanese Wikipedia gives 24 March 2021 for completion of the keep."
+      },
+      {
+        "date": { "year": 2022, "month": 11 },
+        "type": "other",
+        "title": "Repair schedule extended",
+        "description": "The target for completing repairs to the whole castle is pushed back 15 years, to 2052."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kumamoto Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kumamoto_Castle",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "熊本城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
+        "accessed": "2026-12-05"
+      }
+    ]
+  }
+]

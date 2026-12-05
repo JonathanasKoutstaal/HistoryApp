@@ -29,11 +29,19 @@ Run `npm run check` before every commit; CI runs the same checks and must pass.
 ## Layout
 
 ```
+data/
+  index.json              the official list of the 100 castles (id, number, names, prefecture)
+  base.json               imported from Wikidata/Commons: location, photo + credits
+  content/<region>.json   researched history, one file per region
 src/
-  main.tsx        entry point
-  App.tsx         root component
-  index.css       global styles and design tokens (CSS custom properties)
-  test/setup.ts   Vitest setup (jest-dom matchers)
+  main.tsx                entry point
+  App.tsx                 root component
+  index.css               global styles and design tokens (CSS custom properties)
+  data/schema.ts          THE DATA CONTRACT: zod schemas + TypeScript types for all data files
+  data/buildCastles.ts    validates the three layers and merges them into Castle records
+  data/castles.ts         loads the JSON files; exports `castles` and `getCastle(id)`
+  data/formatDate.ts      formats a HistoricalDate for display
+  test/setup.ts           Vitest setup (jest-dom matchers)
 ```
 
 Tests live next to the code they test as `*.test.ts(x)`.
@@ -56,3 +64,20 @@ Accuracy matters more than volume.
   (for example `circa`, or a note) instead of picking one silently.
 - Photos come from Wikimedia Commons and must store author, licence and source URL for attribution.
 - Visiting info (fees, hours, access) goes out of date: store a `lastChecked` date with it.
+
+## Castle data
+
+`src/data/schema.ts` is the contract between the data and the app; read it before touching either.
+
+- **Ids** are the official number plus a slug: `059-himeji`. They never change.
+- **Layers:** `index.json` (who) + `base.json` (where, photo) + `content/<region>.json` (history). A castle
+  may lack base or content while the data is being filled in; the app must handle `base`/`content` being
+  `undefined`.
+- **Regions:** a castle's content goes in the file for its prefecture's region (`PREFECTURE_REGIONS`).
+- **Order:** `events` and `holders` are listed oldest first.
+- **Sieges and battles** are events of type `siege`/`battle` and must have `conflict` details
+  (attackers, defenders, outcome). Other event types must not.
+- **Dates** use `HistoricalDate`: Western-calendar year (negative = BC), optional `month`/`day` only when a
+  source gives a Western-calendar date, `endYear` for periods, `circa` for approximate years.
+- `src/data/castles.test.ts` validates the real data files in CI, so invalid data cannot be merged.
+- The three complete examples (`023-odawara`, `059-himeji`, `092-kumamoto`) show the expected depth and style.
