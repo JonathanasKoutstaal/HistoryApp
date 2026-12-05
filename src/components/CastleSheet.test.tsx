@@ -9,7 +9,7 @@ const himeji: Castle = { ...indexEntry(), region: 'kinki' };
 
 describe('CastleSheet', () => {
   it('shows the name, Japanese name, number and prefecture', () => {
-    render(<CastleSheet castle={himeji} onClose={vi.fn()} />);
+    render(<CastleSheet castle={himeji} onClose={vi.fn()} onOpenDetails={vi.fn()} />);
 
     expect(screen.getByRole('heading', { name: 'Himeji Castle' })).toBeInTheDocument();
     expect(screen.getByText('姫路城')).toHaveAttribute('lang', 'ja');
@@ -17,7 +17,7 @@ describe('CastleSheet', () => {
   });
 
   it('is labelled by the castle name and takes focus when opened', () => {
-    render(<CastleSheet castle={himeji} onClose={vi.fn()} />);
+    render(<CastleSheet castle={himeji} onClose={vi.fn()} onOpenDetails={vi.fn()} />);
 
     expect(screen.getByRole('region', { name: 'Himeji Castle' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Himeji Castle' })).toHaveFocus();
@@ -25,16 +25,25 @@ describe('CastleSheet', () => {
 
   it('closes with the close button', async () => {
     const onClose = vi.fn();
-    render(<CastleSheet castle={himeji} onClose={onClose} />);
+    render(<CastleSheet castle={himeji} onClose={onClose} onOpenDetails={vi.fn()} />);
 
     await userEvent.click(screen.getByRole('button', { name: 'Close' }));
 
     expect(onClose).toHaveBeenCalledOnce();
   });
 
+  it('offers a button to open the detail page', async () => {
+    const onOpenDetails = vi.fn();
+    render(<CastleSheet castle={himeji} onClose={vi.fn()} onOpenDetails={onOpenDetails} />);
+
+    await userEvent.click(screen.getByRole('button', { name: 'More about this castle' }));
+
+    expect(onOpenDetails).toHaveBeenCalledOnce();
+  });
+
   it('closes with the Escape key', async () => {
     const onClose = vi.fn();
-    render(<CastleSheet castle={himeji} onClose={onClose} />);
+    render(<CastleSheet castle={himeji} onClose={onClose} onOpenDetails={vi.fn()} />);
 
     await userEvent.keyboard('{Escape}');
 

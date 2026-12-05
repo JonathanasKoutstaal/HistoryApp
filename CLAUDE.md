@@ -41,7 +41,10 @@ src/
   App.tsx                 root component
   index.css               global styles and design tokens (CSS custom properties)
   components/             UI pieces: Header, CastleSheet (card for the tapped castle)
-  map/                    CastleMap (Leaflet map), CastleMarkers, castleIcon
+  map/                    CastleMap (Leaflet map, fly-to), CastleMarkers, castleIcon
+  detail/                 CastleDetail page, Timeline, display labels for data codes
+  search/                 searchCastles (filtering) and the CastleSearch box
+  routing/                hash routes (`#/castle/059-himeji`) and useHashRoute
   data/schema.ts          THE DATA CONTRACT: zod schemas + TypeScript types for all data files
   data/buildCastles.ts    validates the three layers and merges them into Castle records
   data/castles.ts         loads the JSON files; exports `castles` and `getCastle(id)`
