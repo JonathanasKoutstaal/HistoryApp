@@ -1,0 +1,213 @@
+[
+  {
+    "id": "023-odawara",
+    "nicknames": [{ "ja": "小峯城", "en": "Komine Castle" }],
+    "summary": "For five generations the headquarters of the Later Hōjō clan, rulers of the Kantō. Odawara's outer defences, some 9 km of earthworks and dry moats around the whole town, withstood Uesugi Kenshin in 1561 and Takeda Shingen in 1569. In 1590 the Hōjō surrendered to Toyotomi Hideyoshi after a three-month siege. The castle was pulled down in the early Meiji period, and the keep was rebuilt in concrete in 1960.",
+    "founded": {
+      "date": { "year": 1417, "circa": true },
+      "by": "Ōmori Yoriharu",
+      "note": "Japanese Wikipedia gives 1417 and Ōmori Yoriharu; English Wikipedia gives 1447. There were fortifications on the site from the Kamakura period."
+    },
+    "designations": ["historic-site"],
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "concrete-reconstruction",
+        "outerStoreys": 3,
+        "innerFloors": 4,
+        "note": "Rebuilt in 1960 on the original stone base. English Wikipedia describes five storeys including an observation deck, which was added at the request of the tourist authorities and is not historically accurate."
+      },
+      "features": [
+        "Sōgamae: a ring of earthen walls and dry moats about 9 km long that enclosed the whole castle town",
+        "Hōjō-era earthworks, including dry moats with shōji-bori (ridged moat floors)",
+        "Stone-walled inner castle from the Edo period",
+        "Rebuilt gates: Tokiwagi Gate (1971), Akagane Gate (1997) and Umadashi Gate (2009)"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Ōmori clan",
+        "nameJa": "大森氏",
+        "from": { "year": 1416 },
+        "to": { "year": 1495, "circa": true }
+      },
+      {
+        "name": "Later Hōjō clan",
+        "nameJa": "後北条氏",
+        "from": { "year": 1495, "circa": true },
+        "to": { "year": 1590 },
+        "notableLords": ["Hōjō Sōun (Ise Moritoki)", "Hōjō Ujiyasu", "Hōjō Ujimasa", "Hōjō Ujinao"]
+      },
+      {
+        "name": "Ōkubo clan",
+        "nameJa": "大久保氏",
+        "from": { "year": 1590 },
+        "to": { "year": 1614 },
+        "notableLords": ["Ōkubo Tadayo"]
+      },
+      {
+        "name": "Abe clan",
+        "nameJa": "阿部氏",
+        "from": { "year": 1619 },
+        "to": { "year": 1623 },
+        "notableLords": ["Abe Masatsugu"]
+      },
+      {
+        "name": "Tokugawa shogunate (direct rule)",
+        "from": { "year": 1623 },
+        "to": { "year": 1632 }
+      },
+      {
+        "name": "Inaba clan",
+        "nameJa": "稲葉氏",
+        "from": { "year": 1632 },
+        "to": { "year": 1686 },
+        "notableLords": ["Inaba Masakatsu"]
+      },
+      {
+        "name": "Ōkubo clan",
+        "nameJa": "大久保氏",
+        "from": { "year": 1686 },
+        "to": { "year": 1871 },
+        "notableLords": ["Ōkubo Tadanori"]
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1416 },
+        "type": "change-of-control",
+        "title": "Ōmori clan take control",
+        "description": "After the Uesugi Zenshū Revolt, the Ōmori clan of Suruga take control of Odawara."
+      },
+      {
+        "date": { "year": 1495 },
+        "type": "change-of-control",
+        "title": "Seized by Hōjō Sōun",
+        "description": "Ise Moritoki, later known as Hōjō Sōun, takes the castle from the Ōmori. Odawara becomes the base from which his family, the Later Hōjō, rule the Kantō for five generations.",
+        "note": "Traditionally dated 1495; Japanese Wikipedia considers 1501 or later more likely."
+      },
+      {
+        "date": { "year": 1561 },
+        "type": "siege",
+        "title": "Siege by Uesugi Kenshin",
+        "description": "Uesugi Kenshin leads a huge coalition army against Odawara. The Hōjō stay behind their defences, and after about ten days the attackers withdraw.",
+        "note": "The often-quoted figure of 113,000 attackers comes from a later military chronicle.",
+        "conflict": {
+          "attackers": [{ "side": "Uesugi coalition", "commanders": ["Uesugi Kenshin"] }],
+          "defenders": [{ "side": "Later Hōjō clan", "commanders": ["Hōjō Ujiyasu"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1569 },
+        "type": "siege",
+        "title": "Takeda Shingen's attack",
+        "description": "Takeda Shingen's army marches on Odawara and attacks the town, then withdraws. Hōjō forces pursuing them are beaten at Mimase Pass.",
+        "note": "Japanese Wikipedia describes this as a show of force rather than a full siege.",
+        "conflict": {
+          "attackers": [{ "side": "Takeda clan", "commanders": ["Takeda Shingen"] }],
+          "defenders": [{ "side": "Later Hōjō clan", "commanders": ["Hōjō Ujiyasu"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1590 },
+        "type": "siege",
+        "title": "Siege of Odawara",
+        "description": "Toyotomi Hideyoshi surrounds Odawara with an overwhelming army and builds a castle on nearby Ishigakiyama to overawe the defenders. After about three months the Hōjō surrender almost without bloodshed. Hōjō Ujimasa is ordered to commit suicide, and the Hōjō lands pass to Tokugawa Ieyasu.",
+        "note": "English Wikipedia says the castle was never stormed; Japanese Wikipedia mentions a general assault.",
+        "conflict": {
+          "war": "Toyotomi Hideyoshi's unification of Japan",
+          "attackers": [
+            {
+              "side": "Toyotomi coalition",
+              "commanders": ["Toyotomi Hideyoshi", "Tokugawa Ieyasu"]
+            }
+          ],
+          "defenders": [
+            { "side": "Later Hōjō clan", "commanders": ["Hōjō Ujimasa", "Hōjō Ujinao"] }
+          ],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1590 },
+        "type": "change-of-control",
+        "title": "Given to Ōkubo Tadayo",
+        "description": "Tokugawa Ieyasu gives Odawara to his retainer Ōkubo Tadayo, who rebuilds the castle on a much smaller scale."
+      },
+      {
+        "date": { "year": 1632 },
+        "type": "construction",
+        "title": "Inaba rebuilding",
+        "description": "Inaba Masakatsu becomes lord and begins a large rebuilding, giving the inner castle its stone walls."
+      },
+      {
+        "date": { "year": 1633, "month": 1 },
+        "type": "disaster",
+        "title": "Kan'ei earthquake",
+        "description": "A strong earthquake strikes Sagami and Izu and damages the castle."
+      },
+      {
+        "date": { "year": 1703 },
+        "type": "disaster",
+        "title": "Genroku earthquake",
+        "description": "The Genroku earthquake destroys most of the castle, and the keep burns in the fire that follows."
+      },
+      {
+        "date": { "year": 1706 },
+        "type": "reconstruction",
+        "title": "Keep rebuilt",
+        "description": "The keep is rebuilt; the rest of the castle is restored by 1721."
+      },
+      {
+        "date": { "year": 1868 },
+        "type": "other",
+        "title": "Boshin War",
+        "description": "Ōkubo Tadanori lets the imperial army pass through Odawara without resistance."
+      },
+      {
+        "date": { "year": 1870, "endYear": 1872 },
+        "type": "destruction",
+        "title": "Demolished",
+        "description": "On the Meiji government's orders, most of the castle's buildings are pulled down."
+      },
+      {
+        "date": { "year": 1923 },
+        "type": "disaster",
+        "title": "Great Kantō earthquake",
+        "description": "The earthquake destroys the imperial villa that had been built in the inner bailey and brings down stone walls."
+      },
+      {
+        "date": { "year": 1938 },
+        "type": "designation",
+        "title": "National Historic Site",
+        "description": "The castle site is designated a National Historic Site."
+      },
+      {
+        "date": { "year": 1960 },
+        "type": "reconstruction",
+        "title": "Concrete keep",
+        "description": "The keep is rebuilt in reinforced concrete on the original stone base."
+      },
+      {
+        "date": { "year": 2015, "endYear": 2016 },
+        "type": "restoration",
+        "title": "Earthquake-proofing",
+        "description": "The keep is renovated and strengthened against earthquakes between July 2015 and April 2016."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Odawara Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Odawara_Castle",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "小田原城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%9F%8E",
+        "accessed": "2026-12-05"
+      }
+    ]
+  }
+]

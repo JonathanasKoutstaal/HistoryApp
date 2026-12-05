@@ -1,0 +1,191 @@
+[
+  {
+    "id": "059-himeji",
+    "nicknames": [{ "ja": "白鷺城", "en": "White Heron Castle (Hakuro-jō or Shirasagi-jō)" }],
+    "summary": "Japan's most famous castle: a hilltop complex of 83 buildings crowned by an original keep, whose white plastered walls earned it the name White Heron Castle. The present castle was built by Ikeda Terumasa between 1601 and 1609. It came through the bombing of Himeji in 1945 almost untouched, and in 1993 it became one of Japan's first UNESCO World Heritage Sites.",
+    "founded": {
+      "date": { "year": 1346 },
+      "by": "Akamatsu Sadanori",
+      "note": "Akamatsu Norimura first fortified the hill in 1333. Japanese sources give 1346, when his son Sadanori built Himeyama Castle, as the founding of the castle itself."
+    },
+    "designations": [
+      "unesco-world-heritage",
+      "national-treasure",
+      "important-cultural-property",
+      "special-historic-site"
+    ],
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "original",
+        "outerStoreys": 5,
+        "innerFloors": 6,
+        "basementFloors": 1,
+        "heightMetres": 46.4,
+        "note": "The keep stands on a hill of 45.6 m; its top is 92 m above sea level."
+      },
+      "features": [
+        "83 surviving buildings, 74 of them Important Cultural Properties, including 15 gates and 32 earthen walls",
+        "Main keep with five roofs outside but six floors and a basement inside, built around two great central pillars",
+        "Curving stone walls up to 26 m high",
+        "White plastered walls, the most common explanation for the 'White Heron' nickname",
+        "Keep basement with lavatories and a kitchen corridor"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Akamatsu clan",
+        "nameJa": "赤松氏",
+        "from": { "year": 1346 },
+        "notableLords": ["Akamatsu Sadanori"]
+      },
+      {
+        "name": "Kuroda clan (for the Kodera clan)",
+        "nameJa": "黒田氏",
+        "from": { "year": 1545 },
+        "to": { "year": 1580 },
+        "notableLords": ["Kuroda Shigetaka", "Kuroda Yoshitaka (Kanbei)"]
+      },
+      {
+        "name": "Toyotomi Hideyoshi",
+        "nameJa": "豊臣秀吉",
+        "from": { "year": 1580 },
+        "to": { "year": 1600 }
+      },
+      {
+        "name": "Ikeda clan",
+        "nameJa": "池田氏",
+        "from": { "year": 1600 },
+        "to": { "year": 1617 },
+        "notableLords": ["Ikeda Terumasa"]
+      },
+      {
+        "name": "Honda clan",
+        "nameJa": "本多氏",
+        "from": { "year": 1617 },
+        "notableLords": ["Honda Tadamasa"],
+        "note": "Followed by the Matsudaira and Sakakibara clans, among others."
+      },
+      {
+        "name": "Sakai clan",
+        "nameJa": "酒井氏",
+        "from": { "year": 1749 },
+        "to": { "year": 1871 },
+        "notableLords": ["Sakai Tadakuni"],
+        "note": "The last of six families and 31 lords who held Himeji under the Tokugawa shogunate."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1333 },
+        "type": "construction",
+        "title": "First fort on Himeyama",
+        "description": "Akamatsu Norimura fortifies Himeyama hill during the Genkō War."
+      },
+      {
+        "date": { "year": 1346 },
+        "type": "construction",
+        "title": "Himeyama Castle built",
+        "description": "Norimura's son Akamatsu Sadanori pulls down the fort and builds Himeyama Castle in its place."
+      },
+      {
+        "date": { "year": 1561 },
+        "type": "construction",
+        "title": "Kuroda remodelling",
+        "description": "Kuroda Shigetaka, stationed at the castle since 1545, completes a remodelling of the castle."
+      },
+      {
+        "date": { "year": 1580 },
+        "type": "change-of-control",
+        "title": "Handed to Hideyoshi",
+        "description": "Kuroda Yoshitaka presents the castle to Hashiba (later Toyotomi) Hideyoshi, who is campaigning in western Japan."
+      },
+      {
+        "date": { "year": 1581 },
+        "type": "construction",
+        "title": "Hideyoshi's three-storey keep",
+        "description": "Hideyoshi enlarges the castle and builds a three-storey keep.",
+        "note": "Japanese Wikipedia dates this keep to 1580."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "Granted to Ikeda Terumasa",
+        "description": "After the Battle of Sekigahara, Tokugawa Ieyasu grants Himeji to his son-in-law Ikeda Terumasa."
+      },
+      {
+        "date": { "year": 1601, "endYear": 1609 },
+        "type": "construction",
+        "title": "The present castle is built",
+        "description": "Ikeda Terumasa demolishes Hideyoshi's keep and builds the present complex, with three rings of moats. The work is estimated to have taken 2.5 million days of labour.",
+        "note": "Japanese Wikipedia dates the completion of the main keep to 1608."
+      },
+      {
+        "date": { "year": 1617, "endYear": 1618 },
+        "type": "construction",
+        "title": "Honda additions",
+        "description": "Honda Tadamasa takes over the castle and adds buildings, including the Keshō Yagura turret for his son's wife, Princess Sen."
+      },
+      {
+        "date": { "year": 1871 },
+        "type": "other",
+        "title": "Abandoned and saved",
+        "description": "Under the Meiji government the castle is abandoned and some corridors and gates are torn down for army barracks. The army officer Nakamura Shigeto argues successfully for the rest of the complex to be preserved."
+      },
+      {
+        "date": { "year": 1910 },
+        "type": "restoration",
+        "title": "Meiji restoration",
+        "description": "The government funds the first comprehensive restoration of the castle."
+      },
+      {
+        "date": { "year": 1931 },
+        "type": "designation",
+        "title": "Keep becomes a National Treasure",
+        "description": "The keep is designated a National Treasure under the law of the time."
+      },
+      {
+        "date": { "year": 1945 },
+        "type": "other",
+        "title": "Survives the bombing of Himeji",
+        "description": "Allied air raids destroy much of Himeji, but the castle survives. A firebomb that lands on the top floor of the keep fails to explode."
+      },
+      {
+        "date": { "year": 1956, "endYear": 1964 },
+        "type": "restoration",
+        "title": "Shōwa restoration",
+        "description": "A major restoration in which the main keep is taken apart and reassembled."
+      },
+      {
+        "date": { "year": 1993, "month": 12, "day": 11 },
+        "type": "designation",
+        "title": "UNESCO World Heritage Site",
+        "description": "Himeji-jō is inscribed on the World Heritage List, among the first sites in Japan to be listed."
+      },
+      {
+        "date": { "year": 1995, "month": 1 },
+        "type": "disaster",
+        "title": "Great Hanshin earthquake",
+        "description": "The earthquake that devastates Kobe leaves the castle virtually undamaged."
+      },
+      {
+        "date": { "year": 2010, "endYear": 2015 },
+        "type": "restoration",
+        "title": "Heisei restoration",
+        "description": "The keep is covered in scaffolding while its roofs and walls are repaired. It reopens on 27 March 2015."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Himeji Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Himeji_Castle",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "姫路城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%9F%8E",
+        "accessed": "2026-12-05"
+      }
+    ]
+  }
+]
