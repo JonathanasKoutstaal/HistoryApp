@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Source for every app icon: run `npm run icons` after changing it. -->
+  <title>Castles of Japan</title>
+  <rect width="512" height="512" rx="96" fill="#8c1c13"/>
+  <g transform="translate(0 -22)">
+    <!-- Stone base (ishigaki) -->
+    <path d="M150 420 L362 420 L338 350 L174 350 Z" fill="#d9cbb3"/>
+    <!-- White walls, bottom to top -->
+    <rect x="188" y="300" width="136" height="50" fill="#f7f2e8"/>
+    <rect x="208" y="240" width="96" height="42" fill="#f7f2e8"/>
+    <rect x="226" y="186" width="60" height="38" fill="#f7f2e8"/>
+    <!-- Windows -->
+    <g fill="#1f1b16">
+      <rect x="208" y="316" width="16" height="18"/>
+      <rect x="248" y="316" width="16" height="18"/>
+      <rect x="288" y="316" width="16" height="18"/>
+      <rect x="228" y="252" width="14" height="16"/>
+      <rect x="270" y="252" width="14" height="16"/>
+      <rect x="249" y="196" width="14" height="16"/>
+    </g>
+    <!-- Dark roofs with upturned eaves -->
+    <g fill="#1f1b16">
+      <path d="M150 312 Q190 302 200 282 L312 282 Q322 302 362 312 Z"/>
+      <path d="M176 250 Q210 240 218 224 L294 224 Q302 240 336 250 Z"/>
+      <path d="M190 196 Q222 188 230 168 L256 140 L282 168 Q290 188 322 196 Z"/>
+    </g>
+  </g>
+</svg>

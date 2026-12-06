@@ -21,6 +21,11 @@ export default defineConfig([
       globals: globals.browser,
     },
   },
+  // Test files and helpers are never hot-reloaded, so they may export hooks and components together.
+  {
+    files: ['src/test/**/*.{ts,tsx}', '**/*.test.{ts,tsx}'],
+    rules: { 'react-refresh/only-export-components': 'off' },
+  },
   // Must stay last: turns off rules that conflict with Prettier formatting.
   prettier,
 ]);
