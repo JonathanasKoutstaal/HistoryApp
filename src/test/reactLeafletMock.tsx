@@ -5,6 +5,7 @@
  * Each marker becomes a button named after its `title`, so tests can find and tap it.
  */
 import type { ReactNode } from 'react';
+import { vi } from 'vitest';
 
 interface MarkerMockProps {
   title?: string;
@@ -35,4 +36,14 @@ export function Marker({ title, position, eventHandlers }: MarkerMockProps) {
 
 export function useMapEvents() {
   return null;
+}
+
+/** The map object returned by `useMap()`; tests can check calls such as `flyTo`. */
+export const mockMap = {
+  flyTo: vi.fn(),
+  getZoom: () => 5,
+};
+
+export function useMap() {
+  return mockMap;
 }

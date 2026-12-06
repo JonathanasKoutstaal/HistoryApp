@@ -4,7 +4,7 @@ An installable web app (PWA) that shows the **100 Fine Castles of Japan** (æ—¥æœ
 history of each castle: when and by whom it was built, the sieges and battles it saw, the clans that held it,
 its architecture, photos and visiting info.
 
-> Status: early development. The map works; castle details come next.
+> Status: early development. Map, search and castle detail pages work; the data is being filled in.
 >
 > Live app: https://jonathanaskoutstaal.github.io/HistoryApp/ (deployed from `main` by GitHub Actions)
 
