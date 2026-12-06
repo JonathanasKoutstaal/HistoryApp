@@ -88,15 +88,10 @@
       },
       {
         "date": { "year": 1427 },
-        "type": "siege",
+        "type": "change-of-control",
         "title": "Edo Michifusa seizes Mito",
         "description": "While Daijō Mitsumoto is away at a festival in Hitachi-Fuchū, Edo Michifusa occupies the castle. The Edo clan hold it for about 170 years.",
-        "note": "Japanese Wikipedia gives both 1416 and this 1427 seizure as the start of Edo rule; English Wikipedia gives 1416.",
-        "conflict": {
-          "attackers": [{ "side": "Edo clan", "commanders": ["Edo Michifusa"] }],
-          "defenders": [{ "side": "Daijō (Baba) clan", "commanders": ["Daijō Mitsumoto"] }],
-          "outcome": "fell"
-        }
+        "note": "Japanese Wikipedia gives both 1416 and this 1427 seizure as the start of Edo rule; English Wikipedia gives 1416."
       },
       {
         "date": { "year": 1590 },
@@ -1853,16 +1848,10 @@
       },
       {
         "date": { "year": 1868, "month": 5, "day": 3 },
-        "type": "siege",
+        "type": "change-of-control",
         "title": "Surrender of Edo Castle",
-        "description": "With the imperial army surrounding Edo, Katsu Kaishū, given full authority by Tokugawa Yoshinobu, negotiates with Saigō Takamori, and the castle is handed over without a fight.",
-        "note": "English Wikipedia calls the surrender unconditional; Japanese Wikipedia says the agreed condition was that there would be no general assault on Edo if the castle was handed over.",
-        "conflict": {
-          "war": "Boshin War",
-          "attackers": [{ "side": "Imperial army", "commanders": ["Saigō Takamori"] }],
-          "defenders": [{ "side": "Tokugawa shogunate", "commanders": ["Katsu Kaishū"] }],
-          "outcome": "surrendered"
-        }
+        "description": "In the Boshin War, with the imperial army surrounding Edo, Katsu Kaishū, given full authority by Tokugawa Yoshinobu, negotiates with Saigō Takamori, and the castle is handed over without a fight.",
+        "note": "English Wikipedia calls the surrender unconditional; Japanese Wikipedia says the agreed condition was that there would be no general assault on Edo if the castle was handed over."
       },
       {
         "date": { "year": 1868 },
@@ -2276,7 +2265,7 @@
       },
       {
         "date": { "year": 1868 },
-        "type": "other",
+        "type": "change-of-control",
         "title": "Boshin War",
         "description": "Ōkubo Tadanori lets the imperial army pass through Odawara without resistance."
       },
