@@ -15,7 +15,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "check": "npm run format:check && npm run lint && npm run typecheck && npm run test",
-    "icons": "pwa-assets-generator"
+    "icons": "pwa-assets-generator",
+    "import:wikidata": "node scripts/import-wikidata.ts"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
