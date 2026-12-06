@@ -1,10 +1,338 @@
 [
   {
+    "id": "001-nemuro-peninsula-chashi",
+    "wikidataId": "Q11110966",
+    "location": {
+      "lat": 43.388611,
+      "lng": 145.7825
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Nemurohanto_chashiatogun_onnemotochashi.jpg/1280px-Nemurohanto_chashiatogun_onnemotochashi.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nemurohanto_chashiatogun_onnemotochashi.jpg",
+      "author": "1467jp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "002-goryokaku",
+    "wikidataId": "Q1196357",
+    "location": {
+      "lat": 41.796944,
+      "lng": 140.756944
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hakodate_Goryokaku_Panorama_1.JPG/1280px-Hakodate_Goryokaku_Panorama_1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakodate_Goryokaku_Panorama_1.JPG",
+      "author": "Keihin nike",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "003-matsumae",
+    "wikidataId": "Q1143974",
+    "location": {
+      "lat": 41.429833,
+      "lng": 140.108389
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/MatsumaeJo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MatsumaeJo.jpg",
+      "author": "en:User:Fg2",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "004-hirosaki",
+    "wikidataId": "Q328582",
+    "location": {
+      "lat": 40.608036,
+      "lng": 140.463806
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Hirosaki_Castle_Keep_Tower_20220508.jpg/1280px-Hirosaki_Castle_Keep_Tower_20220508.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirosaki_Castle_Keep_Tower_20220508.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "005-ne",
+    "wikidataId": "Q8140388",
+    "location": {
+      "lat": 40.506189,
+      "lng": 141.459611
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%E6%A0%B9%E5%9F%8E%E5%BE%A9%E5%85%83%E4%B8%BB%E6%AE%BF.JPG/1280px-%E6%A0%B9%E5%9F%8E%E5%BE%A9%E5%85%83%E4%B8%BB%E6%AE%BF.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%A0%B9%E5%9F%8E%E5%BE%A9%E5%85%83%E4%B8%BB%E6%AE%BF.JPG",
+      "author": "小池 隆",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+  },
+  {
+    "id": "006-morioka",
+    "wikidataId": "Q251650",
+    "location": {
+      "lat": 39.699947,
+      "lng": 141.150111
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/171103_Morioka_Castle_Morioka_Iwate_pref_Japan17bs3.jpg/1280px-171103_Morioka_Castle_Morioka_Iwate_pref_Japan17bs3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:171103_Morioka_Castle_Morioka_Iwate_pref_Japan17bs3.jpg",
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "007-taga",
+    "wikidataId": "Q870867",
+    "location": {
+      "lat": 38.306667,
+      "lng": 140.988333
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tagajo-ato_seiden-2.JPG/1280px-Tagajo-ato_seiden-2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagajo-ato_seiden-2.JPG",
+      "author": "Saigen Jiro",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  {
+    "id": "008-sendai",
+    "wikidataId": "Q598621",
+    "location": {
+      "lat": 38.252478,
+      "lng": 140.856156
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Waki-yagura_of_Sendai_Castle_20220910b.jpg/1280px-Waki-yagura_of_Sendai_Castle_20220910b.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waki-yagura_of_Sendai_Castle_20220910b.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "009-kubota",
+    "wikidataId": "Q6133648",
+    "location": {
+      "lat": 39.723481,
+      "lng": 140.123242
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Osumi-Yagura_of_Kubota-Castle_20160424.jpg/1280px-Osumi-Yagura_of_Kubota-Castle_20160424.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osumi-Yagura_of_Kubota-Castle_20160424.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "010-yamagata",
+    "wikidataId": "Q15604669",
+    "location": {
+      "lat": 38.255556,
+      "lng": 140.328056
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Yamagata-jo_ninomaru_higashi-otemon.jpg/1280px-Yamagata-jo_ninomaru_higashi-otemon.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yamagata-jo_ninomaru_higashi-otemon.jpg",
+      "author": "kamoseiro",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    }
+  },
+  {
+    "id": "011-nihonmatsu",
+    "wikidataId": "Q593054",
+    "location": {
+      "lat": 37.599642,
+      "lng": 140.427986
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nihonmatsu_Castle_Minowa_Gate_20100625-01.jpg/1280px-Nihonmatsu_Castle_Minowa_Gate_20100625-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nihonmatsu_Castle_Minowa_Gate_20100625-01.jpg",
+      "author": "baku13",
+      "license": "CC BY-SA 2.1 jp",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en"
+    }
+  },
+  {
+    "id": "012-aizu-wakamatsu",
+    "wikidataId": "Q1365061",
+    "location": {
+      "lat": 37.487778,
+      "lng": 139.929722
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Aizuwakamatsu_Castle_ac_%281%29.jpg/1280px-Aizuwakamatsu_Castle_ac_%281%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aizuwakamatsu_Castle_ac_(1).jpg",
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "013-shirakawa-komine",
+    "wikidataId": "Q522630",
+    "location": {
+      "lat": 37.132624,
+      "lng": 140.213583
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Shirakawa_Komine_Castle_20100625-01.jpg/1280px-Shirakawa_Komine_Castle_20100625-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirakawa_Komine_Castle_20100625-01.jpg",
+      "author": "baku13",
+      "license": "CC BY-SA 2.1 jp",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en"
+    }
+  },
+  {
+    "id": "014-mito",
+    "wikidataId": "Q848997",
+    "location": {
+      "lat": 36.372778,
+      "lng": 140.478333
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mito_castle_yakuimon.jpg/1280px-Mito_castle_yakuimon.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mito_castle_yakuimon.jpg",
+      "author": "Monado",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    }
+  },
+  {
+    "id": "015-ashikaga-clan-residence",
+    "wikidataId": "Q2882839",
+    "location": {
+      "lat": 36.3375,
+      "lng": 139.452222
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/BannajiSanmon.JPG/1280px-BannajiSanmon.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BannajiSanmon.JPG",
+      "author": "taketarou",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "016-minowa",
+    "wikidataId": "Q994006",
+    "location": {
+      "lat": 36.40495,
+      "lng": 138.950958
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Minowajyo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minowajyo.jpg",
+      "author": "前田左衛門佐",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "017-kanayama",
+    "wikidataId": "Q1038062",
+    "location": {
+      "lat": 36.3178,
+      "lng": 139.377475
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kanayamajo-ato.JPG/1280px-Kanayamajo-ato.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanayamajo-ato.JPG",
+      "author": "Mocchy",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "018-hachigata",
+    "wikidataId": "Q2969388",
+    "location": {
+      "lat": 36.1092,
+      "lng": 139.196
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Hatigatajou_Honmaru.JPG/1280px-Hatigatajou_Honmaru.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hatigatajou_Honmaru.JPG",
+      "author": "Taketarou",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "019-kawagoe",
+    "wikidataId": "Q1073688",
+    "location": {
+      "lat": 35.924514,
+      "lng": 139.491503
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kawagoe_castle_honmaru_palatial_residence.jpg/1280px-Kawagoe_castle_honmaru_palatial_residence.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kawagoe_castle_honmaru_palatial_residence.jpg",
+      "author": "ja:user:Twilight2640",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "020-sakura",
+    "wikidataId": "Q8014937",
+    "location": {
+      "lat": 35.721989,
+      "lng": 140.216717
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sakura_Castle_2.JPG/1280px-Sakura_Castle_2.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakura_Castle_2.JPG",
+      "author": "EXECUTOR",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "021-edo",
+    "wikidataId": "Q865913",
+    "location": {
+      "lat": 35.688322,
+      "lng": 139.754389
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Edo_P_detail.jpg/1280px-Edo_P_detail.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edo_P_detail.jpg",
+      "author": "Unknown author",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "022-hachioji",
+    "wikidataId": "Q2969389",
+    "location": {
+      "lat": 35.65297,
+      "lng": 139.252153
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hachioji_Castle_back_side.jpg/1280px-Hachioji_Castle_back_side.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hachioji_Castle_back_side.jpg",
+      "author": "Monado",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    }
+  },
+  {
     "id": "023-odawara",
     "wikidataId": "Q1013437",
-    "location": { "lat": 35.250833, "lng": 139.153611 },
+    "location": {
+      "lat": 35.250833,
+      "lng": 139.153611
+    },
     "photo": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/1280px-Odawara-jo.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/1280px-Odawara-jo.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odawara-jo.jpg",
       "author": "Akonnchiroll",
       "license": "CC BY 4.0",
@@ -12,11 +340,531 @@
     }
   },
   {
+    "id": "024-takeda-clan-residence",
+    "wikidataId": "Q11637200",
+    "location": {
+      "lat": 35.686864,
+      "lng": 138.577464
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E8%BA%91%E8%BA%85%E3%83%B6%E5%B4%8E%E9%A4%A8.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%BA%91%E8%BA%85%E3%83%B6%E5%B4%8E%E9%A4%A8.jpg",
+      "author": "前田左衛門佐",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "025-kofu",
+    "wikidataId": "Q969909",
+    "location": {
+      "lat": 35.665289,
+      "lng": 138.571339
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kohu-jo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kohu-jo.jpg",
+      "author": "Ans~jawiki at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "026-matsushiro",
+    "wikidataId": "Q11104236",
+    "location": {
+      "lat": 36.566,
+      "lng": 138.196
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Matsushiro_Castle_20100919-02.jpg/1280px-Matsushiro_Castle_20100919-02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsushiro_Castle_20100919-02.jpg",
+      "author": "baku13",
+      "license": "CC BY-SA 2.1 jp",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en"
+    }
+  },
+  {
+    "id": "027-ueda",
+    "wikidataId": "Q2968344",
+    "location": {
+      "lat": 36.4041,
+      "lng": 138.244
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Ueda_Castle.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ueda_Castle.JPG",
+      "author": "Tomorobi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "028-komoro",
+    "wikidataId": "Q1197137",
+    "location": {
+      "lat": 36.327336,
+      "lng": 138.417247
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Komoro_castle05s3872.jpg/1280px-Komoro_castle05s3872.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komoro_castle05s3872.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "029-matsumoto",
+    "wikidataId": "Q739612",
+    "location": {
+      "lat": 36.238889,
+      "lng": 137.969167
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Matsumoto_Castle05s5s4592.jpg/1280px-Matsumoto_Castle05s5s4592.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle05s5s4592.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "030-takato",
+    "wikidataId": "Q11672954",
+    "location": {
+      "lat": 35.833078,
+      "lng": 138.062803
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/TakatoCastle%EF%BC%88%E9%AB%98%E9%81%A0%E5%9F%8E%EF%BC%89.JPG/1280px-TakatoCastle%EF%BC%88%E9%AB%98%E9%81%A0%E5%9F%8E%EF%BC%89.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TakatoCastle%EF%BC%88%E9%AB%98%E9%81%A0%E5%9F%8E%EF%BC%89.JPG",
+      "author": "FlyMeToFullmoon (assumed)",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "031-shibata",
+    "wikidataId": "Q1039103",
+    "location": {
+      "lat": 37.955467,
+      "lng": 139.325408
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Shibata_Castle_001_May2020.jpg/1280px-Shibata_Castle_001_May2020.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibata_Castle_001_May2020.jpg",
+      "author": "Drph17",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+  },
+  {
+    "id": "032-kasugayama",
+    "wikidataId": "Q1197131",
+    "location": {
+      "lat": 37.147108,
+      "lng": 138.205597
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/KasugayamaCastle-print.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KasugayamaCastle-print.jpg",
+      "author": "Unknown author",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "033-takaoka",
+    "wikidataId": "Q8011764",
+    "location": {
+      "lat": 36.749167,
+      "lng": 137.020556
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Prunus_sp_in_Takaoka_Kojo_Park_13.jpg/1280px-Prunus_sp_in_Takaoka_Kojo_Park_13.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_sp_in_Takaoka_Kojo_Park_13.jpg",
+      "author": "kahusi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "034-nanao",
+    "wikidataId": "Q8011662",
+    "location": {
+      "lat": 37.009036,
+      "lng": 136.983917
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nanaojo-tyoudomaru.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanaojo-tyoudomaru.JPG",
+      "author": "tom-spring",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "035-kanazawa",
+    "wikidataId": "Q511412",
+    "location": {
+      "lat": 36.564317,
+      "lng": 136.659228
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/131109_Kanazawa_Castle_Kanazawa_Ishikawa_pref_Japan03bs5.jpg/1280px-131109_Kanazawa_Castle_Kanazawa_Ishikawa_pref_Japan03bs5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:131109_Kanazawa_Castle_Kanazawa_Ishikawa_pref_Japan03bs5.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "036-maruoka",
+    "wikidataId": "Q1143892",
+    "location": {
+      "lat": 36.152347,
+      "lng": 136.272097
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Maruoka_Castle_20100529-01.jpg/1280px-Maruoka_Castle_20100529-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maruoka_Castle_20100529-01.jpg",
+      "author": "baku13",
+      "license": "CC BY-SA 2.1 jp",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en"
+    }
+  },
+  {
+    "id": "037-ichijodani",
+    "wikidataId": "Q2968274",
+    "location": {
+      "lat": 35.9995,
+      "lng": 136.296
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Asakura_Yakata_of_Ichijodani_Asakura_Family_Historic_Ruins02s3s4440.jpg/1280px-Asakura_Yakata_of_Ichijodani_Asakura_Family_Historic_Ruins02s3s4440.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asakura_Yakata_of_Ichijodani_Asakura_Family_Historic_Ruins02s3s4440.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "038-iwamura",
+    "wikidataId": "Q1196356",
+    "location": {
+      "lat": 35.360333,
+      "lng": 137.451306
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Iwamurajo17.jpg/1280px-Iwamurajo17.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwamurajo17.jpg",
+      "author": "takami torao (Koiroha)",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "039-gifu",
+    "wikidataId": "Q1367052",
+    "location": {
+      "lat": 35.433889,
+      "lng": 136.782222
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Gifu_Castle.jpg/1280px-Gifu_Castle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gifu_Castle.jpg",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "040-yamanaka",
+    "wikidataId": "Q8047874",
+    "location": {
+      "lat": 35.1564,
+      "lng": 138.992
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/YamanakaJo_ShojiBori.JPG/1280px-YamanakaJo_ShojiBori.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:YamanakaJo_ShojiBori.JPG",
+      "author": "Mocchy at Japanese Wikipedia",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "041-sunpu",
+    "wikidataId": "Q1038629",
+    "location": {
+      "lat": 34.979167,
+      "lng": 138.383333
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Sunpu_castle_tatsumiyagura.jpg/1280px-Sunpu_castle_tatsumiyagura.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunpu_castle_tatsumiyagura.jpg",
+      "author": "Monado",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    }
+  },
+  {
+    "id": "042-kakegawa",
+    "wikidataId": "Q2969457",
+    "location": {
+      "lat": 34.775417,
+      "lng": 138.014733
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Kakegawa_Jo_201803mid.jpg/1280px-Kakegawa_Jo_201803mid.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakegawa_Jo_201803mid.jpg",
+      "author": "行政課",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+  },
+  {
+    "id": "043-inuyama",
+    "wikidataId": "Q1155484",
+    "location": {
+      "lat": 35.388333,
+      "lng": 136.939167
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Inuyama_Castle_%281%29%2C_Kitakoken_Inuyama_Inuyama_City_2023.jpg/1280px-Inuyama_Castle_%281%29%2C_Kitakoken_Inuyama_Inuyama_City_2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inuyama_Castle_(1),_Kitakoken_Inuyama_Inuyama_City_2023.jpg",
+      "author": "Tomio344456",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "044-nagoya",
+    "wikidataId": "Q648629",
+    "location": {
+      "lat": 35.185556,
+      "lng": 136.898611
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nagoya_Castle%28Larger%29.jpg/1280px-Nagoya_Castle%28Larger%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Castle(Larger).jpg",
+      "author": "Base64",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "045-okazaki",
+    "wikidataId": "Q1013445",
+    "location": {
+      "lat": 34.956389,
+      "lng": 137.158889
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Okazaki_Castle_2023.jpg/1280px-Okazaki_Castle_2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okazaki_Castle_2023.jpg",
+      "author": "Akonnchiroll",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "046-nagashino",
+    "wikidataId": "Q961882",
+    "location": {
+      "lat": 34.922817,
+      "lng": 137.559847
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/NagashinoC_Ushibuchibashi.jpg/1280px-NagashinoC_Ushibuchibashi.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NagashinoC_Ushibuchibashi.jpg",
+      "author": "First version: Aboshi at Japanese Wikipedia Second version: Mocchy at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "047-iga-ueno",
+    "wikidataId": "Q1333693",
+    "location": {
+      "lat": 34.770091,
+      "lng": 136.127194
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Igauenozyo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Igauenozyo.jpg",
+      "author": "The original uploader was T@ka at Japanese Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "048-matsusaka",
+    "wikidataId": "Q1010226",
+    "location": {
+      "lat": 34.709167,
+      "lng": 136.525833
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/%E6%9D%BE%E5%9D%82%E5%9F%8E1.jpg/1280px-%E6%9D%BE%E5%9D%82%E5%9F%8E1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E5%9D%82%E5%9F%8E1.jpg",
+      "author": "ブレイズマン",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "id": "049-odani",
+    "wikidataId": "Q2436937",
+    "location": {
+      "lat": 35.45917,
+      "lng": 136.27694
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Odanij10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odanij10.jpg",
+      "author": "ブレイズマン",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "050-hikone",
+    "wikidataId": "Q1012374",
+    "location": {
+      "lat": 35.276389,
+      "lng": 136.251667
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%E5%BD%A6%E6%A0%B9%E5%9F%8E%E3%81%AE%E5%A4%A9%E5%AE%88%E9%96%A3.jpg/1280px-%E5%BD%A6%E6%A0%B9%E5%9F%8E%E3%81%AE%E5%A4%A9%E5%AE%88%E9%96%A3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%BD%A6%E6%A0%B9%E5%9F%8E%E3%81%AE%E5%A4%A9%E5%AE%88%E9%96%A3.jpg",
+      "author": "高菜明太",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "051-azuchi",
+    "wikidataId": "Q786888",
+    "location": {
+      "lat": 35.156022,
+      "lng": 136.139361
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Azuchi_Castle_Tower.jpg/1280px-Azuchi_Castle_Tower.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azuchi_Castle_Tower.jpg",
+      "author": "Akonnchiroll",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "052-kannonji",
+    "wikidataId": "Q2969462",
+    "location": {
+      "lat": 35.146027,
+      "lng": 136.157778
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kannonjij7.jpg/1280px-Kannonjij7.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannonjij7.jpg",
+      "author": "ブレイズマン",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "053-nijo",
+    "wikidataId": "Q1013399",
+    "location": {
+      "lat": 35.014167,
+      "lng": 135.7475
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nijo_Castle.jpg/1280px-Nijo_Castle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nijo_Castle.jpg",
+      "author": "Keith Pomakis",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    }
+  },
+  {
+    "id": "054-osaka",
+    "wikidataId": "Q321242",
+    "location": {
+      "lat": 34.687222,
+      "lng": 135.525833
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Osaka_Castle_02bs3200.jpg/1280px-Osaka_Castle_02bs3200.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_02bs3200.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "055-chihaya",
+    "wikidataId": "Q1149573",
+    "location": {
+      "lat": 34.417225,
+      "lng": 135.651197
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Chihaya_Castle3.jpg/1280px-Chihaya_Castle3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chihaya_Castle3.jpg",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "056-takeda",
+    "wikidataId": "Q8013060",
+    "location": {
+      "lat": 35.3005,
+      "lng": 134.829
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20130507_takeda_castle_10.jpg/1280px-20130507_takeda_castle_10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130507_takeda_castle_10.jpg",
+      "author": "Baku13",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "057-sasayama",
+    "wikidataId": "Q2760134",
+    "location": {
+      "lat": 35.073247,
+      "lng": 135.217722
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sasayama_Castle_20130507-03.jpg/1280px-Sasayama_Castle_20130507-03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sasayama_Castle_20130507-03.jpg",
+      "author": "Baku13",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "058-akashi",
+    "wikidataId": "Q1151831",
+    "location": {
+      "lat": 34.6525,
+      "lng": 134.991667
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Akashi_Castle_20200623.jpg/1280px-Akashi_Castle_20200623.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akashi_Castle_20200623.jpg",
+      "author": "KishujiRapid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
     "id": "059-himeji",
     "wikidataId": "Q188754",
-    "location": { "lat": 34.839444, "lng": 134.693611 },
+    "location": {
+      "lat": 34.839444,
+      "lng": 134.693611
+    },
     "photo": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Himeji_Castle%2C_Hy%C5%8Dgo_Prefecture%3B_August_2018_%2804%29.jpg/1280px-Himeji_Castle%2C_Hy%C5%8Dgo_Prefecture%3B_August_2018_%2804%29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Himeji_Castle%2C_Hy%C5%8Dgo_Prefecture%3B_August_2018_%2804%29.jpg/1280px-Himeji_Castle%2C_Hy%C5%8Dgo_Prefecture%3B_August_2018_%2804%29.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himeji_Castle,_Hy%C5%8Dgo_Prefecture;_August_2018_(04).jpg",
       "author": "_steffen",
       "license": "CC BY-SA 2.0",
@@ -24,15 +872,610 @@
     }
   },
   {
+    "id": "060-ako",
+    "wikidataId": "Q601598",
+    "location": {
+      "lat": 34.745669,
+      "lng": 134.388983
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/141115_Ako_Castle_Ako_Hyogo_pref_Japan01bs3.jpg/1280px-141115_Ako_Castle_Ako_Hyogo_pref_Japan01bs3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:141115_Ako_Castle_Ako_Hyogo_pref_Japan01bs3.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "061-takatori",
+    "wikidataId": "Q5369622",
+    "location": {
+      "lat": 34.429442,
+      "lng": 135.826825
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Takatori_Castle_2014b.JPG/1280px-Takatori_Castle_2014b.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takatori_Castle_2014b.JPG",
+      "author": "8-hachiro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "062-wakayama",
+    "wikidataId": "Q1151269",
+    "location": {
+      "lat": 34.2276,
+      "lng": 135.172
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Wakayama_Castle_2011_Kuruwa.jpg/1280px-Wakayama_Castle_2011_Kuruwa.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wakayama_Castle_2011_Kuruwa.jpg",
+      "author": "Wak89",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "063-tottori",
+    "wikidataId": "Q1073699",
+    "location": {
+      "lat": 35.5074,
+      "lng": 134.24
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Tottori_castle04_2816.jpg/1280px-Tottori_castle04_2816.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tottori_castle04_2816.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "064-matsue",
+    "wikidataId": "Q151776",
+    "location": {
+      "lat": 35.474978,
+      "lng": 133.050556
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Matsue_castle01bs4592.jpg/1280px-Matsue_castle01bs4592.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsue_castle01bs4592.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "065-gassan-toda",
+    "wikidataId": "Q1039004",
+    "location": {
+      "lat": 35.360967,
+      "lng": 133.184875
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Gassan_Toda_Castle_Gassan.jpg/1280px-Gassan_Toda_Castle_Gassan.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gassan_Toda_Castle_Gassan.jpg",
+      "author": "monado",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    }
+  },
+  {
+    "id": "066-tsuwano",
+    "wikidataId": "Q846305",
+    "location": {
+      "lat": 34.461108,
+      "lng": 131.763814
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TsuwanoJo.JPG/1280px-TsuwanoJo.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TsuwanoJo.JPG",
+      "author": "Mocchy",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "067-tsuyama",
+    "wikidataId": "Q767818",
+    "location": {
+      "lat": 35.062769,
+      "lng": 134.004953
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/%E6%B4%A5%E5%B1%B1%E5%9F%8E_%E5%82%99%E4%B8%AD%E6%AB%93%E3%81%A8%E6%A1%9C.jpg/1280px-%E6%B4%A5%E5%B1%B1%E5%9F%8E_%E5%82%99%E4%B8%AD%E6%AB%93%E3%81%A8%E6%A1%9C.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B4%A5%E5%B1%B1%E5%9F%8E_%E5%82%99%E4%B8%AD%E6%AB%93%E3%81%A8%E6%A1%9C.jpg",
+      "author": "denteru",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "id": "068-bitchu-matsuyama",
+    "wikidataId": "Q577273",
+    "location": {
+      "lat": 34.809089,
+      "lng": 133.622325
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bitchu_Matsuyama_Castle_1.JPG/1280px-Bitchu_Matsuyama_Castle_1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bitchu_Matsuyama_Castle_1.JPG",
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "069-kinojo",
+    "wikidataId": "Q1064626",
+    "location": {
+      "lat": 34.727694,
+      "lng": 133.767778
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kinojo_Nishi_mon_area.jpg/1280px-Kinojo_Nishi_mon_area.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kinojo_Nishi_mon_area.jpg",
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "070-okayama",
+    "wikidataId": "Q1013448",
+    "location": {
+      "lat": 34.665278,
+      "lng": 133.936111
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Okayama_Castle_02.jpg/1280px-Okayama_Castle_02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okayama_Castle_02.jpg",
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "071-fukuyama",
+    "wikidataId": "Q1071869",
+    "location": {
+      "lat": 34.491039,
+      "lng": 133.361122
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Fukuyamajyou7055.JPG/1280px-Fukuyamajyou7055.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukuyamajyou7055.JPG",
+      "author": "日:Jnn",
+      "license": "CC BY 2.1 jp",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.1/jp/deed.en"
+    }
+  },
+  {
+    "id": "072-yoshida-koriyama",
+    "wikidataId": "Q1036410",
+    "location": {
+      "lat": 34.674286,
+      "lng": 132.709589
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Yoshida-kouriyama_Castle_Honmaru.JPG/1280px-Yoshida-kouriyama_Castle_Honmaru.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshida-kouriyama_Castle_Honmaru.JPG",
+      "author": "TT mk2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "073-hiroshima",
+    "wikidataId": "Q41977",
+    "location": {
+      "lat": 34.40275,
+      "lng": 132.459028
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/HiroshimaCastle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HiroshimaCastle.jpg",
+      "author": "Fg2",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "074-iwakuni",
+    "wikidataId": "Q1156906",
+    "location": {
+      "lat": 34.175256,
+      "lng": 132.174231
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/20100724_Iwakuni_Castle_5262.jpg/1280px-20100724_Iwakuni_Castle_5262.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20100724_Iwakuni_Castle_5262.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "075-hagi",
+    "wikidataId": "Q1064830",
+    "location": {
+      "lat": 34.417592,
+      "lng": 131.382478
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hagi_Castle_oldphoto.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagi_Castle_oldphoto.jpg",
+      "author": "Unknown author",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "076-tokushima",
+    "wikidataId": "Q8011246",
+    "location": {
+      "lat": 34.075192,
+      "lng": 134.555275
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tokushima_castle03s3872.jpg/1280px-Tokushima_castle03s3872.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokushima_castle03s3872.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "077-takamatsu",
+    "wikidataId": "Q670725",
+    "location": {
+      "lat": 34.3504,
+      "lng": 134.052
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Takamatsu_castle23.jpg/1280px-Takamatsu_castle23.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takamatsu_castle23.jpg",
+      "author": "ブレイズマン",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "078-marugame",
+    "wikidataId": "Q250658",
+    "location": {
+      "lat": 34.286191,
+      "lng": 133.800194
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Marugame_Castle01.jpg/1280px-Marugame_Castle01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marugame_Castle01.jpg",
+      "author": "Toto-tarou",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "079-imabari",
+    "wikidataId": "Q1071856",
+    "location": {
+      "lat": 34.063336,
+      "lng": 133.006806
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Imabari_Castle_01.JPG/1280px-Imabari_Castle_01.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imabari_Castle_01.JPG",
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "080-yuzuki",
+    "wikidataId": "Q649463",
+    "location": {
+      "lat": 33.8486,
+      "lng": 132.787
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Yuzukijo_11.JPG/1280px-Yuzukijo_11.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuzukijo_11.JPG",
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "081-iyo-matsuyama",
+    "wikidataId": "Q981357",
+    "location": {
+      "lat": 33.845539,
+      "lng": 132.765722
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Marunouchi%2C_Matsuyama%2C_Ehime_Prefecture_790-0008%2C_Japan_-_panoramio_%2880%29.jpg/1280px-Marunouchi%2C_Matsuyama%2C_Ehime_Prefecture_790-0008%2C_Japan_-_panoramio_%2880%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marunouchi,_Matsuyama,_Ehime_Prefecture_790-0008,_Japan_-_panoramio_(80).jpg",
+      "author": "Masoud Akbari",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "082-ozu",
+    "wikidataId": "Q1036874",
+    "location": {
+      "lat": 33.5094,
+      "lng": 132.541
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ozu-_castle1.jpg/1280px-Ozu-_castle1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ozu-_castle1.jpg",
+      "author": "As6673",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "083-uwajima",
+    "wikidataId": "Q909515",
+    "location": {
+      "lat": 33.2195,
+      "lng": 132.565
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Uwajima-jo.JPG/1280px-Uwajima-jo.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uwajima-jo.JPG",
+      "author": "Original uploader was Vickerman625 at en.wikipedia",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "084-kochi",
+    "wikidataId": "Q1012815",
+    "location": {
+      "lat": 33.561111,
+      "lng": 133.531389
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kochi_Castle08s3872.jpg/1280px-Kochi_Castle08s3872.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kochi_Castle08s3872.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "085-fukuoka",
+    "wikidataId": "Q1143944",
+    "location": {
+      "lat": 33.584381,
+      "lng": 130.383103
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fukuoka_castle_2006_01.jpg/1280px-Fukuoka_castle_2006_01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukuoka_castle_2006_01.jpg",
+      "author": "Pontafon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "086-ono",
+    "wikidataId": "Q4503545",
+    "location": {
+      "lat": 33.5386,
+      "lng": 130.507
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hyakken-Ishigaki_stone_wall_%28one_of_the_Onojo-Castle_ruins%29.jpg/1280px-Hyakken-Ishigaki_stone_wall_%28one_of_the_Onojo-Castle_ruins%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyakken-Ishigaki_stone_wall_(one_of_the_Onojo-Castle_ruins).jpg",
+      "author": "Heartoftheworld",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "087-hizen-nagoya",
+    "wikidataId": "Q711685",
+    "location": {
+      "lat": 33.530316,
+      "lng": 129.869264
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/NagoyaC_hommaru.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NagoyaC_hommaru.jpg",
+      "author": "Aboshi at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "088-yoshinogari",
+    "wikidataId": "Q1049645",
+    "location": {
+      "lat": 33.325,
+      "lng": 130.384
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Yoshinogari-iseki_zenkei.JPG/1280px-Yoshinogari-iseki_zenkei.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshinogari-iseki_zenkei.JPG",
+      "author": "Saigen Jiro",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  {
+    "id": "089-saga",
+    "wikidataId": "Q1071095",
+    "location": {
+      "lat": 33.245744,
+      "lng": 130.302153
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Saga_castle_syatimon.JPG/1280px-Saga_castle_syatimon.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saga_castle_syatimon.JPG",
+      "author": "上条ジョー",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "090-hirado",
+    "wikidataId": "Q1191029",
+    "location": {
+      "lat": 33.36868,
+      "lng": 129.55752
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/HiradoCastle3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HiradoCastle3.jpg",
+      "author": "Fg2 at English Wikipedia",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "091-shimabara",
+    "wikidataId": "Q1322463",
+    "location": {
+      "lat": 32.789161,
+      "lng": 130.367222
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan01bs5.jpg/1280px-140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan01bs5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan01bs5.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
     "id": "092-kumamoto",
     "wikidataId": "Q613355",
-    "location": { "lat": 32.806064, "lng": 130.705972 },
+    "location": {
+      "lat": 32.806064,
+      "lng": 130.705972
+    },
     "photo": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Kumamotojo.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumamotojo.jpg",
       "author": "Birdman at Japanese Wikipedia",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "093-hitoyoshi",
+    "wikidataId": "Q8011484",
+    "location": {
+      "lat": 32.211083,
+      "lng": 130.766492
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Hitoyoshi_3.jpg/1280px-Hitoyoshi_3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hitoyoshi_3.jpg",
+      "author": "Fraxinus2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "094-oita-funai",
+    "wikidataId": "Q1142070",
+    "location": {
+      "lat": 33.24013,
+      "lng": 131.611417
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Funai_Castle02n4272.jpg/1280px-Funai_Castle02n4272.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funai_Castle02n4272.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "095-oka",
+    "wikidataId": "Q8010033",
+    "location": {
+      "lat": 32.969217,
+      "lng": 131.408069
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Okajoshi.jpg/1280px-Okajoshi.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okajoshi.jpg",
+      "author": "As6673",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "096-obi",
+    "wikidataId": "Q844044",
+    "location": {
+      "lat": 31.6291,
+      "lng": 131.35
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Obi%2C_Nichinan%2C_%C5%8Ctemon_Gate_of_Obi_Castle_01.jpg/1280px-Obi%2C_Nichinan%2C_%C5%8Ctemon_Gate_of_Obi_Castle_01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obi,_Nichinan,_%C5%8Ctemon_Gate_of_Obi_Castle_01.jpg",
+      "author": "Naokijp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "097-kagoshima",
+    "wikidataId": "Q1066957",
+    "location": {
+      "lat": 31.598485,
+      "lng": 130.554611
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Kagoshima_Castle_Goromon.jpg/1280px-Kagoshima_Castle_Goromon.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kagoshima_Castle_Goromon.jpg",
+      "author": "Sakoppi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "098-nakijin",
+    "wikidataId": "Q508866",
+    "location": {
+      "lat": 26.690833,
+      "lng": 127.930278
+    },
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Nakijinjyousi2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nakijinjyousi2.jpg",
+      "author": "沖縄発！役に立たない写真集",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "099-nakagusuku",
+    "wikidataId": "Q1013209",
+    "location": {
+      "lat": 26.283889,
+      "lng": 127.801389
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nakagusuku_Castle25bs3104.jpg/1280px-Nakagusuku_Castle25bs3104.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nakagusuku_Castle25bs3104.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "100-shuri",
+    "wikidataId": "Q907052",
+    "location": {
+      "lat": 26.217031,
+      "lng": 127.719475
+    },
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Naha_Shuri_Castle51s3s4200.jpg/1280px-Naha_Shuri_Castle51s3s4200.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naha_Shuri_Castle51s3s4200.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
     }
   }
 ]
