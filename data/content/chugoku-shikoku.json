@@ -1,1 +1,1051 @@
-[]
+[
+  {
+    "id": "063-tottori",
+    "nicknames": [{ "ja": "久松山城", "en": "Hisamatsuyama Castle" }],
+    "summary": "A “museum of castles”, where walls from the 16th century to the 1860s stand on one mountain. It is remembered for the siege of 1581, when Hideyoshi bought up the rice, blocked river and sea and starved the garrison until its commander Kikkawa Tsuneie gave his own life for his men’s. The Ikeda later ruled one of the larger domains from here. The great bridge and main gate were rebuilt in wood by 2025.",
+    "founded": {
+      "date": { "year": 1545, "circa": true },
+      "by": "Yamana Nobumichi",
+      "note": "Traditional. Recent research thinks it began as a siege fort of a rival branch, the Yamana of Tajima."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "lost",
+        "note": "A keep on the summit, first of three storeys and later lowered to two because of the wind, burned after a lightning strike in 1692. A three-storey turret at the foot then took its place; it was pulled down in the 1870s. The base of the summit keep remains."
+      },
+      "features": [
+        "A mountain castle on the 263 m Mount Kyūshō and a later castle at its foot",
+        "Every stage of stone walling, from rough stones to close-fitted blocks",
+        "A rounded, bulging supporting wall (makiishigaki) of about 1807, the only one at a castle in Japan",
+        "The Giboshi Bridge (2018) and the main gate Naka-no-gomon (2021–2025), rebuilt in wood",
+        "Taikōganaru, Hideyoshi’s headquarters in the siege, part of the same Historic Site",
+        "Jinpūkaku, a Western-style villa of 1907 in the grounds, an Important Cultural Property"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Yamana clan",
+        "nameJa": "山名氏",
+        "from": { "year": 1545, "circa": true },
+        "to": { "year": 1560, "circa": true },
+        "notableLords": ["Yamana Nobumichi"],
+        "note": "Traditional."
+      },
+      {
+        "name": "Takeda Takanobu",
+        "nameJa": "武田高信",
+        "from": { "year": 1560, "circa": true },
+        "to": { "year": 1573 },
+        "note": "The first lord known for certain."
+      },
+      {
+        "name": "Yamana Toyokuni",
+        "nameJa": "山名豊国",
+        "from": { "year": 1573 },
+        "to": { "year": 1580 },
+        "note": "With interruptions by the Mōri and the Amago in 1573–1575."
+      },
+      {
+        "name": "Mōri clan (Kikkawa)",
+        "nameJa": "毛利氏（吉川氏）",
+        "from": { "year": 1580 },
+        "to": { "year": 1581 },
+        "notableLords": ["Kikkawa Tsuneie"]
+      },
+      {
+        "name": "Miyabe clan",
+        "nameJa": "宮部氏",
+        "from": { "year": 1581 },
+        "to": { "year": 1600 },
+        "notableLords": ["Miyabe Keijun", "Miyabe Nagafusa"]
+      },
+      {
+        "name": "Ikeda clan (line of Nagayoshi)",
+        "nameJa": "池田氏",
+        "from": { "year": 1600 },
+        "to": { "year": 1617 },
+        "notableLords": ["Ikeda Nagayoshi"]
+      },
+      {
+        "name": "Ikeda Mitsumasa",
+        "nameJa": "池田光政",
+        "from": { "year": 1617 },
+        "to": { "year": 1632 }
+      },
+      {
+        "name": "Ikeda clan (line of Mitsunaka)",
+        "nameJa": "池田氏",
+        "from": { "year": 1632 },
+        "to": { "year": 1871 },
+        "notableLords": ["Ikeda Mitsunaka"],
+        "note": "Twelve generations."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1545, "circa": true },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "By tradition Yamana Nobumichi, governor of Inaba, builds a mountain castle here as an outpost."
+      },
+      {
+        "date": { "year": 1573 },
+        "type": "siege",
+        "title": "Takeda Takanobu gives way",
+        "description": "Yamana Toyokuni attacks together with the exiled followers of the Amago under Yamanaka Yukimori. Takanobu, who is losing, makes peace and hands over the castle.",
+        "note": "The Agency for Cultural Affairs gives 1574.",
+        "conflict": {
+          "attackers": [
+            {
+              "side": "Yamana and Amago loyalists",
+              "commanders": ["Yamana Toyokuni", "Yamanaka Yukimori"]
+            }
+          ],
+          "defenders": [{ "side": "Takeda", "commanders": ["Takeda Takanobu"] }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1573 },
+        "type": "siege",
+        "title": "The Mōri attack",
+        "description": "Later in the year Kikkawa Motoharu attacks for the Mōri, and Toyokuni surrenders.",
+        "conflict": {
+          "attackers": [{ "side": "Mōri", "commanders": ["Kikkawa Motoharu"] }],
+          "defenders": [{ "side": "Yamana", "commanders": ["Yamana Toyokuni"] }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1574 },
+        "type": "siege",
+        "title": "The Amago loyalists return",
+        "description": "The Amago loyalists attack again, and the castle surrenders. They leave the next year, after the Mōri and the Yamana of Tajima have made peace, and Toyokuni is lord again.",
+        "conflict": {
+          "attackers": [{ "side": "Amago loyalists" }],
+          "defenders": [{ "side": "Mōri" }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1580 },
+        "type": "siege",
+        "title": "First campaign of Hideyoshi",
+        "description": "Hideyoshi comes against the castle for Oda Nobunaga, and Yamana Toyokuni submits. His retainers will not accept it; they drive him out and go over to the Mōri.",
+        "note": "Accounts differ: a siege of three months, or a quick agreement without any fighting that is described.",
+        "conflict": {
+          "war": "Oda conquest of the Chūgoku region",
+          "attackers": [{ "side": "Oda", "commanders": ["Hashiba Hideyoshi"] }],
+          "defenders": [{ "side": "Yamana", "commanders": ["Yamana Toyokuni"] }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1581 },
+        "type": "siege",
+        "title": "The starvation of Tottori",
+        "description": "Hideyoshi buys up the rice of the province, rings the castle with forts and blocks the river and the sea. Inside are the garrison and some 2,000 local people driven in by the war. A chronicle of the time reports that the starving ate the dead. Kikkawa Tsuneie takes his own life in return for theirs. Many who had lived through it died when they were given food.",
+        "note": "The garrison is put at 1,400 or 3,000 men, and the siege at three to more than four months.",
+        "conflict": {
+          "war": "Oda conquest of the Chūgoku region",
+          "attackers": [
+            {
+              "side": "Oda",
+              "commanders": ["Hashiba Hideyoshi", "Hashiba Hidenaga", "Kuroda Yoshitaka"],
+              "strength": "20,000"
+            }
+          ],
+          "defenders": [
+            {
+              "side": "Mōri",
+              "commanders": ["Kikkawa Tsuneie"],
+              "strength": "1,400 soldiers and over 2,000 local people"
+            }
+          ],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "siege",
+        "title": "After Sekigahara",
+        "description": "The lord Miyabe Nagafusa has joined the losing side. Kamei Korenori and others of the eastern army attack fiercely, and the castle surrenders.",
+        "conflict": {
+          "war": "Sekigahara campaign",
+          "attackers": [{ "side": "Eastern army", "commanders": ["Kamei Korenori"] }],
+          "defenders": [{ "side": "Miyabe (western army)" }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1602, "circa": true },
+        "type": "reconstruction",
+        "title": "Early modern castle",
+        "description": "Ikeda Nagayoshi rebuilds the castle."
+      },
+      {
+        "date": { "year": 1617 },
+        "type": "reconstruction",
+        "title": "Enlarged for 325,000 koku",
+        "description": "Ikeda Mitsumasa arrives with a far larger income and extends castle and town. The main gate and its bridge date from 1621."
+      },
+      {
+        "date": { "year": 1632 },
+        "type": "change-of-control",
+        "title": "Ikeda Mitsunaka",
+        "description": "Mitsumasa and Mitsunaka exchange Tottori and Okayama. Mitsunaka’s line stays to the end."
+      },
+      {
+        "date": { "year": 1692 },
+        "type": "disaster",
+        "title": "Keep burned",
+        "description": "Lightning burns down the keep on the summit. It is not rebuilt."
+      },
+      {
+        "date": { "year": 1720 },
+        "type": "disaster",
+        "title": "Great fire",
+        "description": "A fire in the town destroys most of the castle."
+      },
+      {
+        "date": { "year": 1849 },
+        "type": "construction",
+        "title": "Last extension",
+        "description": "The second bailey is widened, with a wall that climbs the slope."
+      },
+      {
+        "date": { "year": 1877, "endYear": 1879 },
+        "type": "destruction",
+        "title": "Castle demolished",
+        "description": "The buildings are sold and pulled down."
+      },
+      {
+        "date": { "year": 1943 },
+        "type": "disaster",
+        "title": "Tottori earthquake",
+        "description": "The earthquake brings down parts of the stone walls. The Ikeda family gives the castle to the city the next year."
+      },
+      {
+        "date": { "year": 1957, "month": 12, "day": 18 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle and Hideyoshi’s siege headquarters become a national Historic Site."
+      },
+      {
+        "date": { "year": 2018, "endYear": 2025 },
+        "type": "reconstruction",
+        "title": "Bridge and main gate",
+        "description": "The Giboshi Bridge (2018), the outer gate (2021) and the turret gate (2025) of the main entrance are rebuilt in wood."
+      }
+    ],
+    "visiting": {
+      "access": "From Tottori Station (JR) about 8 min by the Kururi loop bus (green course) to Jinpūkaku / Kenritsu Hakubutsukan. About 10 min on foot from the park to the second bailey, about 40 min to the summit.",
+      "openingHours": "No hours are stated for the ruins. Exhibition hall 鳥取城跡・仁風閣 展示館: 9:00–17:00, closed Mondays, the day after holidays and at New Year. Jinpūkaku is closed for repair for about five years from the end of 2023.",
+      "admission": "No fee is stated for the ruins; the exhibition hall is free.",
+      "bestSeason": "Spring for the cherry blossoms, autumn for the leaves.",
+      "website": "https://www.torican.jp/tottori-jouseki",
+      "stampLocation": "At the exhibition hall 鳥取城跡・仁風閣 展示館 in front of Jinpūkaku. When it is closed: at the prefectural museum beside it or at the city hall.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Tottori Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tottori_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "鳥取城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "鳥取城の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%9F%8E%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "鳥取城跡附太閤ヶ平 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/db/heritages/detail/191522",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "史跡鳥取城跡 leaflet — Tottori city",
+        "url": "https://www.city.tottori.lg.jp/uploaded/attachment/29319.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "鳥取城跡 — Tottori city tourism",
+        "url": "https://www.torican.jp/tottori-jouseki",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "鳥取城跡・久松公園 — Tottori city tourism",
+        "url": "https://www.torican.jp/spot/detail_1001.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "鳥取城跡・仁風閣 展示館",
+        "url": "https://www.tbz.or.jp/jinpuukaku/guide/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大手登城路復元 — Tottori city",
+        "url": "https://www.furusato-tax.jp/gcf/2547",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "064-matsue",
+    "nicknames": [{ "ja": "千鳥城", "en": "Chidori Castle" }],
+    "summary": "A black-boarded keep by Lake Shinji, one of Japan’s twelve originals and a National Treasure since 2015. Horio Yoshiharu built it in 1607–1611, when the old castle of Gassan-Toda proved too remote. The Matsudaira held it from 1638; the seventh of their line was the tea master Fumai. It was never attacked. In 1875 the keep was sold for 180 yen, and a farmer and a former samurai bought it back.",
+    "founded": {
+      "date": { "year": 1607 },
+      "by": "Horio Yoshiharu",
+      "note": "For his young grandson Tadaharu. His son Tadauji, whom Japanese Wikipedia names as builder, died in 1604 while the site was being chosen. A medieval fort, Suetsugu Castle, had stood on the hill."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "original",
+        "outerStoreys": 4,
+        "innerFloors": 5,
+        "basementFloors": 1,
+        "heightMetres": 30,
+        "note": "Finished by the first month of 1611, as two prayer tablets found again in 2012 prove. Repairs in 1738–1743 probably removed some of its gables. English Wikipedia counts five storeys outside and six levels inside."
+      },
+      "features": [
+        "Black weatherboards over most of the outside, and the largest surviving wooden shachi (2.08 m)",
+        "Pillars that run through two floors, used in place of one great central pillar",
+        "A well in the basement, the only one left inside a keep",
+        "Timbers thought to have been reused from Gassan-Toda Castle",
+        "Three turrets, rebuilt in wood in 2000–2001",
+        "Counted among Japan’s three great lake castles; its moat is brackish",
+        "Legend of a girl buried alive under the walls, and no Bon dance is held near the castle since"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Horio clan",
+        "nameJa": "堀尾氏",
+        "from": { "year": 1607 },
+        "to": { "year": 1633 },
+        "notableLords": ["Horio Yoshiharu", "Horio Tadaharu"]
+      },
+      {
+        "name": "Kyōgoku Tadataka",
+        "nameJa": "京極忠高",
+        "from": { "year": 1634 },
+        "to": { "year": 1637 }
+      },
+      {
+        "name": "Matsudaira clan",
+        "nameJa": "松平氏",
+        "from": { "year": 1638 },
+        "to": { "year": 1871 },
+        "notableLords": ["Matsudaira Naomasa", "Matsudaira Harusato (Fumai)"],
+        "note": "Ten generations."
+      },
+      {
+        "name": "Matsudaira family (private)",
+        "nameJa": "松平家",
+        "from": { "year": 1871 },
+        "to": { "year": 1927 },
+        "note": "The army used the buildings in the early 1870s."
+      },
+      { "name": "City of Matsue", "nameJa": "松江市", "from": { "year": 1927 } }
+    ],
+    "events": [
+      {
+        "date": { "year": 1600 },
+        "type": "other",
+        "title": "Horio in Izumo",
+        "description": "After Sekigahara Horio Tadauji receives Izumo and Oki. His seat at Gassan-Toda is poorly placed for trade and a town."
+      },
+      {
+        "date": { "year": 1607, "endYear": 1611 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "His father Yoshiharu builds the castle on the hill Kamedayama. Three of the five years go into the stone walls. Yoshiharu dies in the summer after it is finished."
+      },
+      {
+        "date": { "year": 1634 },
+        "type": "change-of-control",
+        "title": "Kyōgoku Tadataka",
+        "description": "The Horio have died out. Kyōgoku Tadataka takes over and completes the third bailey.",
+        "note": "English Wikipedia gives 1633."
+      },
+      {
+        "date": { "year": 1638 },
+        "type": "change-of-control",
+        "title": "Matsudaira Naomasa",
+        "description": "Tadataka has died without an heir. Naomasa, a grandson of Tokugawa Ieyasu, comes from Matsumoto.",
+        "note": "English Wikipedia gives 1637."
+      },
+      {
+        "date": { "year": 1738, "endYear": 1743 },
+        "type": "restoration",
+        "title": "Great repair",
+        "description": "The keep is repaired and probably takes on its present look."
+      },
+      {
+        "date": { "year": 1875 },
+        "type": "destruction",
+        "title": "Buildings sold",
+        "description": "All buildings except the keep are sold and pulled down. The keep too is sold, for 180 yen, but the farmer 勝部本右衛門 and the former samurai 高城権八 raise the money to save it."
+      },
+      {
+        "date": { "year": 1894 },
+        "type": "restoration",
+        "title": "Repair with public gifts",
+        "description": "The keep is repaired with donations."
+      },
+      {
+        "date": { "year": 1927 },
+        "type": "change-of-control",
+        "title": "Given to the city",
+        "description": "The Matsudaira give the castle to Matsue, and it becomes a park."
+      },
+      {
+        "date": { "year": 1934, "month": 5, "day": 1 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site. The keep becomes a National Treasure under the law of the time in 1935 and an Important Cultural Property in 1950."
+      },
+      {
+        "date": { "year": 1950, "endYear": 1955 },
+        "type": "restoration",
+        "title": "Keep dismantled and repaired",
+        "description": "The keep is taken apart, repaired and put together again."
+      },
+      {
+        "date": { "year": 2000, "endYear": 2001 },
+        "type": "reconstruction",
+        "title": "Three turrets",
+        "description": "The south, middle and drum turrets are rebuilt in wood."
+      },
+      {
+        "date": { "year": 2015, "month": 7, "day": 8 },
+        "type": "designation",
+        "title": "National Treasure",
+        "description": "With the prayer tablets as proof of its date, the keep becomes the fifth to be a National Treasure.",
+        "note": "English Wikipedia gives 9 July."
+      }
+    ],
+    "visiting": {
+      "access": "From Matsue Station (JR) by the Lakeline bus, 10 min to the castle’s main gate (松江城大手前), then 1 min on foot.",
+      "openingHours": "Keep: April to September 8:30–18:00, October to March 8:30–17:00 (last entry 30 min earlier), all year. Repairs from June 2027 to December 2030 will close it for about four months at the start and again at the end.",
+      "admission": "Keep: adults ¥1,200, up to junior high school free. The grounds of the main bailey are free.",
+      "bestSeason": "Late March to mid-April for the cherry blossoms and the castle festival; October for the lantern festival.",
+      "website": "https://www.matsue-castle.jp/",
+      "stampLocation": "Inside the keep, to the left of the reception counter.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Matsue Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Matsue_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松江城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴史 — Matsue Castle",
+        "url": "https://www.matsue-castle.jp/highlight/history",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "外観 — Matsue Castle",
+        "url": "https://www.matsue-castle.jp/highlight/exterior",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "内部 — Matsue Castle",
+        "url": "https://www.matsue-castle.jp/highlight/inside",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "城郭 — Matsue Castle",
+        "url": "https://www.matsue-castle.jp/highlight/citadel",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "逸話 — Matsue Castle",
+        "url": "https://www.matsue-castle.jp/highlight/anecdote",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Matsue Castle",
+        "url": "https://www.matsue-castle.jp/userguide/index",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "よくある質問 — Matsue Castle",
+        "url": "https://www.matsue-castle.jp/faq/index",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "イベント — Matsue Castle",
+        "url": "https://www.matsue-castle.jp/event/index",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "修理のお知らせ — Matsue Castle",
+        "url": "https://www.matsue-castle.jp/news/archives/165",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松江城天守 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/db/heritages/detail/195610",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "史跡松江城の概要 — Matsue city",
+        "url": "https://www.city.matsue.lg.jp/material/files/group/34/05_gaiyou.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松江城天守の修理 — Matsue city",
+        "url": "https://www.city.matsue.lg.jp/material/files/group/34/20260729_bassui2.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松江城天守の国宝指定 — Shimane prefecture",
+        "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/event/kokuhou/",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["national-treasure", "historic-site"]
+  },
+  {
+    "id": "065-gassan-toda",
+    "nicknames": [
+      { "ja": "富田城", "en": "Toda Castle" },
+      { "ja": "月山城", "en": "Gassan Castle" }
+    ],
+    "summary": "The mountain stronghold of the Amago, who at their height held sway over eleven provinces. It is sometimes counted among Japan’s five great mountain castles. The Ōuchi failed before it in 1543. Mōri Motonari starved it into surrender in 1566, and Yamanaka Yukimori fought in vain to win it back for his fallen lords. When the Horio moved to Matsue in 1611 it was abandoned.",
+    "founded": {
+      "date": { "year": 1185, "circa": true },
+      "by": "Unknown",
+      "note": "Founder and date are unknown; the first buildings are believed to be of the 12th century. Legend names Taira no Kagekiyo. The first lord known to history is Sasaki Yoshikiyo, in 1221."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "never-built",
+        "note": "No keep is recorded. A Japan Tourism Agency text believes that a three-storey tower stood on the summit."
+      },
+      "features": [
+        "On Mount Gassan, about 190 m high, with some 500 terraces on a horseshoe of ridges",
+        "Three approaches that meet at the lord’s residence halfway up; from there only one steep path, the Seven Bends (七曲り), leads to the summit",
+        "Stone walls of about 1591–1611, by the Kikkawa or the Horio",
+        "A great earth bank about 130 m long and 7 m high",
+        "A main house and guardroom rebuilt from excavations",
+        "A statue of Yamanaka Yukimori",
+        "Timbers from here are thought to have been reused in the keep of Matsue"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Sasaki clan and its Toda branch",
+        "nameJa": "佐々木氏・富田氏",
+        "from": { "year": 1221 },
+        "to": { "year": 1350, "circa": true },
+        "notableLords": ["Sasaki Yoshikiyo"]
+      },
+      {
+        "name": "Yamana clan",
+        "nameJa": "山名氏",
+        "from": { "year": 1364, "circa": true },
+        "to": { "year": 1391 }
+      },
+      {
+        "name": "Kyōgoku clan (Amago as deputies)",
+        "nameJa": "京極氏（尼子氏）",
+        "from": { "year": 1392, "circa": true },
+        "to": { "year": 1484 },
+        "notableLords": ["Amago Mochihisa", "Amago Kiyosada"]
+      },
+      {
+        "name": "Enya Kamon-no-suke",
+        "nameJa": "塩冶掃部介",
+        "from": { "year": 1484 },
+        "to": { "year": 1486 }
+      },
+      {
+        "name": "Amago clan",
+        "nameJa": "尼子氏",
+        "from": { "year": 1486 },
+        "to": { "year": 1566 },
+        "notableLords": ["Amago Tsunehisa", "Amago Haruhisa", "Amago Yoshihisa"]
+      },
+      {
+        "name": "Mōri clan",
+        "nameJa": "毛利氏",
+        "from": { "year": 1566 },
+        "to": { "year": 1591 },
+        "notableLords": ["Amano Takashige (castellan)", "Mōri Motoaki", "Mōri Motoyasu"]
+      },
+      {
+        "name": "Kikkawa Hiroie",
+        "nameJa": "吉川広家",
+        "from": { "year": 1591 },
+        "to": { "year": 1600 }
+      },
+      {
+        "name": "Horio clan",
+        "nameJa": "堀尾氏",
+        "from": { "year": 1600 },
+        "to": { "year": 1611 },
+        "notableLords": ["Horio Tadauji", "Horio Yoshiharu"]
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1221 },
+        "type": "change-of-control",
+        "title": "Sasaki Yoshikiyo",
+        "description": "After the Jōkyū War Sasaki Yoshikiyo becomes governor of Izumo and Oki and enters the castle."
+      },
+      {
+        "date": { "year": 1476 },
+        "type": "siege",
+        "title": "Attack by a local uprising",
+        "description": "Warriors and villagers of the Nōgi district rise and attack the castle of Amago Kiyosada.",
+        "note": "The outcome is not stated, but the Amago were still in charge until 1484.",
+        "conflict": {
+          "attackers": [{ "side": "Nōgi district uprising" }],
+          "defenders": [{ "side": "Amago", "commanders": ["Amago Kiyosada"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1484 },
+        "type": "change-of-control",
+        "title": "Amago Tsunehisa dismissed",
+        "description": "Tsunehisa loses his post as deputy governor and has to leave."
+      },
+      {
+        "date": { "year": 1486 },
+        "type": "siege",
+        "title": "Tsunehisa takes the castle back",
+        "description": "Tsunehisa takes the castle by surprise, and Enya Kamon-no-suke is killed. By tradition his men got in dressed as festival dancers.",
+        "conflict": {
+          "attackers": [{ "side": "Amago", "commanders": ["Amago Tsunehisa"] }],
+          "defenders": [{ "side": "Enya", "commanders": ["Enya Kamon-no-suke"] }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1543 },
+        "type": "siege",
+        "title": "First siege: the Ōuchi fail",
+        "description": "Ōuchi Yoshitaka sets out in 1542 and attacks the next spring, with Mōri Motonari in his army. His supplies are cut and several local lords go back to the Amago. In the retreat his heir Harumochi drowns and Motonari barely gets away.",
+        "conflict": {
+          "war": "Ōuchi–Amago war",
+          "attackers": [
+            { "side": "Ōuchi", "commanders": ["Ōuchi Yoshitaka", "Sue Takafusa", "Mōri Motonari"] }
+          ],
+          "defenders": [{ "side": "Amago", "commanders": ["Amago Haruhisa", "Amago Kunihisa"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1554 },
+        "type": "other",
+        "title": "Haruhisa destroys the Shingū band",
+        "description": "Amago Haruhisa wipes out the Shingū band (新宮党), a powerful branch of his own family."
+      },
+      {
+        "date": { "year": 1565, "endYear": 1566 },
+        "type": "siege",
+        "title": "Second siege: end of the Amago",
+        "description": "Mōri Motonari attacks through all three entrances in the spring of 1565 and is held off. He then cuts the castle off. Yamanaka Yukimori is said to have won a duel with one of the Mōri’s men, but food runs out, and Amago Yoshihisa surrenders late in 1566. His life is spared.",
+        "note": "Dates are in the Japanese calendar. Just over 300 men are said to have been left at the end.",
+        "conflict": {
+          "war": "Mōri conquest of Izumo",
+          "attackers": [
+            {
+              "side": "Mōri",
+              "commanders": ["Mōri Motonari", "Kikkawa Motoharu", "Kobayakawa Takakage"]
+            }
+          ],
+          "defenders": [
+            { "side": "Amago", "commanders": ["Amago Yoshihisa", "Yamanaka Yukimori"] }
+          ],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1569, "endYear": 1570 },
+        "type": "siege",
+        "title": "Third siege: the Amago try to return",
+        "description": "Yamanaka Yukimori and Amago Katsuhisa land in Izumo and besiege the castle. The small garrison under Amano Takashige lures one force into a trap with a false surrender. After the victory at Fubeyama a Mōri army relieves the castle in March 1570.",
+        "conflict": {
+          "war": "Amago restoration campaign",
+          "attackers": [
+            {
+              "side": "Amago loyalists",
+              "commanders": ["Amago Katsuhisa", "Yamanaka Yukimori", "Tachihara Hisatsuna"],
+              "strength": "More than 6,000"
+            }
+          ],
+          "defenders": [{ "side": "Mōri", "commanders": ["Amano Takashige"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1591 },
+        "type": "reconstruction",
+        "title": "Kikkawa Hiroie",
+        "description": "Kikkawa Hiroie receives the castle and begins stone walls and tiled turrets.",
+        "note": "Excavated walls are now thought to be mostly work of the Horio, after 1600."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "Horio clan",
+        "description": "After Sekigahara Horio Tadauji and his father Yoshiharu receive Izumo and Oki and enter the castle."
+      },
+      {
+        "date": { "year": 1611 },
+        "type": "destruction",
+        "title": "Abandoned for Matsue",
+        "description": "The Horio move to their new castle at Matsue. Excavations show that walls were pulled down on purpose.",
+        "note": "Shimane prefecture connects the end of the castle with the order of 1615 that left one castle to a province."
+      },
+      {
+        "date": { "year": 1666 },
+        "type": "disaster",
+        "title": "Town washed away",
+        "description": "A flood destroys the old castle town by the river."
+      },
+      {
+        "date": { "year": 1934, "month": 1, "day": 22 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 2014, "endYear": 2022, "circa": true },
+        "type": "restoration",
+        "title": "Castle laid out again",
+        "description": "The castle is restored in a large programme.",
+        "note": "Sources give 2014–2019 or 2015–2022."
+      }
+    ],
+    "visiting": {
+      "access": "From Yasugi Station (JR) about 30 min by the Yellow Bus to Gassan-iriguchi (月山入口). 15 min by car from the Yasugi interchange.",
+      "openingHours": "Castle: always open. Yasugi City Museum of History at the foot: 9:30–17:00 (last entry 16:30), closed Tuesdays and 29 December to 3 January.",
+      "admission": "Castle free. Museum: adults ¥300, university students ¥150, high school age and under free.",
+      "website": "https://yasugi-kankou.com/spot/gassan-toda-castle-ruins/",
+      "stampLocation": "At the Yasugi City Museum of History (安来市立歴史資料館) at the foot; on closed days in front of its entrance.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Gassantoda Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gassantoda_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "月山富田城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%B1%B1%E5%AF%8C%E7%94%B0%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "月山富田城の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%B1%B1%E5%AF%8C%E7%94%B0%E5%9F%8E%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "月山富田城跡 — Yasugi Tourism Association",
+        "url": "https://yasugi-kankou.com/spot/gassan-toda-castle-ruins/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "尼子氏解説 — Yasugi Tourism Association",
+        "url": "https://yasugi-kankou.com/amagokaisetsu/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "尼子一族盛衰記 — Yasugi Tourism Association",
+        "url": "https://yasugi-kankou.com/amagoitizokuseisuiki/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "安来市立歴史資料館 — Yasugi Tourism Association",
+        "url": "https://yasugi-kankou.com/spot/yasugishirekishishiryoukan/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "安来市立歴史資料館 — Yasugi city",
+        "url": "https://www.city.yasugi.shimane.jp/kurashi/bunka/others/yasugi_rekishi.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "富田城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/139134",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "富田城跡 — Shimane prefecture",
+        "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shiseki/shisekidesu/shiseki02.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "月山富田城跡 — Shimane tourism",
+        "url": "https://www.kankou-shimane.com/destination/20377",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Gassan-Toda Castle — Japan Tourism Agency",
+        "url": "https://www.mlit.go.jp/tagengo-db/R2-01643.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "066-tsuwano",
+    "nicknames": [
+      { "ja": "三本松城", "en": "Sanbonmatsu Castle" },
+      { "ja": "蕗城", "en": "Tsuwabuki Castle" }
+    ],
+    "summary": "Stone walls along a ridge 200 m above the town of Tsuwano, reached by a chairlift and in autumn often afloat on morning fog. The Yoshimi held the mountain for fourteen generations and in 1554 withstood Sue Harukata’s army for more than a hundred days. Sakazaki Naomori rebuilt the castle in stone from 1601. Its keep burned after a lightning strike in 1686, and the Kamei ruled without one until 1871.",
+    "founded": {
+      "date": { "year": 1295 },
+      "by": "Yoshimi Yoriyuki",
+      "note": "Said to have been finished by his son Yorinao in 1324. English Wikipedia gives 1282, the year Yoriyuki came to the area to guard the coast after the Mongol invasions."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "lost",
+        "outerStoreys": 3,
+        "note": "A three-storey keep of the early 17th century stood on the second bailey, not on the highest point, and burned in 1686. Its base remains."
+      },
+      "features": [
+        "High stone walls on a 362 m mountain",
+        "The Thirty-ken Platform (三十間台), the highest point, with the best view of the town",
+        "A separate outwork, the Oribe-maru, 244 m to the north",
+        "Dry moats of the older castle, 88 in all, along about 2 km of ridge",
+        "Two turrets of the lord’s residence, still standing at the foot of the mountain",
+        "The Taikodani Inari shrine, founded in the castle grounds in 1773"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Yoshimi clan",
+        "nameJa": "吉見氏",
+        "from": { "year": 1295 },
+        "to": { "year": 1600 },
+        "notableLords": ["Yoshimi Yoriyuki", "Yoshimi Masayori"],
+        "note": "Vassals of the Ōuchi, later of the Mōri."
+      },
+      {
+        "name": "Sakazaki Naomori",
+        "nameJa": "坂崎直盛",
+        "from": { "year": 1601 },
+        "to": { "year": 1616 }
+      },
+      {
+        "name": "Kamei clan",
+        "nameJa": "亀井氏",
+        "from": { "year": 1617 },
+        "to": { "year": 1871 },
+        "notableLords": ["Kamei Masanori", "Kamei Koremi"],
+        "note": "Eleven generations."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1295, "endYear": 1324 },
+        "type": "construction",
+        "title": "First castle",
+        "description": "Yoshimi Yoriyuki, sent to guard the coast after the Mongol invasions, begins a castle on the mountain. His son Yorinao finishes it.",
+        "note": "Traditional dates."
+      },
+      {
+        "date": { "year": 1554 },
+        "type": "siege",
+        "title": "Siege of Sanbonmatsu Castle",
+        "description": "Yoshimi Masayori has risen against Sue Harukata, who overthrew the Ōuchi lord, his brother-in-law. Harukata surrounds the castle from spring to autumn and attacks again and again without success. When Mōri Motonari turns on him he makes peace, and Masayori gives his son as a hostage.",
+        "note": "War tales give the attackers 50,000 men. The length is put at more than 100 days to five months.",
+        "conflict": {
+          "war": "Sue Harukata’s campaign against the Yoshimi",
+          "attackers": [
+            {
+              "side": "Ōuchi and Sue",
+              "commanders": ["Sue Harukata", "Ōuchi Yoshinaga", "Masuda Fujikane"],
+              "strength": "15,000–20,000 (modern estimates)"
+            }
+          ],
+          "defenders": [
+            { "side": "Yoshimi", "commanders": ["Yoshimi Masayori"], "strength": "About 1,200" }
+          ],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1557, "circa": true },
+        "type": "other",
+        "title": "With the Mōri",
+        "description": "After the fall of Sue Harukata the Yoshimi become vassals of the Mōri."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "The Yoshimi leave",
+        "description": "After Sekigahara the Yoshimi leave for Hagi, the new seat of their lords the Mōri."
+      },
+      {
+        "date": { "year": 1601 },
+        "type": "reconstruction",
+        "title": "Stone castle",
+        "description": "Sakazaki Naomori receives Tsuwano and rebuilds the castle in stone, with a keep. He moves its front from the west to the east."
+      },
+      {
+        "date": { "year": 1616 },
+        "type": "other",
+        "title": "The Senhime incident",
+        "description": "Sakazaki dies in an incident around Senhime (千姫), and his family loses the domain.",
+        "note": "By his own hand or killed by his retainers."
+      },
+      {
+        "date": { "year": 1617 },
+        "type": "change-of-control",
+        "title": "Kamei clan",
+        "description": "Kamei Masanori arrives from Shikano. The Kamei build their residence at the foot of the mountain and lay out the town."
+      },
+      {
+        "date": { "year": 1686 },
+        "type": "disaster",
+        "title": "Keep burned",
+        "description": "Lightning burns down the keep. It is not rebuilt."
+      },
+      {
+        "date": { "year": 1773 },
+        "type": "other",
+        "title": "Inari shrine",
+        "description": "The Taikodani Inari shrine is founded in the castle grounds."
+      },
+      {
+        "date": { "year": 1871 },
+        "type": "other",
+        "title": "Early end of the domain",
+        "description": "The Tsuwano Domain gives itself up ahead of the general abolition of the domains."
+      },
+      {
+        "date": { "year": 1874 },
+        "type": "destruction",
+        "title": "Castle demolished",
+        "description": "The castle is sold to a merchant and its buildings are pulled down."
+      },
+      {
+        "date": { "year": 1942, "month": 10, "day": 14 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site. It is extended in 1972 and 2007."
+      },
+      {
+        "date": { "year": 1971 },
+        "type": "other",
+        "title": "Chairlift",
+        "description": "A chairlift up to the castle opens."
+      }
+    ],
+    "visiting": {
+      "access": "About 5 min by car from Tsuwano Station (JR Yamaguchi Line) to the chairlift, 5 min up, then about 20 min on foot. On foot from the lift’s base about 40 min.",
+      "openingHours": "No hours are stated for the ruins. Chairlift: 9:00–16:30 (last ride down 16:20); from December to February only on weekends, holidays and 1–3 January.",
+      "admission": "Chairlift return ¥700, primary school age and under ¥500.",
+      "bestSeason": "Autumn to winter, about 7:00 in the morning, for the castle above the fog.",
+      "website": "https://www.town.tsuwano.lg.jp/soshiki/shokokankoka/2/1/1/index.html",
+      "stampLocation": "At the base station of the chairlift, from 9:00, also on days when the lift does not run.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Tsuwano Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tsuwano_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "津和野城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%92%8C%E9%87%8E%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "三本松城の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9C%AC%E6%9D%BE%E5%9F%8E%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "津和野城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/163551",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "津和野城跡 — Tsuwano Town Board of Education",
+        "url": "https://tsuwano-bunka.net/cultural-property/detail_tsuwano-jo/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "津和野城跡観光リフト — Tsuwano town",
+        "url": "https://www.town.tsuwano.lg.jp/soshiki/shokokankoka/2/1/1/1662.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "津和野城跡 — Tsuwano town",
+        "url": "https://www.town.tsuwano.lg.jp/soshiki/shokokankoka/2/1/1/1/1738.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "朝霧 — Tsuwano town",
+        "url": "https://www.town.tsuwano.lg.jp/soshiki/shokokankoka/2/1/1/1/1665.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "津和野城跡 — Tsuwano Tourism Association",
+        "url": "https://tsuwano-kanko.net/info/tsuwanocastle/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "リフト — Tsuwano Tourism Association",
+        "url": "https://tsuwano-kanko.net/info/lift/",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  }
+]
