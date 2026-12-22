@@ -545,9 +545,9 @@
     ],
     "summary": "The mountain stronghold of the Amago, who at their height held sway over eleven provinces. It is sometimes counted among Japan’s five great mountain castles. The Ōuchi failed before it in 1543. Mōri Motonari starved it into surrender in 1566, and Yamanaka Yukimori fought in vain to win it back for his fallen lords. When the Horio moved to Matsue in 1611 it was abandoned.",
     "founded": {
-      "date": { "year": 1185, "circa": true },
-      "by": "Unknown",
-      "note": "Founder and date are unknown; the first buildings are believed to be of the 12th century. Legend names Taira no Kagekiyo. The first lord known to history is Sasaki Yoshikiyo, in 1221."
+      "date": { "year": 1156, "endYear": 1160, "circa": true },
+      "by": "Taira no Kagekiyo (legend)",
+      "note": "Founder and date are really unknown; the first buildings are believed to be of the 12th century. The first lord known to history is Sasaki Yoshikiyo, in 1221."
     },
     "architecture": {
       "castleType": "yamajiro",
