@@ -1966,5 +1966,872 @@
       }
     ],
     "designations": ["historic-site", "important-cultural-property"]
+  },
+  {
+    "id": "075-hagi",
+    "nicknames": [{ "ja": "指月城", "en": "Shizuki Castle" }],
+    "summary": "The seat of the Mōri after their defeat at Sekigahara had cost them most of their lands. Mōri Terumoto built it in 1604–1608 at the foot of Mount Shizuki, with the sea on three sides and a second castle on the summit. It was never attacked. In 1863 the lord moved to Yamaguchi, and in 1874 everything was pulled down; the bare base of the keep is still there. With the castle town it has been World Heritage since 2015.",
+    "founded": {
+      "date": { "year": 1604 },
+      "by": "Mōri Terumoto",
+      "note": "Completed in 1608. The Yoshimi, lords of Tsuwano, had an outwork on the mountain before."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "lost",
+        "outerStoreys": 5,
+        "innerFloors": 5,
+        "heightMetres": 14.4,
+        "note": "White-plastered, a smaller version of the keep of Hiroshima. Pulled down in 1874. The height is that of the Hagi Tourism Association; Japanese Wikipedia gives about 21 m. The stone base, about 11 m high, remains."
+      },
+      "features": [
+        "A castle on the flat with three moats, and a separate stronghold on Mount Shizuki, 143 m high",
+        "The curved keep base with its foundation stones",
+        "The row house of the Asa-Mōri residence (旧厚狭毛利家萩屋敷長屋), 51.5 m long, an Important Cultural Property",
+        "The North Main Gate of the third bailey, rebuilt in wood in 2004",
+        "A stretch of plastered wall with gun ports, rebuilt in 1965",
+        "The tea house of lord Mōri Takachika, moved here in the 1880s",
+        "The former third bailey, a protected quarter of samurai residences",
+        "In legend the retainers asked every New Year whether it was time to attack the Tokugawa, and the lord answered “not yet”"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Mōri clan",
+        "nameJa": "毛利氏",
+        "from": { "year": 1604 },
+        "to": { "year": 1863 },
+        "notableLords": ["Mōri Terumoto", "Mōri Takachika"],
+        "note": "Lords of the Chōshū Domain, which moved its seat to Yamaguchi in 1863."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1603 },
+        "type": "other",
+        "title": "Site chosen",
+        "description": "After Sekigahara the Mōri have lost Hiroshima and keep only the provinces Suō and Nagato. Terumoto offers the shogunate three sites, and the answer favours Hagi.",
+        "note": "It is often said that the shogunate forced the Mōri into this remote place; Japanese Wikipedia reports the view that this has no basis."
+      },
+      {
+        "date": { "year": 1604, "endYear": 1608 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Tidal flats beside the mountain are filled in and the castle goes up. Terumoto moves in during the first winter."
+      },
+      {
+        "date": { "year": 1605 },
+        "type": "other",
+        "title": "The Gorotaishi affair",
+        "description": "A theft of packing stones for the walls grows into a feud between two work teams and stops the building. Terumoto has two senior retainers, Kumagai Motonao and Amano Motonobu, put to death."
+      },
+      {
+        "date": { "year": 1622 },
+        "type": "construction",
+        "title": "Outer moat",
+        "description": "The outer moat is said to be finished. It is made narrower by 1739 as the town grows."
+      },
+      {
+        "date": { "year": 1768 },
+        "type": "restoration",
+        "title": "Keep repaired",
+        "description": "The keep is repaired and gets red tiles."
+      },
+      {
+        "date": { "year": 1863 },
+        "type": "other",
+        "title": "Seat moved to Yamaguchi",
+        "description": "Mōri Takachika moves the domain’s government to Yamaguchi without asking the shogunate.",
+        "note": "English Wikipedia explains the move by fear of attack from foreign ships."
+      },
+      {
+        "date": { "year": 1874 },
+        "type": "destruction",
+        "title": "Castle demolished",
+        "description": "The keep, the turrets and the other buildings are pulled down."
+      },
+      {
+        "date": { "year": 1876 },
+        "type": "other",
+        "title": "Hagi Rebellion",
+        "description": "Former samurai under Maebara Issei rise against the new government. They gather at the domain school and fight in the streets of the town.",
+        "note": "No fighting at the castle itself is mentioned."
+      },
+      {
+        "date": { "year": 1878 },
+        "type": "other",
+        "title": "Shrine and park",
+        "description": "The Shizukiyama Shrine (志都岐山神社) is founded in the main bailey, and the grounds become Shizuki Park."
+      },
+      {
+        "date": { "year": 1951, "month": 6, "day": 9 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site.",
+        "note": "The introduction of the English Wikipedia article gives 1924."
+      },
+      {
+        "date": { "year": 1965 },
+        "type": "reconstruction",
+        "title": "Walls",
+        "description": "Parts of the walls of the second bailey and the summit are rebuilt."
+      },
+      {
+        "date": { "year": 2004 },
+        "type": "reconstruction",
+        "title": "North Main Gate",
+        "description": "The main north gate of the third bailey is rebuilt in wood."
+      },
+      {
+        "date": { "year": 2015, "month": 7, "day": 5 },
+        "type": "designation",
+        "title": "UNESCO World Heritage",
+        "description": "With the castle town, Hagi becomes part of the World Heritage Site “Sites of Japan’s Meiji Industrial Revolution”."
+      }
+    ],
+    "visiting": {
+      "access": "By the loop bus Maaru, west route (¥100), to 萩城跡・指月公園入口, then 5 min on foot. 30 min on foot from Higashi-Hagi Station (JR). About 20 min more to the summit.",
+      "openingHours": "Shizuki Park: April to October 8:00–18:30, November to February 8:30–16:30, March 8:30–18:00. Open every day.",
+      "admission": "Adults and students from high school age ¥220, elementary and junior high school pupils ¥100; includes the Asa-Mōri row house.",
+      "bestSeason": "Late March to early April for about 600 cherry trees.",
+      "website": "https://www.hagishi.com/search/detail.php?d=100049",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Hagi Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hagi_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "萩城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "五郎太石事件 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E9%83%8E%E5%A4%AA%E7%9F%B3%E4%BA%8B%E4%BB%B6",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "萩の乱 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E3%81%AE%E4%B9%B1",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "萩城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/162238",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "萩城跡・指月公園 — Hagi Tourism Association",
+        "url": "https://www.hagishi.com/search/detail.php?d=100049",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "天守跡 — Hagi Tourism Association",
+        "url": "https://www.hagishi.com/search/detail.php?d=100050",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "指月山 — Hagi Tourism Association",
+        "url": "https://www.hagishi.com/search/detail.php?d=100052",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "花江茶亭 — Hagi Tourism Association",
+        "url": "https://www.hagishi.com/search/detail.php?d=100051",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "萩城跡 — Yamaguchi prefecture tourism",
+        "url": "https://yamaguchi-tourism.jp/spot/detail_14022.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["unesco-world-heritage", "historic-site", "important-cultural-property"]
+  },
+  {
+    "id": "076-tokushima",
+    "summary": "The castle of the Hachisuka, lords of Awa for fourteen generations. Hideyoshi himself chose the hill by the river mouth, and Hachisuka Iemasa built here in 1585–86. The walls are of local “blue stone”, which gives them a look of their own. The three-storey keep stood, for reasons unknown, not on the summit but halfway down. Demolition in 1875 spared only the Eagle Gate, which burned in the air raid of 1945 and was rebuilt in 1989.",
+    "founded": {
+      "date": { "year": 1585 },
+      "by": "Hachisuka Iemasa",
+      "note": "Completed in 1586, the year given by the Japan Castle Foundation. Hosokawa Yoriyuki had built a small castle, Iyama (渭山城), on the hill in 1385."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "lost",
+        "outerStoreys": 3,
+        "innerFloors": 3,
+        "note": "A first keep is said to have been pulled down in 1615–1624. A three-storey tower on the east second bailey then served as the keep until it was removed, by 1875."
+      },
+      "features": [
+        "Stone walls of local “blue stone”, a crystalline schist",
+        "Baileys in a row on the 61 m hill, and palaces at its foot",
+        "The garden of the front palace, by the warrior and tea master Ueda Sōko, a national Place of Scenic Beauty",
+        "The Eagle Gate (Washi-no-mon), rebuilt in 1989",
+        "Rivers that served as outer moats",
+        "The Castle Museum, with a boat of the domain from 1857, an Important Cultural Property"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Hosokawa clan (Iyama Castle)",
+        "nameJa": "細川氏",
+        "from": { "year": 1385 },
+        "notableLords": ["Hosokawa Yoriyuki"],
+        "note": "The lords changed often in the 16th century; the end of Hosokawa rule is not given."
+      },
+      {
+        "name": "Chōsokabe clan (Iyama Castle)",
+        "nameJa": "長宗我部氏",
+        "from": { "year": 1582, "circa": true },
+        "to": { "year": 1585 },
+        "notableLords": ["Yoshida Yasutoshi (commander)"],
+        "note": "The year follows the Chōsokabe conquest of Awa."
+      },
+      {
+        "name": "Hachisuka clan",
+        "nameJa": "蜂須賀氏",
+        "from": { "year": 1585 },
+        "to": { "year": 1871 },
+        "notableLords": ["Hachisuka Iemasa", "Hachisuka Yoshishige"],
+        "note": "Fourteen generations."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1385 },
+        "type": "construction",
+        "title": "Iyama Castle",
+        "description": "Hosokawa Yoriyuki builds a small castle and names the hill after the river Wei in China."
+      },
+      {
+        "date": { "year": 1585 },
+        "type": "change-of-control",
+        "title": "Fort abandoned",
+        "description": "Toyotomi Hideyoshi’s army invades Shikoku. After the fall of Kizu Castle the Chōsokabe commander leaves Iyama Castle and flees.",
+        "note": "No fighting at this castle is described."
+      },
+      {
+        "date": { "year": 1585, "endYear": 1586 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Hachisuka Iemasa receives Awa and builds a new castle on a site chosen by Hideyoshi. The place gets the name Tokushima."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "Occupied before Sekigahara",
+        "description": "The western army makes Iemasa become a monk and sends him to Mount Kōya, and Mōri troops hold the castle. His son Yoshishige fights on the Tokugawa side, and the family gets Awa back.",
+        "note": "No fighting at the castle is described."
+      },
+      {
+        "date": { "year": 1615 },
+        "type": "other",
+        "title": "Awaji added",
+        "description": "After the Osaka campaigns the Hachisuka also receive Awaji. With 257,000 koku theirs is the largest domain in Shikoku.",
+        "note": "English Wikipedia says that part of Awaji followed in 1617."
+      },
+      {
+        "date": { "year": 1615, "endYear": 1624, "circa": true },
+        "type": "reconstruction",
+        "title": "A keep halfway down",
+        "description": "The first keep is said to be pulled down. A three-storey tower on the east second bailey takes its place."
+      },
+      {
+        "date": { "year": 1875 },
+        "type": "destruction",
+        "title": "Castle demolished",
+        "description": "After the abolition order of 1873 all buildings are removed except the Eagle Gate."
+      },
+      {
+        "date": { "year": 1906, "month": 1, "day": 9 },
+        "type": "other",
+        "title": "Park opened",
+        "description": "The grounds become a park, in memory of the victory over Russia.",
+        "note": "English Wikipedia gives 1905."
+      },
+      {
+        "date": { "year": 1941, "month": 12, "day": 13 },
+        "type": "designation",
+        "title": "Garden protected",
+        "description": "The palace garden becomes a national Place of Scenic Beauty."
+      },
+      {
+        "date": { "year": 1945, "month": 7, "day": 4 },
+        "type": "destruction",
+        "title": "Air raid",
+        "description": "The Eagle Gate burns in an air raid."
+      },
+      {
+        "date": { "year": 1989 },
+        "type": "reconstruction",
+        "title": "Eagle Gate",
+        "description": "The gate is rebuilt for the city’s 100th anniversary.",
+        "note": "Its size and place differ slightly from the original."
+      },
+      {
+        "date": { "year": 2006, "month": 1, "day": 26 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site.",
+        "note": "The introduction of the English Wikipedia article gives 1957."
+      }
+    ],
+    "visiting": {
+      "access": "10 min on foot from Tokushima Station (JR).",
+      "openingHours": "No hours are stated for the park. Castle Museum: 9:30–17:00 (last entry 16:30), closed Mondays, the day after a public holiday and 28 December to 2 January. Palace garden: 9:00–17:00.",
+      "admission": "No fee is stated for the park. Museum with palace garden: adults ¥300, high school and university students ¥200, younger free. Garden only: adults ¥50, children ¥30.",
+      "website": "https://www.city.tokushima.tokushima.jp/johaku/",
+      "stampLocation": "At the reception of the Tokushima Castle Museum, the city’s Social Education Section (徳島市教育委員会社会教育課), or the office at the entrance of the park’s east car park.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Tokushima Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tokushima_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "徳島城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "徳島藩 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E8%97%A9",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "四国攻め — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD%E6%94%BB%E3%82%81",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "徳島城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/203606",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "徳島中央公園 — Tokushima city",
+        "url": "https://www.city.tokushima.tokushima.jp/shisetsu/park/chuo.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "とくしまヒストリー — Tokushima Castle Museum",
+        "url": "https://www.city.tokushima.tokushima.jp/smph/johaku/meihin/page02-00/tokushimahistory01.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Tokushima Castle Museum",
+        "url": "https://www.city.tokushima.tokushima.jp/johaku/riyoannai.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "徳島城博物館 — Tokushima prefecture tourism",
+        "url": "https://www.awanavi.jp/archives/spot/2892",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "077-takamatsu",
+    "nicknames": [{ "ja": "玉藻城", "en": "Tamamo Castle" }],
+    "summary": "A castle in the sea: its three moats are filled from the Seto Inland Sea, bream swim in them, and the lord could sail from his own water gate. Ikoma Chikamasa began it in 1588. The Matsudaira, close relatives of the shogun, added a new keep in 1670 and turrets that still stand. The city says it never saw battle; it opened its gates without a fight in 1868. The keep was taken down in 1884.",
+    "founded": {
+      "date": { "year": 1588 },
+      "by": "Ikoma Chikamasa",
+      "note": "Said to be finished in 1590. The design is attributed to Kuroda Yoshitaka, and also to Tōdō Takatora, Hosokawa Tadaoki or Kobayakawa Takakage."
+    },
+    "architecture": {
+      "castleType": "hirajiro",
+      "keep": {
+        "status": "lost",
+        "outerStoreys": 3,
+        "innerFloors": 4,
+        "basementFloors": 1,
+        "heightMetres": 26.6,
+        "note": "The keep of 1670, taken down in 1884 because of decay. Its top floor was wider than the one below, like that of Kokura. Japanese Wikipedia gives 24.5 m, and English Wikipedia five storeys. The city would like to rebuild it in wood and has offered a reward for documents on the inside."
+      },
+      "features": [
+        "Three moats filled with sea water; the north side once lay open to the sea",
+        "The Tsukimi turret (1676) and the Mizute water gate, from which the lords left by boat",
+        "The Ushitora turret (1677), moved here from the east bailey",
+        "A main bailey alone in the inner moat, reached by one roofed bridge",
+        "The Sakura Gate, rebuilt in wood in 2022",
+        "The villa Hiunkaku (1917), an Important Cultural Property, with a garden that is a Place of Scenic Beauty",
+        "One of Japan’s three great water castles, with Imabari and Nakatsu"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Ikoma clan",
+        "nameJa": "生駒氏",
+        "from": { "year": 1587 },
+        "to": { "year": 1640 },
+        "notableLords": ["Ikoma Chikamasa", "Ikoma Kazumasa", "Ikoma Masatoshi", "Ikoma Takatoshi"]
+      },
+      {
+        "name": "Neighbouring lords of Iyo",
+        "nameJa": "一柳氏・加藤氏・松平氏",
+        "from": { "year": 1640 },
+        "to": { "year": 1642 },
+        "note": "They shared the care of Sanuki. Which of them kept the castle is not stated."
+      },
+      {
+        "name": "Matsudaira clan (Mito branch)",
+        "nameJa": "松平氏",
+        "from": { "year": 1642 },
+        "to": { "year": 1869 },
+        "notableLords": ["Matsudaira Yorishige"],
+        "note": "Eleven generations. The family bought the castle back in 1890."
+      },
+      { "name": "City of Takamatsu", "nameJa": "高松市", "from": { "year": 1954 } }
+    ],
+    "events": [
+      {
+        "date": { "year": 1588, "endYear": 1590 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Ikoma Chikamasa, lord of Sanuki since 1587, builds a castle on the shore at Nohara and renames the place Takamatsu.",
+        "note": "The city only says that it took several years."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "other",
+        "title": "Father and son on opposite sides",
+        "description": "Before Sekigahara Chikamasa joins Ishida Mitsunari and his son Kazumasa joins Tokugawa Ieyasu. Kazumasa keeps Sanuki, and makes Takamatsu his seat in 1602."
+      },
+      {
+        "date": { "year": 1640 },
+        "type": "change-of-control",
+        "title": "The Ikoma feud",
+        "description": "After a feud among the retainers the Ikoma lose Sanuki and are sent to a small domain in Dewa.",
+        "note": "Japanese Wikipedia also gives 1639."
+      },
+      {
+        "date": { "year": 1642 },
+        "type": "change-of-control",
+        "title": "Matsudaira Yorishige",
+        "description": "Yorishige, a grandson of Ieyasu and elder brother of Tokugawa Mitsukuni, receives eastern Sanuki."
+      },
+      {
+        "date": { "year": 1670 },
+        "type": "reconstruction",
+        "title": "New keep",
+        "description": "Yorishige completes a new three-storey keep modelled on that of Kokura.",
+        "note": "Japanese Wikipedia gives 1669."
+      },
+      {
+        "date": { "year": 1671, "endYear": 1677 },
+        "type": "construction",
+        "title": "North and east baileys",
+        "description": "New baileys are laid out on land won from the sea. The Tsukimi turret is raised in 1676 and the Ushitora turret finished in 1677."
+      },
+      {
+        "date": { "year": 1868 },
+        "type": "change-of-control",
+        "title": "Bloodless surrender",
+        "description": "The domain has fought for the shogunate at Toba-Fushimi and is declared an enemy of the court. Two chief retainers take their own lives in atonement, and the castle opens to imperial forces led by Tosa. It is later given back.",
+        "note": "No fighting took place."
+      },
+      {
+        "date": { "year": 1884 },
+        "type": "destruction",
+        "title": "Keep taken down",
+        "description": "The decayed keep is taken down."
+      },
+      {
+        "date": { "year": 1890 },
+        "type": "change-of-control",
+        "title": "Back to the Matsudaira",
+        "description": "The army, owner since 1870, sells the castle to its former lords."
+      },
+      {
+        "date": { "year": 1917 },
+        "type": "construction",
+        "title": "Hiunkaku",
+        "description": "The Matsudaira complete a villa in the third bailey."
+      },
+      {
+        "date": { "year": 1945 },
+        "type": "destruction",
+        "title": "Air raid",
+        "description": "The Sakura Gate burns in the air raid of July 1945."
+      },
+      {
+        "date": { "year": 1950, "month": 8, "day": 29 },
+        "type": "designation",
+        "title": "Important Cultural Properties",
+        "description": "Two turrets, the water gate and a connecting turret become Important Cultural Properties. They had been National Treasures under the older law since 1947."
+      },
+      {
+        "date": { "year": 1955, "month": 3, "day": 2 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site. In May it opens as Tamamo Park."
+      },
+      {
+        "date": { "year": 2006, "endYear": 2013 },
+        "type": "restoration",
+        "title": "Keep base rebuilt",
+        "description": "The base of the keep is taken apart and rebuilt. In its cellar 58 foundation stones and four post holes are found."
+      },
+      {
+        "date": { "year": 2019, "endYear": 2022 },
+        "type": "reconstruction",
+        "title": "Sakura Gate",
+        "description": "The gate burned in 1945 is rebuilt in wood."
+      }
+    ],
+    "visiting": {
+      "access": "3–5 min on foot from Takamatsu Station (JR); 2 min from Takamatsu-Chikkō Station (Kotoden).",
+      "openingHours": "Tamamo Park, west gate: from 5:30–7:00 to 17:00–19:00, depending on the month. East gate: April to September 7:00–18:00, October to March 8:30–17:00. Closed 29–31 December.",
+      "admission": "Adults ¥300; under 18 and school pupils free.",
+      "bestSeason": "Spring, when the cherry grounds are open free in the evening.",
+      "website": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/index.html",
+      "stampLocation": "At the east and west entrances of Tamamo Park, or at the park office (玉藻公園管理事務所).",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Takamatsu Castle (Sanuki) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takamatsu_Castle_(Sanuki)",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松城 (讃岐国) — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9D%BE%E5%9F%8E_(%E8%AE%83%E5%B2%90%E5%9B%BD)",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松藩 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9D%BE%E8%97%A9",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/211260",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "史跡高松城跡 — Takamatsu city",
+        "url": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/shisetsu/park/tamamo/bunzai201806051.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松城 年表 — Takamatsu city",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/nenpyo.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松城 城主 — Takamatsu city",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/joshu.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松城 天守 — Takamatsu city",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/tenshu.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松城 北之丸 — Takamatsu city",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/kitanomaru.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松城 桜御門 — Takamatsu city",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/bunzai_up2022004380.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松城 利用案内 — Takamatsu city",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高松城 アクセス — Takamatsu city",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/bunzai201806.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "史跡高松城跡 玉藻公園 — Kagawa Prefecture Tourism Association",
+        "url": "https://www.my-kagawa.jp/point/285/",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["important-cultural-property", "historic-site"]
+  },
+  {
+    "id": "078-marugame",
+    "nicknames": [
+      { "ja": "亀山城", "en": "Kameyama Castle" },
+      { "ja": "蓬莱城", "en": "Hōrai Castle" }
+    ],
+    "summary": "A small keep on top of an enormous staircase of stone. The walls of Marugame climb a 66 m hill in tiers that add up to about 60 m, called the highest in Japan in total. The Ikoma built a first castle here in 1597 and had to close it in 1615. The Yamazaki rebuilt it from 1643, and the Kyōgoku completed the keep in 1660, the smallest of the twelve originals. Part of the walls collapsed in 2018; repairs are planned to end in 2031.",
+    "founded": {
+      "date": { "year": 1597 },
+      "by": "Ikoma Chikamasa and Ikoma Kazumasa",
+      "note": "The present castle was built by Yamazaki Ieharu from 1643. A fort of the Nara clan is said to have stood on the hill before."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "original",
+        "outerStoreys": 3,
+        "innerFloors": 3,
+        "heightMetres": 15,
+        "note": "Completed in 1660. Formally it was called a three-storey turret. The Agency for Cultural Affairs dates it 1643–1660."
+      },
+      "features": [
+        "Tiers of stone walls with the curve called “fan slope”; the highest single section is about 22 m",
+        "The First and Second Main Gates of about 1670, Important Cultural Properties like the keep",
+        "The front gate, guardhouse and row house of the lord’s residence",
+        "Baileys that wind up the hill in a spiral inside a square moat",
+        "With Hirosaki and Kōchi the only castle that keeps both its keep and its main gate",
+        "In legend a tofu seller was buried alive under the walls and can be heard on rainy nights"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Ikoma clan",
+        "nameJa": "生駒氏",
+        "from": { "year": 1597 },
+        "to": { "year": 1640 },
+        "notableLords": ["Ikoma Chikamasa", "Ikoma Kazumasa"],
+        "note": "The castle was closed in 1615."
+      },
+      {
+        "name": "Yamazaki clan",
+        "nameJa": "山崎氏",
+        "from": { "year": 1641 },
+        "to": { "year": 1657 },
+        "notableLords": ["Yamazaki Ieharu"]
+      },
+      {
+        "name": "Kyōgoku clan",
+        "nameJa": "京極氏",
+        "from": { "year": 1658 },
+        "to": { "year": 1871 },
+        "notableLords": ["Kyōgoku Takakazu", "Kyōgoku Takatoyo"]
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1597, "endYear": 1602 },
+        "type": "construction",
+        "title": "First castle",
+        "description": "Ikoma Chikamasa and his son Kazumasa build a branch castle of Takamatsu to hold western Sanuki."
+      },
+      {
+        "date": { "year": 1615 },
+        "type": "other",
+        "title": "Castle closed",
+        "description": "The order that allows one castle to a province ends the first castle.",
+        "note": "Japanese Wikipedia says the lord hid it behind trees and so saved it from demolition."
+      },
+      {
+        "date": { "year": 1641 },
+        "type": "change-of-control",
+        "title": "Yamazaki Ieharu",
+        "description": "The Ikoma have lost Sanuki the year before. Ieharu receives the western part and picks the old castle as his seat."
+      },
+      {
+        "date": { "year": 1643 },
+        "type": "reconstruction",
+        "title": "Rebuilding begins",
+        "description": "Ieharu starts to rebuild. The shogunate gives him silver and excuses him from that year’s attendance in Edo."
+      },
+      {
+        "date": { "year": 1658 },
+        "type": "change-of-control",
+        "title": "Kyōgoku clan",
+        "description": "The Yamazaki have died out, and Kyōgoku Takakazu becomes lord."
+      },
+      {
+        "date": { "year": 1660 },
+        "type": "construction",
+        "title": "Keep completed",
+        "description": "The present keep is completed.",
+        "note": "Some research holds that turrets and walls were nearly complete under the Yamazaki."
+      },
+      {
+        "date": { "year": 1670 },
+        "type": "construction",
+        "title": "Main gate",
+        "description": "The main entrance is set on the north side, with the two gates that still stand.",
+        "note": "Japanese Wikipedia dates the change of front to 1660 and the end of the works to 1673."
+      },
+      {
+        "date": { "year": 1869 },
+        "type": "disaster",
+        "title": "Residence burned",
+        "description": "Fire destroys the lord’s residence and a turret."
+      },
+      {
+        "date": { "year": 1876, "endYear": 1877 },
+        "type": "destruction",
+        "title": "Turrets demolished",
+        "description": "Turrets and walls are pulled down. The keep and the main gate stay."
+      },
+      {
+        "date": { "year": 1919 },
+        "type": "other",
+        "title": "Park opened",
+        "description": "The city leases the hilltop from the army and opens a park."
+      },
+      {
+        "date": { "year": 1943, "month": 6, "day": 9 },
+        "type": "designation",
+        "title": "Keep protected",
+        "description": "The keep is protected as a National Treasure under the law of the time. Since 1950 it has been an Important Cultural Property; the main gates follow in 1957."
+      },
+      {
+        "date": { "year": 1950 },
+        "type": "restoration",
+        "title": "Keep repaired",
+        "description": "The keep has been taken apart and repaired."
+      },
+      {
+        "date": { "year": 1953, "month": 3, "day": 31 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 2018, "month": 10, "day": 8 },
+        "type": "disaster",
+        "title": "Walls collapse",
+        "description": "After heavy rain in July and typhoons, two large sections of wall on the south-west side fall on 8 and 9 October."
+      },
+      {
+        "date": { "year": 2019, "endYear": 2031 },
+        "type": "restoration",
+        "title": "Walls rebuilt",
+        "description": "The fallen walls are rebuilt. The work is planned to end in March 2031.",
+        "note": "As of the city’s schedule of June 2025. Older pages say 2028."
+      }
+    ],
+    "visiting": {
+      "access": "15 min on foot from Marugame Station (JR). From the main gate up a steep slope to the keep 15–20 min.",
+      "openingHours": "Grounds always open. Keep: 9:00–16:30 (last entry 16:00), no regular closing days.",
+      "admission": "No fee is mentioned for the grounds. Keep: adults ¥400, junior high school age and under free.",
+      "website": "https://www.city.marugame.lg.jp/site/castle/",
+      "stampLocation": "In the keep (9:00–16:30), and at the Marugame City Museum (丸亀市立資料館; 9:30–16:30, closed Mondays and holidays).",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Marugame Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marugame_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E4%BA%80%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/217529",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城天守 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/191123",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城大手一の門 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/148481",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 歴史 — Marugame city",
+        "url": "https://www.city.marugame.lg.jp/site/castle/2930.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 丸亀城とは — Marugame city",
+        "url": "https://www.city.marugame.lg.jp/site/castle/2907.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 石垣 — Marugame city",
+        "url": "https://www.city.marugame.lg.jp/site/castle/2920.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 石垣の崩落 — Marugame city",
+        "url": "https://www.city.marugame.lg.jp/site/castle/2922.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 石垣復旧の工程 — Marugame city",
+        "url": "https://www.city.marugame.lg.jp/site/castle/35414.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 利用案内 — Marugame city",
+        "url": "https://www.city.marugame.lg.jp/site/castle/7454.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 よくある質問 — Marugame city",
+        "url": "https://www.city.marugame.lg.jp/site/castle/8645.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 アクセス — Marugame city",
+        "url": "https://www.city.marugame.lg.jp/site/castle/2916.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 — Marugame Tourism Association",
+        "url": "https://www.love-marugame.jp/spot/295",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸亀城 pamphlet — Marugame Tourism Association",
+        "url": "https://www.love-marugame.jp/wsys/wp-content/uploads/2026/01/marugame-castle_202512.pdf",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["important-cultural-property", "historic-site"]
   }
 ]
