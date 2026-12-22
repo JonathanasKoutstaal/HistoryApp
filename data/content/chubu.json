@@ -3040,6 +3040,812 @@
     "designations": ["historic-site", "important-cultural-property"]
   },
   {
+    "id": "036-maruoka",
+    "nicknames": [{ "ja": "霞ヶ城", "en": "Kasumi-ga-jō (Mist Castle)" }],
+    "summary": "A small hilltop castle with one of Japan’s twelve surviving keeps, the only one in the Hokuriku region and the only one roofed with stone tiles. Shibata Katsutoyo founded the castle in 1576. The keep was long called the oldest in Japan, but a survey published in 2019 dates it to about 1628. An earthquake threw it down completely in 1948; it was put up again by 1955 with most of its own timbers.",
+    "founded": {
+      "date": { "year": 1576 },
+      "by": "Shibata Katsutoyo",
+      "note": "Traditional. The castle’s own chronology says between 1576 and 1581. Nothing is known of the form of the first castle."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "original",
+        "outerStoreys": 2,
+        "innerFloors": 3,
+        "heightMetres": 18,
+        "note": "Dated by tree rings and other methods to 1624–1644, probably 1628. The keep collapsed in the 1948 earthquake and was rebuilt in 1951–1955 with more than 70% of its main timbers, on a base with a concrete core. The height includes about 6 m of stone base. An earlier keep is not ruled out."
+      },
+      "features": [
+        "More than 6,000 roof tiles cut from stone; the roof was first covered with wooden shingles",
+        "Very steep inside stairs (65° and 67°), climbed with the help of ropes",
+        "A keep base of rough, unworked stones",
+        "Openings for dropping stones and loopholes for guns and arrows",
+        "A five-sided moat once surrounded the hill; it was filled in from 1876",
+        "Legends of a serpent that hides the castle in mist, and of O-shizu, a widow said to be buried under the keep as a human pillar; repair work found no trace of her"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Shibata Katsutoyo",
+        "nameJa": "柴田勝豊",
+        "from": { "year": 1576 },
+        "to": { "year": 1582 }
+      },
+      {
+        "name": "Yasui Iekiyo",
+        "nameJa": "安井家清",
+        "from": { "year": 1582 },
+        "to": { "year": 1583 }
+      },
+      {
+        "name": "Aoyama clan",
+        "nameJa": "青山氏",
+        "from": { "year": 1583 },
+        "to": { "year": 1600 },
+        "notableLords": ["Aoyama Munekatsu"],
+        "note": "The lists of the city and the castle differ on the names and years of the lords."
+      },
+      {
+        "name": "Imamura Moritsugu",
+        "nameJa": "今村盛次",
+        "from": { "year": 1600 },
+        "to": { "year": 1612 },
+        "note": "Retainer of Yūki Hideyasu of Fukui. Other lists give 1601."
+      },
+      {
+        "name": "Honda clan",
+        "nameJa": "本多氏",
+        "from": { "year": 1612 },
+        "to": { "year": 1695 },
+        "notableLords": ["Honda Narishige", "Honda Shigeyoshi", "Honda Shigemasu"],
+        "note": "1613 in other lists."
+      },
+      {
+        "name": "Arima clan",
+        "nameJa": "有馬氏",
+        "from": { "year": 1695 },
+        "to": { "year": 1871 },
+        "notableLords": ["Arima Kiyosumi", "Arima Michizumi"]
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1576 },
+        "type": "construction",
+        "title": "Castle founded",
+        "description": "After Oda Nobunaga has put down the Ikkō uprising in Echizen, Shibata Katsuie’s nephew Katsutoyo moves here from Toyohara and builds a castle."
+      },
+      {
+        "date": { "year": 1578 },
+        "type": "other",
+        "title": "Unproven fight at the gate",
+        "description": "A retainer of Shibata Katsuie later claimed to have been first into Maruoka Castle and to have fought with the spear at its main gate.",
+        "note": "The city has found no source of the time that supports this. No other fighting at the castle is recorded."
+      },
+      {
+        "date": { "year": 1582 },
+        "type": "change-of-control",
+        "title": "Katsutoyo leaves",
+        "description": "Katsutoyo moves to Nagahama, and Yasui Iekiyo takes charge."
+      },
+      {
+        "date": { "year": 1583 },
+        "type": "change-of-control",
+        "title": "Aoyama",
+        "description": "Shibata Katsuie is destroyed. Echizen goes to Niwa Nagahide, and the Aoyama receive Maruoka."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "After Sekigahara",
+        "description": "The Aoyama sided with the losers and lose the castle. Imamura Moritsugu is put in charge."
+      },
+      {
+        "date": { "year": 1612 },
+        "type": "change-of-control",
+        "title": "Honda Narishige",
+        "description": "Imamura falls in a feud among the retainers of Fukui, and the shogunate sends Honda Narishige.",
+        "note": "1613 in other lists."
+      },
+      {
+        "date": { "year": 1624 },
+        "type": "other",
+        "title": "Maruoka Domain",
+        "description": "After the lord of Fukui is exiled, the Honda become independent lords of the Maruoka Domain."
+      },
+      {
+        "date": { "year": 1628, "circa": true },
+        "type": "construction",
+        "title": "Present keep",
+        "description": "The present keep is built, probably in this year.",
+        "note": "Until the survey it was thought to date from 1576."
+      },
+      {
+        "date": { "year": 1647, "circa": true },
+        "type": "construction",
+        "title": "Castle completed",
+        "description": "The castle and its moats are finished under Honda Shigeyoshi."
+      },
+      {
+        "date": { "year": 1695 },
+        "type": "change-of-control",
+        "title": "Arima",
+        "description": "The Honda lose the domain after a feud in their house. Arima Kiyosumi follows, and his family stays until the end of the domains."
+      },
+      {
+        "date": { "year": 1858 },
+        "type": "disaster",
+        "title": "Earthquake",
+        "description": "An earthquake badly damages the turrets and also the roof of the keep."
+      },
+      {
+        "date": { "year": 1871, "endYear": 1872 },
+        "type": "destruction",
+        "title": "Sold off",
+        "description": "The castle is sold. Everything but the keep is taken down or moved."
+      },
+      {
+        "date": { "year": 1901 },
+        "type": "restoration",
+        "title": "Keep given to the town",
+        "description": "The keep, bought back by local people, becomes a public hall of Maruoka town."
+      },
+      {
+        "date": { "year": 1934, "month": 1, "day": 30 },
+        "type": "designation",
+        "title": "National Treasure",
+        "description": "The keep becomes a National Treasure under the law of the time. Since 1950 it has been an Important Cultural Property."
+      },
+      {
+        "date": { "year": 1940, "endYear": 1942 },
+        "type": "restoration",
+        "title": "Dismantled and repaired",
+        "description": "The keep is taken apart and repaired. The records made now later allow it to be rebuilt."
+      },
+      {
+        "date": { "year": 1948, "month": 6 },
+        "type": "disaster",
+        "title": "Fukui earthquake",
+        "description": "A magnitude 7.1 earthquake brings down the keep and its stone base."
+      },
+      {
+        "date": { "year": 1951, "endYear": 1955 },
+        "type": "reconstruction",
+        "title": "Keep put up again",
+        "description": "The keep is rebuilt with most of its old timbers."
+      },
+      {
+        "date": { "year": 2019 },
+        "type": "other",
+        "title": "Keep dated",
+        "description": "On 26 March the city announces that the keep dates from the 1620s to 1640s."
+      },
+      {
+        "date": { "year": 2026 },
+        "type": "restoration",
+        "title": "Earthquake-proofing",
+        "description": "Repair and strengthening of the keep begins, planned to last until November 2027.",
+        "note": "One tourist page gives December 2025 as the start."
+      }
+    ],
+    "visiting": {
+      "access": "By bus to the stop Maruoka-jō: about 20 min from Awaraonsen Station (JR), or about 60 min direct from Fukui Station. About 10 min by car from the Maruoka interchange.",
+      "openingHours": "8:30–17:00 (last entry 16:30), all year. The keep is under repair until November 2027: parts of the inside are open from 12 December 2026 to 17 January 2027; check before you go.",
+      "admission": "Adults ¥450, elementary and junior high school pupils ¥150, including the museum of short letters. May change during the repairs.",
+      "bestSeason": "Late March to mid-April for about 400 cherry trees.",
+      "website": "https://maruoka-castle.jp/",
+      "stampLocation": "At the ticket window of the Kasumigajō Park office.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Maruoka Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maruoka_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸岡城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E5%B2%A1%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸岡城の基本情報 — Sakai city",
+        "url": "https://www.city.fukui-sakai.lg.jp/kokuhou/maruokajyou/kihonjohhoh.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "調査で明らかになった事実 — Sakai city",
+        "url": "https://www.city.fukui-sakai.lg.jp/kokuhou/maruokajyou/akiraka-jijitsu.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "城山基本構想 第3章 — Sakai city",
+        "url": "https://www.city.fukui-sakai.lg.jp/bunka/documents/3_siroyamakihonkousou.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴史 — Maruoka Castle",
+        "url": "https://maruoka-castle.jp/history/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Maruoka Castle",
+        "url": "https://maruoka-castle.jp/information/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Maruoka Castle",
+        "url": "https://maruoka-castle.jp/map-access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "一部公開のお知らせ — Maruoka Castle",
+        "url": "https://maruoka-castle.jp/news/20260731-333/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸岡城 — Sakai Tourism",
+        "url": "https://kanko-sakai.com/spot/k003/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸岡城特集 — Sakai Tourism",
+        "url": "https://kanko-sakai.com/feature/maruokajo/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "天守修理工事のお知らせ — Sakai Tourism",
+        "url": "https://kanko-sakai.com/topics/6970/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "丸岡城 — Fukui city tourism",
+        "url": "https://fuku-iro.jp/spot/detail_10009.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["important-cultural-property"]
+  },
+  {
+    "id": "037-ichijodani",
+    "nicknames": [{ "ja": "一乗谷朝倉氏遺跡", "en": "Ichijōdani Asakura Clan Ruins" }],
+    "summary": "The lost capital of the Asakura: a mountain castle, a lord’s residence and a whole walled town in a narrow valley, called the Kyoto of the north. More than 10,000 people lived here at its height. In 1573 Oda Nobunaga’s army burned it for three days, and the valley went back to fields. That kept its streets, houses and gardens in the ground, and since 1967 they have been dug out and partly rebuilt.",
+    "founded": {
+      "date": { "year": 1471, "circa": true },
+      "by": "Asakura Takakage (Toshikage)",
+      "note": "Traditional date of the move to the valley. Records of the clan suggest it was here earlier; a castle at Ichijō is mentioned in 1450."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "never-built",
+        "note": "No source mentions a keep. The mountain castle has earthworks only."
+      },
+      "features": [
+        "A mountain castle at about 473 m, with terraces along 1.5 km of ridge and some 140 vertical trenches cut into the slopes",
+        "The valley closed by two great ramparts, about 1.7 km apart; the Lower Gate has stones of up to about 45 tonnes",
+        "The Asakura residence of about 6,400 m², with the oldest known flower bed in Japan",
+        "Four gardens that are a Special Place of Scenic Beauty",
+        "A rebuilt street of about 200 m on the original foundations",
+        "More than 1.7 million finds; 2,343 of them are an Important Cultural Property",
+        "The gate at the residence is not from the Asakura: it is an Edo-period temple gate"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Asakura clan",
+        "nameJa": "朝倉氏",
+        "from": { "year": 1471, "circa": true },
+        "to": { "year": 1573 },
+        "notableLords": [
+          "Asakura Takakage (Toshikage)",
+          "Asakura Ujikage",
+          "Asakura Sadakage",
+          "Asakura Takakage (grandson)",
+          "Asakura Yoshikage"
+        ],
+        "note": "Five lords in 103 years."
+      },
+      {
+        "name": "Katsurada Nagatoshi (for the Oda)",
+        "nameJa": "桂田長俊",
+        "from": { "year": 1573 },
+        "to": { "year": 1574 },
+        "note": "A former Asakura retainer, earlier called Maeba Yoshitsugu."
+      },
+      {
+        "name": "Echizen Ikkō-ikki",
+        "nameJa": "越前一向一揆",
+        "from": { "year": 1574 },
+        "to": { "year": 1575 }
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1471, "circa": true },
+        "type": "construction",
+        "title": "The Asakura move to the valley",
+        "description": "Asakura Takakage changes sides in the Ōnin War and is promised the governorship of Echizen. By tradition he makes Ichijōdani his seat in this year."
+      },
+      {
+        "date": { "year": 1498 },
+        "type": "other",
+        "title": "A deposed shogun",
+        "description": "The former shogun Ashikaga Yoshitane takes refuge with the Asakura."
+      },
+      {
+        "date": { "year": 1567, "endYear": 1568 },
+        "type": "other",
+        "title": "Ashikaga Yoshiaki’s stay",
+        "description": "The future shogun Yoshiaki is a guest for nine months and comes of age here. He then leaves to join Oda Nobunaga."
+      },
+      {
+        "date": { "year": 1570, "endYear": 1573, "circa": true },
+        "type": "construction",
+        "title": "Mountain castle strengthened",
+        "description": "The defences on the mountain are apparently strengthened against Nobunaga."
+      },
+      {
+        "date": { "year": 1573 },
+        "type": "siege",
+        "title": "Fall and burning of Ichijōdani",
+        "description": "Nobunaga destroys the Asakura army as it retreats over the Tonezaka pass. Asakura Yoshikage comes home with about 500 men and withdraws to Ōno. Nobunaga’s troops enter the valley against little resistance and burn it for three days and nights. Yoshikage is betrayed by his cousin and kills himself.",
+        "note": "A few hundred loyal men are said to have fought. The mountain castle was not used.",
+        "conflict": {
+          "war": "Oda conquest of Echizen",
+          "attackers": [{ "side": "Oda", "commanders": ["Oda Nobunaga", "Maeba Yoshitsugu"] }],
+          "defenders": [
+            {
+              "side": "Asakura",
+              "commanders": ["Asakura Yoshikage"],
+              "strength": "A few hundred (traditional)"
+            }
+          ],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1574 },
+        "type": "siege",
+        "title": "Taken by an uprising",
+        "description": "A rising led by Tomita Nagashige surrounds Ichijōdani and kills Nobunaga’s governor Katsurada Nagatoshi and his family..",
+        "conflict": {
+          "war": "Echizen uprising",
+          "attackers": [
+            { "side": "Echizen uprising", "commanders": ["Tomita Nagashige"], "strength": "33,000" }
+          ],
+          "defenders": [{ "side": "Oda governor", "commanders": ["Katsurada Nagatoshi"] }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1575 },
+        "type": "destruction",
+        "title": "Valley deserted",
+        "description": "Nobunaga crushes the uprising and camps here for a short time. Shibata Katsuie then makes Kitanoshō, today’s Fukui, his seat, and the townspeople follow him."
+      },
+      {
+        "date": { "year": 1930, "month": 7, "day": 8 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The ruins become a Historic Site and Place of Scenic Beauty."
+      },
+      {
+        "date": { "year": 1967 },
+        "type": "other",
+        "title": "Excavation begins",
+        "description": "Digging starts in the valley."
+      },
+      {
+        "date": { "year": 1971, "month": 7, "day": 29 },
+        "type": "designation",
+        "title": "Special Historic Site",
+        "description": "About 278 ha, with the mountain castle, become a Special Historic Site."
+      },
+      {
+        "date": { "year": 1991, "month": 5, "day": 28 },
+        "type": "designation",
+        "title": "Gardens",
+        "description": "Four gardens become a Special Place of Scenic Beauty."
+      },
+      {
+        "date": { "year": 1995, "month": 4, "day": 28 },
+        "type": "reconstruction",
+        "title": "Restored townscape",
+        "description": "A street of samurai and town houses opens, rebuilt on the old foundations."
+      },
+      {
+        "date": { "year": 2004 },
+        "type": "disaster",
+        "title": "Flood",
+        "description": "The Fukui floods of July damage the ruins."
+      },
+      {
+        "date": { "year": 2007, "month": 6, "day": 8 },
+        "type": "designation",
+        "title": "Finds protected",
+        "description": "The most important finds become an Important Cultural Property."
+      },
+      {
+        "date": { "year": 2022, "month": 10 },
+        "type": "other",
+        "title": "New museum",
+        "description": "The prefecture opens a new museum of the site."
+      }
+    ],
+    "visiting": {
+      "access": "From Fukui by JR Kuzuryū Line to Ichijōdani Station (15 min), then about 15 min on foot, or 28 min by bus to Fukugen Machinami (復原町並). The climb to the mountain castle takes about an hour.",
+      "openingHours": "No hours are stated for the open ruins. Restored townscape: 9:00–17:00 (last entry 16:30), closed 28 December to 4 January. Museum: the same hours, closed Mondays and at year-end.",
+      "admission": "Restored townscape: ages 15 and over ¥330, elementary and junior high school pupils and over-70s ¥100. Museum: adults ¥700, high school ¥400, elementary and junior high school ¥200.",
+      "website": "https://ichijo-dani.com/",
+      "stampLocation": "At the Restored Townscape (復原町並), during its opening hours.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Ichijōdani Asakura Family Historic Ruins — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ichij%C5%8Ddani_Asakura_Family_Historic_Ruins",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "一乗谷朝倉氏遺跡 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B9%97%E8%B0%B7%E6%9C%9D%E5%80%89%E6%B0%8F%E9%81%BA%E8%B7%A1",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "一乗谷城の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B9%97%E8%B0%B7%E5%9F%8E%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "朝倉氏の歴史 — Ichijōdani Asakura Family Site Museum",
+        "url": "https://asakura-museum.pref.fukui.lg.jp/site/history",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "遺跡を歩く — Ichijōdani Asakura Family Site Museum",
+        "url": "https://asakura-museum.pref.fukui.lg.jp/site/walk",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Ichijōdani Asakura Family Site Museum",
+        "url": "https://asakura-museum.pref.fukui.lg.jp/about/guidance",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Ichijōdani Asakura Family Site Museum",
+        "url": "https://asakura-museum.pref.fukui.lg.jp/about/access",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "一乗谷朝倉氏遺跡 (official portal)",
+        "url": "https://ichijo-dani.com/site/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "一乗谷朝倉氏遺跡 — Fukui city",
+        "url": "https://www.city.fukui.lg.jp/kankou/kankou/spot/p021608.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["special-historic-site", "important-cultural-property"]
+  },
+  {
+    "id": "038-iwamura",
+    "nicknames": [{ "ja": "霧ヶ城", "en": "Kiri-ga-jō (Mist Castle)" }],
+    "summary": "The highest castle of any Edo-period domain, its main bailey 717 m above the sea. It is remembered for Otsuya no Kata, Oda Nobunaga’s aunt, who ruled it as a widow, gave it up to the Takeda in 1572 and married their general. Nobunaga’s heir starved it out in 1575 and broke his promise to spare the defenders. The buildings went in 1873, but 1.7 km of stone walls still climb the mountain.",
+    "founded": {
+      "date": { "year": 1185 },
+      "by": "Katō Kagekado",
+      "note": "Traditional. Another account names his son Tōyama Kagetomo, after 1221. Excavation puts the mountain castle at about 1500; the oldest written proof is a shrine plaque of 1508."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "never-built",
+        "note": "The castle had no keep. A three-storey turret at the main gate of the third bailey served in its place."
+      },
+      "features": [
+        "One of Japan’s three great mountain castles, with Takatori and Bitchū-Matsuyama",
+        "The six-tiered stone wall (Rokudan-heki) below the main bailey",
+        "Three styles of stonework side by side at the back gate of the main bailey",
+        "Seventeen wells; in legend one of them hides the castle in mist",
+        "A gate moved to the temple Tokushō-ji",
+        "The front gate and drum turret of the lord’s residence at the foot, rebuilt in wood in 1990",
+        "A Historic Site of Gifu prefecture; the castle has no national designation, but the town below is a nationally protected historic district"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Tōyama clan",
+        "nameJa": "遠山氏",
+        "from": { "year": 1185, "circa": true },
+        "to": { "year": 1572 },
+        "notableLords": ["Tōyama Kagetō", "Otsuya no Kata"],
+        "note": "The early period is tradition."
+      },
+      {
+        "name": "Takeda clan (Akiyama Torashige)",
+        "nameJa": "武田氏（秋山虎繁）",
+        "from": { "year": 1572 },
+        "to": { "year": 1575 }
+      },
+      {
+        "name": "Oda clan",
+        "nameJa": "織田氏",
+        "from": { "year": 1575 },
+        "to": { "year": 1582 },
+        "notableLords": ["Kawajiri Hidetaka", "Dan Tadamasa"]
+      },
+      {
+        "name": "Mori clan",
+        "nameJa": "森氏",
+        "from": { "year": 1582 },
+        "to": { "year": 1599 },
+        "notableLords": ["Mori Nagayoshi", "Mori Tadamasa"],
+        "note": "Run by their steward Kagami Motomasa."
+      },
+      {
+        "name": "Tamaru Naomasa",
+        "nameJa": "田丸直昌",
+        "from": { "year": 1599 },
+        "to": { "year": 1600 }
+      },
+      {
+        "name": "Ogyū-Matsudaira clan",
+        "nameJa": "大給松平氏",
+        "from": { "year": 1601 },
+        "to": { "year": 1645 },
+        "notableLords": ["Matsudaira Ienori"]
+      },
+      { "name": "Niwa clan", "nameJa": "丹羽氏", "from": { "year": 1645 }, "to": { "year": 1702 } },
+      {
+        "name": "Ogyū-Matsudaira clan (branch line)",
+        "nameJa": "大給松平氏（分家）",
+        "from": { "year": 1702 },
+        "to": { "year": 1871 },
+        "notableLords": ["Matsudaira Noritada"]
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1185 },
+        "type": "construction",
+        "title": "Traditional founding",
+        "description": "Katō Kagekado, a leading vassal of Minamoto no Yoritomo, is made steward of the land here. His descendants take the name Tōyama.",
+        "note": "A mountain castle is only proven from about 1500."
+      },
+      {
+        "date": { "year": 1572 },
+        "type": "other",
+        "title": "Otsuya no Kata",
+        "description": "The lord Tōyama Kagetō dies childless. Nobunaga makes his own small son the heir, and Kagetō’s widow Otsuya, Nobunaga’s aunt, rules the castle.",
+        "note": "Japanese Wikipedia says he died of illness, English Wikipedia of wounds."
+      },
+      {
+        "date": { "year": 1572 },
+        "type": "siege",
+        "title": "Surrender to the Takeda",
+        "description": "Akiyama Torashige surrounds the castle for Takeda Shingen. Otsuya comes to terms: she marries Akiyama and the garrison is spared.",
+        "note": "English Wikipedia says a first attack was beaten off with great loss; Japanese accounts describe no assault. The local tourist association gives 1573.",
+        "conflict": {
+          "war": "Takeda Shingen’s western campaign",
+          "attackers": [{ "side": "Takeda", "commanders": ["Akiyama Torashige"] }],
+          "defenders": [{ "side": "Tōyama", "commanders": ["Otsuya no Kata"] }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1573 },
+        "type": "other",
+        "title": "Nobunaga comes too late",
+        "description": "Nobunaga brings 10,000 men near Iwamura, but a small Takeda force under Baba Nobuharu attacks and he goes back to Gifu.",
+        "note": "Known only from the chronicle Kōyō Gunkan, whose account is not clear."
+      },
+      {
+        "date": { "year": 1575 },
+        "type": "siege",
+        "title": "Starved out by the Oda",
+        "description": "After the Takeda defeat at Nagashino, Nobunaga’s heir Nobutada surrounds the castle for about five months. A night attack by the garrison fails with heavy loss, and a relief army comes too late. The starving defenders surrender on a promise of their lives. The promise is broken: Akiyama and others are crucified and the garrison is massacred.",
+        "note": "Akiyama was crucified by the Nagara River at Gifu; the tourist association says outside Iwamura Castle.",
+        "conflict": {
+          "war": "Oda–Takeda war",
+          "attackers": [{ "side": "Oda", "commanders": ["Oda Nobutada", "Kawajiri Hidetaka"] }],
+          "defenders": [
+            {
+              "side": "Takeda and Tōyama",
+              "commanders": ["Akiyama Torashige", "Otsuya no Kata"],
+              "strength": "3,000"
+            }
+          ],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1582 },
+        "type": "other",
+        "title": "Nobunaga at Iwamura",
+        "description": "Nobunaga stays here during the conquest of the Takeda. After his death the castle passes to the Mori."
+      },
+      {
+        "date": { "year": 1582, "endYear": 1599 },
+        "type": "reconstruction",
+        "title": "Stone castle",
+        "description": "The Mori’s steward Kagami Motomasa rebuilds the castle in stone over seventeen years.",
+        "note": "So Wikipedia. Ena city credits the stone castle to Matsudaira Ienori, after 1600."
+      },
+      {
+        "date": { "year": 1584 },
+        "type": "siege",
+        "title": "Attack beaten off",
+        "description": "During the Komaki–Nagakute campaign Tōyama Toshikage attacks for Tokugawa Ieyasu. Kagami Motomasa holds the castle.",
+        "conflict": {
+          "war": "Komaki–Nagakute campaign",
+          "attackers": [{ "side": "Tokugawa", "commanders": ["Tōyama Toshikage"] }],
+          "defenders": [{ "side": "Mori", "commanders": ["Kagami Motomasa"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "siege",
+        "title": "Taken in the Sekigahara campaign",
+        "description": "The lord, Tamaru Naomasa, is in Osaka with the western army. Tōyama Toshikage and other local lords of the eastern side attack, and the castellan hands the castle over.",
+        "note": "How much fighting there was is not stated.",
+        "conflict": {
+          "war": "Sekigahara campaign",
+          "attackers": [
+            {
+              "side": "Eastern army",
+              "commanders": ["Tōyama Toshikage", "Tōyama Tomomasa", "Ori Mitsuchika"]
+            }
+          ],
+          "defenders": [{ "side": "Tamaru (western army)", "commanders": ["Tamaru Mondo"] }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1601 },
+        "type": "reconstruction",
+        "title": "Iwamura Domain",
+        "description": "Matsudaira Ienori founds the domain, moves the lord’s residence to the foot of the mountain and lays out the town."
+      },
+      {
+        "date": { "year": 1702 },
+        "type": "change-of-control",
+        "title": "Matsudaira Noritada",
+        "description": "The Niwa are moved away after a feud in their house. Noritada, of a branch of the Matsudaira, follows and founds a school."
+      },
+      {
+        "date": { "year": 1718, "month": 8, "day": 22 },
+        "type": "disaster",
+        "title": "Earthquake",
+        "description": "An earthquake breaks the stone walls in more than fifty places. The drawing made for the repairs survives."
+      },
+      {
+        "date": { "year": 1873 },
+        "type": "destruction",
+        "title": "Castle dismantled",
+        "description": "The castle is abolished and its buildings are taken down. The residence at the foot burns in 1881."
+      },
+      {
+        "date": { "year": 1990 },
+        "type": "reconstruction",
+        "title": "Residence gate and turret",
+        "description": "The front gate and the drum turret of the lord’s residence are rebuilt in wood."
+      },
+      {
+        "date": { "year": 2008, "endYear": 2011 },
+        "type": "other",
+        "title": "Excavations",
+        "description": "Ena city surveys and excavates the castle."
+      }
+    ],
+    "visiting": {
+      "access": "From Iwamura Station (Akechi Railway, 30 min from Ena) 20–30 min on foot to the museum at the foot, then another 20–30 min uphill to the main bailey. Free parking at both.",
+      "openingHours": "No hours are stated for the ruins. History museum: 9:00–17:00 from April to November, 9:30–16:00 from December to March; closed Mondays, the day after a holiday and 28 December to 4 January.",
+      "admission": "Museum: adults ¥300, over-65s ¥200, high school age and under free. No fee is stated for the ruins.",
+      "website": "https://iwamura.jp/castleruins",
+      "stampLocation": "At the Iwamura Community Center (岩村コミュニティセンター, 8:30–17:00, closed 29 December to 3 January). Local notices imply that it is normally also at the Iwamura History Museum.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Iwamura Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iwamura_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩村城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%9D%91%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩村城の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%9D%91%E5%9F%8E%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩村城跡調査概要 — Ena city",
+        "url": "https://www.city.ena.lg.jp/material/files/group/33/H20-22iwagaiyou.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴史的風致維持向上計画 — Ena city",
+        "url": "https://www.city.ena.lg.jp/material/files/group/1/rekishitekifuutikeikakudai2kian.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩村城跡 — Ena Tourism Association, Iwamura",
+        "url": "https://iwamura.jp/castleruins",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "女城主 — Ena Tourism Association, Iwamura",
+        "url": "https://iwamura.jp/castlelord",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "本丸 — Ena Tourism Association, Iwamura",
+        "url": "https://iwamura.jp/archives/castle/1151",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "冬季のご案内 — Ena Tourism Association, Iwamura",
+        "url": "https://iwamura.jp/archives/5319",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩村歴史資料館 — Ena city",
+        "url": "https://www.city.ena.lg.jp/soshikiichiran/kyoikuiinkai/bunka/1/2027.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩村コミュニティセンター — Ena city",
+        "url": "https://www.city.ena.lg.jp/soshikiichiran/iwamurashinkojimusho/4732.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩村城跡 — Ena tourism",
+        "url": "https://www.kankou-ena.jp/455.php",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩村城跡 — Gifu Prefecture tourism",
+        "url": "https://www.kankou-gifu.jp/spot/detail_1344.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "県指定史跡一覧 — Gifu prefecture",
+        "url": "https://www.pref.gifu.lg.jp/page/12453.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": []
+  },
+  {
     "id": "039-gifu",
     "nicknames": [
       { "ja": "稲葉山城", "en": "Inabayama Castle" },
@@ -3536,6 +4342,278 @@
       }
     ],
     "designations": ["historic-site"]
+  },
+  {
+    "id": "041-sunpu",
+    "nicknames": [
+      { "ja": "府中城", "en": "Fuchū Castle" },
+      { "ja": "静岡城", "en": "Shizuoka Castle" }
+    ],
+    "summary": "The castle where Tokugawa Ieyasu spent his last years. He first built it in 1585–1589, then had lords from all over Japan rebuild it from 1607 as the seat from which he went on guiding the country after giving up the title of shogun; he died here in 1616. Its keep stood on what the city calls the largest keep base in Japan and burned in 1635. Excavation has laid bare two keep bases, one inside the other.",
+    "founded": {
+      "date": { "year": 1585 },
+      "by": "Tokugawa Ieyasu",
+      "note": "The Imagawa, lords of Suruga since the 14th century, had their residence in Sunpu, perhaps on the same spot; this is not proven."
+    },
+    "architecture": {
+      "castleType": "hirajiro",
+      "keep": {
+        "status": "lost",
+        "innerFloors": 7,
+        "note": "A first keep was finished in 1589. A new one of 1607 burned, or was never built because fire came first; the last, of 1610, had seven floors inside and five or six roofs outside, and burned in 1635. Only the excavated bases remain. In 2010 a committee found too little evidence to rebuild it."
+      },
+      "features": [
+        "A keep base of about 61 × 68 m, excavated in 2016–2020, with the older base of the 1580s inside it",
+        "Gilded roof tiles from the first castle",
+        "Three rings of stone-walled moats; the middle one survives",
+        "Marks of the lords who built them carved on the stones of the walls",
+        "The Tatsumi and Hitsujisaru turrets and the East Gate, rebuilt with traditional carpentry"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Tokugawa Ieyasu",
+        "nameJa": "徳川家康",
+        "from": { "year": 1585 },
+        "to": { "year": 1590 }
+      },
+      {
+        "name": "Nakamura Kazuichi",
+        "nameJa": "中村一氏",
+        "from": { "year": 1590 },
+        "to": { "year": 1601, "circa": true },
+        "note": "Vassal of Toyotomi Hideyoshi."
+      },
+      {
+        "name": "Naitō Nobunari",
+        "nameJa": "内藤信成",
+        "from": { "year": 1601 },
+        "to": { "year": 1606 }
+      },
+      {
+        "name": "Tokugawa Ieyasu (retired shogun)",
+        "nameJa": "徳川家康（大御所）",
+        "from": { "year": 1607 },
+        "to": { "year": 1616 }
+      },
+      {
+        "name": "Tokugawa Yorinobu",
+        "nameJa": "徳川頼宣",
+        "from": { "year": 1609 },
+        "to": { "year": 1619 },
+        "note": "Ieyasu’s son, lord in name while his father lived here."
+      },
+      {
+        "name": "Tokugawa Tadanaga",
+        "nameJa": "徳川忠長",
+        "from": { "year": 1624 },
+        "to": { "year": 1631 },
+        "note": "Brother of the shogun Iemitsu."
+      },
+      {
+        "name": "Tokugawa shogunate",
+        "nameJa": "江戸幕府",
+        "from": { "year": 1632 },
+        "to": { "year": 1868 },
+        "note": "Through castle wardens."
+      },
+      {
+        "name": "Tokugawa Iesato",
+        "nameJa": "徳川家達",
+        "from": { "year": 1868 },
+        "to": { "year": 1871 }
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1487 },
+        "type": "other",
+        "title": "Attack on the Imagawa residence",
+        "description": "Ise Moritoki attacks Oshika Norimitsu in the residence of the Imagawa and makes the later Imagawa Ujichika, head of the clan.",
+        "note": "Before the castle; the site of the residence is not certain."
+      },
+      {
+        "date": { "year": 1568 },
+        "type": "destruction",
+        "title": "Imagawa residence burned",
+        "description": "Takeda Shingen invades Suruga, and the residence of Imagawa Ujizane burns down.",
+        "note": "Before the castle."
+      },
+      {
+        "date": { "year": 1585 },
+        "type": "construction",
+        "title": "Ieyasu’s first castle",
+        "description": "Ieyasu, who has held Suruga since the fall of the Takeda in 1582, begins a castle and moves here from Hamamatsu the next year. The keep is finished in 1589.",
+        "note": "In 2018 the city thought this keep was built by Nakamura Kazuichi. Later finds pointed to Ieyasu."
+      },
+      {
+        "date": { "year": 1590 },
+        "type": "change-of-control",
+        "title": "Ieyasu moved to the Kantō",
+        "description": "After the fall of Odawara Hideyoshi moves Ieyasu to the Kantō. Nakamura Kazuichi takes over."
+      },
+      {
+        "date": { "year": 1607 },
+        "type": "reconstruction",
+        "title": "Rebuilt for the retired shogun",
+        "description": "Lords from all over Japan are called up to rebuild the castle for Ieyasu. In December a fire inside destroys the main bailey, and the work starts again.",
+        "note": "The month is in the Japanese calendar. English Wikipedia puts the fire in 1610."
+      },
+      {
+        "date": { "year": 1610 },
+        "type": "construction",
+        "title": "Great keep",
+        "description": "The seven-floor keep is completed under the master carpenter Nakai Masakiyo."
+      },
+      {
+        "date": { "year": 1613 },
+        "type": "other",
+        "title": "English visitors",
+        "description": "John Saris and William Adams meet Ieyasu here to talk about trade."
+      },
+      {
+        "date": { "year": 1616 },
+        "type": "other",
+        "title": "Death of Ieyasu",
+        "description": "Ieyasu dies in the castle."
+      },
+      {
+        "date": { "year": 1631 },
+        "type": "change-of-control",
+        "title": "Fall of Tadanaga",
+        "description": "Tokugawa Tadanaga, brother of the shogun Iemitsu, is placed in confinement. From now on wardens of the shogunate run the castle."
+      },
+      {
+        "date": { "year": 1635 },
+        "type": "disaster",
+        "title": "Keep burned",
+        "description": "A fire in the town spreads to the castle and destroys the keep and most other buildings. Palace, turrets and gates are rebuilt by 1638, the keep is not."
+      },
+      {
+        "date": { "year": 1707 },
+        "type": "disaster",
+        "title": "Hōei earthquake",
+        "description": "The earthquake wrecks the walls, and part of the buildings burn. Repairs follow in 1708."
+      },
+      {
+        "date": { "year": 1854 },
+        "type": "disaster",
+        "title": "Ansei earthquake",
+        "description": "An earthquake destroys almost everything."
+      },
+      {
+        "date": { "year": 1868 },
+        "type": "change-of-control",
+        "title": "The Tokugawa return",
+        "description": "After the fall of the shogunate the new head of the family, Tokugawa Iesato, is made lord of Sunpu. The town is renamed Shizuoka in 1869."
+      },
+      {
+        "date": { "year": 1896 },
+        "type": "destruction",
+        "title": "Army barracks",
+        "description": "The city gives the site to the army. The keep base is torn down and the inner moat is filled in with it."
+      },
+      {
+        "date": { "year": 1949 },
+        "type": "other",
+        "title": "Public park",
+        "description": "The site goes back to the city and becomes a park."
+      },
+      {
+        "date": { "year": 1989, "endYear": 2014 },
+        "type": "reconstruction",
+        "title": "Turrets and gate",
+        "description": "The Tatsumi turret (1989), the East Gate (1996) and the Hitsujisaru turret (2014) are rebuilt."
+      },
+      {
+        "date": { "year": 2016, "endYear": 2020 },
+        "type": "other",
+        "title": "Keep bases excavated",
+        "description": "The city digs out the keep base. In 2018 the older base and gilded tiles are found."
+      }
+    ],
+    "visiting": {
+      "access": "15 min on foot from Shizuoka Station (JR), 12 min from Shin-Shizuoka Station (Shizutetsu). No car park.",
+      "openingHours": "East Gate, turrets and Momijiyama garden: 9:00–16:30 (last entry 16:00). Closed Mondays (from 1 April 2027 Tuesdays) and 29 December to 3 January. The excavation area is closed while a visitor centre is built.",
+      "admission": "East Gate and Tatsumi turret ¥200, Hitsujisaru turret ¥100, garden ¥150, all three ¥360; children ¥50 each, ¥120 for all.",
+      "bestSeason": "Spring for the cherry blossoms, May for the azaleas.",
+      "website": "https://sumpu-castlepark.com/",
+      "stampLocation": "At the ticket offices of the East Gate (東御門) and the Hitsujisaru turret (坤櫓).",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Sunpu Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sunpu_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "駿府城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A7%BF%E5%BA%9C%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴史 — Sumpu Castle Park",
+        "url": "https://www.sumpu-castlepark.com/history/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Sumpu Castle Park (English)",
+        "url": "https://www.sumpu-castlepark.com/en/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス・利用案内 — Sumpu Castle Park",
+        "url": "https://sumpu-castlepark.com/access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "東御門・巽櫓 — Sumpu Castle Park",
+        "url": "https://sumpu-castlepark.com/gomon/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "坤櫓 — Sumpu Castle Park",
+        "url": "https://sumpu-castlepark.com/hitsujisaru/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "休館日変更のお知らせ — Sumpu Castle Park",
+        "url": "https://sumpu-castlepark.com/info/archives/3614",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "駿府城跡天守台発掘調査 — Shizuoka city",
+        "url": "https://www.city.shizuoka.lg.jp/s6725/s005253.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "現地見学会資料 2018 — Shizuoka city",
+        "url": "https://www.city.shizuoka.lg.jp/documents/5146/000773515.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "現地見学会資料 2020 — Shizuoka city",
+        "url": "https://www.city.shizuoka.lg.jp/documents/5146/000852671.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "駿府城跡天守台発掘調査 pamphlet — Shizuoka city",
+        "url": "https://www.city.shizuoka.lg.jp/documents/5146/000963936.pdf",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": []
   },
   {
     "id": "042-kakegawa",
