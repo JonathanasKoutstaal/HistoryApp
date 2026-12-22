@@ -1968,6 +1968,713 @@
     "designations": ["historic-site", "important-cultural-property"]
   },
   {
+    "id": "071-fukuyama",
+    "nicknames": [
+      { "ja": "久松城", "en": "Hisamatsu Castle" },
+      { "ja": "葦陽城", "en": "Iyō Castle" }
+    ],
+    "summary": "A great castle built as an exception to the rule of one castle to a province. In 1619 the shogunate placed Mizuno Katsunari, a cousin of Tokugawa Ieyasu, here to watch the powerful lords of the west. The keep of 1622 was clad in iron plates on its weak north side, unlike any other in Japan. It was from the north that Chōshū’s guns fired in 1868. The keep burned in 1945; the concrete one of 1966 got its iron wall back in 2022.",
+    "founded": {
+      "date": { "year": 1622 },
+      "by": "Mizuno Katsunari",
+      "note": "The year of completion. Katsunari received the domain in 1619, and work began in 1619 or 1620."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "concrete-reconstruction",
+        "outerStoreys": 5,
+        "innerFloors": 5,
+        "basementFloors": 1,
+        "note": "The keep of 1622 burned in the air raid of 8 August 1945 and was rebuilt in 1966. A renovation in 2020–2022 brought its outside closer to the original. The number of floors is that of the original; the museum counts six with the basement."
+      },
+      "features": [
+        "The north wall of the keep, covered in iron plates, said to be against cannon fire",
+        "The Fushimi turret, brought from Fushimi Castle in Kyoto, as an inscription on a beam proves",
+        "The Sujigane Gate, strapped with iron, an Important Cultural Property like the turret",
+        "The bell turret, much altered but old",
+        "The Tsukimi turret and the bathhouse, rebuilt in 1966",
+        "Once seven three-storey turrets, and a canal to the Inland Sea",
+        "The railway station, which stands on the former third bailey"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Mizuno clan",
+        "nameJa": "水野氏",
+        "from": { "year": 1619 },
+        "to": { "year": 1698 },
+        "notableLords": ["Mizuno Katsunari"],
+        "note": "Five lords."
+      },
+      {
+        "name": "Tokugawa shogunate",
+        "nameJa": "江戸幕府",
+        "from": { "year": 1698 },
+        "to": { "year": 1700 },
+        "note": "The castle was in the care of the Kyōgoku of Marugame."
+      },
+      {
+        "name": "Matsudaira Tadamasa",
+        "nameJa": "松平忠雅",
+        "from": { "year": 1700 },
+        "to": { "year": 1710 }
+      },
+      {
+        "name": "Abe clan",
+        "nameJa": "阿部氏",
+        "from": { "year": 1710 },
+        "to": { "year": 1871 },
+        "notableLords": ["Abe Masakuni", "Abe Masahiro"],
+        "note": "Ten lords. Masahiro led the shogunate’s council when it made the treaty of 1854 with the United States."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1619 },
+        "type": "change-of-control",
+        "title": "Mizuno Katsunari",
+        "description": "Fukushima Masanori has been stripped of his lands. Katsunari receives Bingo-Fukuyama, with the task of keeping an eye on the western lords."
+      },
+      {
+        "date": { "year": 1620, "endYear": 1622 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Katsunari builds on a hill by the sea, an exception to the order that allows one castle to a province. Timber comes from the older castles of Kannabe and Fushimi.",
+        "note": "English and Japanese Wikipedia date the start to 1619."
+      },
+      {
+        "date": { "year": 1698 },
+        "type": "change-of-control",
+        "title": "End of the Mizuno",
+        "description": "The last Mizuno lord dies as a small child, and the shogunate takes over. Some retainers want to hold the castle in protest, but are talked out of it."
+      },
+      {
+        "date": { "year": 1700 },
+        "type": "change-of-control",
+        "title": "Matsudaira Tadamasa",
+        "description": "Matsudaira Tadamasa arrives from Yamagata."
+      },
+      {
+        "date": { "year": 1710 },
+        "type": "change-of-control",
+        "title": "Abe clan",
+        "description": "Abe Masakuni becomes lord. His family stays until the end of the domains."
+      },
+      {
+        "date": { "year": 1865 },
+        "type": "disaster",
+        "title": "Gunpowder explosion",
+        "description": "During preparations for the second expedition against Chōshū, gunpowder explodes. Two turrets are lost and a guard is killed.",
+        "note": "Another article says three turrets."
+      },
+      {
+        "date": { "year": 1868, "month": 2, "day": 2 },
+        "type": "siege",
+        "title": "Attack by Chōshū",
+        "description": "The Abe are hereditary vassals of the Tokugawa and count as enemies of the court. Chōshū troops fire on the keep from the north and enter the grounds, and three of them are killed. Before a full assault the domain is allowed to submit. Its lord has just died, which is kept from the attackers.",
+        "note": "The first attack on the castle since it was built. A city history calls it a bloodless opening.",
+        "conflict": {
+          "war": "Boshin War",
+          "attackers": [{ "side": "New government (Chōshū)", "commanders": ["杉孫七郎"] }],
+          "defenders": [
+            { "side": "Fukuyama Domain (Abe)", "commanders": ["関藤藤陰", "三浦義建"] }
+          ],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1873 },
+        "type": "destruction",
+        "title": "Castle abolished",
+        "description": "Most buildings are sold and pulled down. The main bailey is kept and becomes a park by 1875."
+      },
+      {
+        "date": { "year": 1896, "endYear": 1897 },
+        "type": "restoration",
+        "title": "Repairs by the town",
+        "description": "The people of the town pay for repairs to the keep, the Fushimi turret and the gate."
+      },
+      {
+        "date": { "year": 1933, "month": 1, "day": 23 },
+        "type": "designation",
+        "title": "Turret and gate protected",
+        "description": "The Fushimi turret and the Sujigane Gate are protected as National Treasures under the law of the time, as the keep has been since 1931. They are now Important Cultural Properties."
+      },
+      {
+        "date": { "year": 1945, "month": 8, "day": 8 },
+        "type": "destruction",
+        "title": "Air raid",
+        "description": "The keep and the bathhouse burn in an American air raid."
+      },
+      {
+        "date": { "year": 1964, "month": 2, "day": 7 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 1966 },
+        "type": "reconstruction",
+        "title": "Keep rebuilt",
+        "description": "For the 50th anniversary of the city the keep and the Tsukimi turret are rebuilt in concrete and the bathhouse in wood."
+      },
+      {
+        "date": { "year": 2020, "endYear": 2022 },
+        "type": "restoration",
+        "title": "Iron wall restored",
+        "description": "For the castle’s 400th anniversary the keep is renovated and gets back its iron cladding."
+      }
+    ],
+    "visiting": {
+      "access": "5 min on foot from the north exit of Fukuyama Station (JR). The south stairs are steep, the east stairs easier.",
+      "openingHours": "Castle museum in the keep: 9:00–17:00 (last entry 16:30). Closed Mondays (next weekday if a holiday), 28–31 December and when exhibitions change.",
+      "admission": "Adults ¥500, high school age and under free.",
+      "website": "https://fukuyamajo.jp/",
+      "stampLocation": "Next to the ticket machine outside the museum’s office (福山城博物館管理事務所), 6:00–22:00; also in the shop inside the keep.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Fukuyama Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fukuyama_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福山城 (備後国) — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E5%9F%8E_(%E5%82%99%E5%BE%8C%E5%9B%BD)",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "備後福山藩 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%BE%8C%E7%A6%8F%E5%B1%B1%E8%97%A9",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Fukuyama Castle Museum",
+        "url": "https://fukuyamajo.jp/guide/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Fukuyama Castle Museum",
+        "url": "https://fukuyamajo.jp/access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "天守 — Fukuyama Castle Museum",
+        "url": "https://fukuyamajo.jp/miru/tenshu/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "伏見櫓 — Fukuyama Castle Museum",
+        "url": "https://fukuyamajo.jp/miru/fushimiyagura/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "筋鉄御門 — Fukuyama Castle Museum",
+        "url": "https://fukuyamajo.jp/miru/sugiganegomon/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "鐘櫓 — Fukuyama Castle Museum",
+        "url": "https://fukuyamajo.jp/miru/kaneyagura/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "御湯殿 — Fukuyama Castle Museum",
+        "url": "https://fukuyamajo.jp/miru/yudono/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴代藩主 — Fukuyama Castle Museum",
+        "url": "https://fukuyamajo.jp/siru/hanshu/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "100名城スタンプ — Fukuyama Castle Museum",
+        "url": "https://fukuyamajo.jp/information/3395/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福山城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/217389",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福山城伏見櫓 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/176382",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福山城筋鉄御門 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/190983",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福山城 leaflet — Fukuyama city",
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/190323.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Fukuyama city history chapter",
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/285703.pdf",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["important-cultural-property", "historic-site"]
+  },
+  {
+    "id": "072-yoshida-koriyama",
+    "nicknames": [
+      { "ja": "吉田郡山城", "en": "Yoshida-Kōriyama Castle" },
+      { "ja": "安芸郡山城", "en": "Aki-Kōriyama Castle" }
+    ],
+    "summary": "The mountain from which Mōri Motonari rose to power. In the winter of 1540–41 he held out here against an Amago army of 30,000 until the Ōuchi came to his aid. He later spread the castle over the whole mountain, with some 270 terraces, and is buried there. In 1591 his grandson Terumoto moved down to the new castle at Hiroshima. Only earthworks and broken walls are left.",
+    "founded": {
+      "date": { "year": 1336, "circa": true },
+      "by": "Mōri clan",
+      "note": "The Mōri came to Yoshida in 1336 and built a first castle some time later. The date is unknown; the Japan Castle Foundation suggests the early 15th century."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "lost",
+        "outerStoreys": 3,
+        "innerFloors": 3,
+        "note": "Uncertain. A three-storey keep is said to have stood here in the late 16th century, under Terumoto, and old drawings show one. Nothing is known of its details."
+      },
+      "features": [
+        "A summit about 190 m above the valley, with the main, second and third baileys",
+        "About 270 terraces along six ridges and their branches",
+        "The older, smaller castle of the Mōri on a south-eastern spur",
+        "Stone walls round the summit, many of them broken on purpose",
+        "The grave of Mōri Motonari",
+        "In legend Motonari buried a stone with the words “a hundred million of one heart” (百万一心) instead of a human sacrifice"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Mōri clan",
+        "nameJa": "毛利氏",
+        "from": { "year": 1336, "circa": true },
+        "to": { "year": 1600 },
+        "notableLords": ["Mōri Motonari", "Mōri Takamoto", "Mōri Terumoto"],
+        "note": "Their main seat until 1591."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1336 },
+        "type": "other",
+        "title": "The Mōri come to Yoshida",
+        "description": "毛利時親 enters Yoshida. The first castle is built on a spur of the mountain some time after."
+      },
+      {
+        "date": { "year": 1523 },
+        "type": "change-of-control",
+        "title": "Mōri Motonari",
+        "description": "Motonari becomes head of the clan and enters the castle."
+      },
+      {
+        "date": { "year": 1540, "endYear": 1541 },
+        "type": "siege",
+        "title": "Siege of Yoshida-Kōriyama Castle",
+        "description": "Amago Akihisa (later Haruhisa) burns the town, but Motonari’s ambushes cost him dearly. In December an Ōuchi army arrives. Early in 1541 Mōri and Ōuchi attack the Amago camps together, and the Amago retreat through the snow.",
+        "note": "October 1540 to February 1541. Most of the fighting took place outside the walls, so it is also called the Battle of Kōriyama. Some 8,000 people, townsfolk included, were in the castle.",
+        "conflict": {
+          "war": "Amago–Ōuchi conflict",
+          "attackers": [
+            {
+              "side": "Amago",
+              "commanders": ["Amago Haruhisa", "Amago Hisayuki"],
+              "strength": "30,000"
+            }
+          ],
+          "defenders": [
+            { "side": "Mōri", "commanders": ["Mōri Motonari"], "strength": "2,400–3,000 soldiers" },
+            { "side": "Ōuchi (relief)", "commanders": ["Sue Harukata"], "strength": "10,000" }
+          ],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1550, "circa": true },
+        "type": "construction",
+        "title": "Castle spreads over the mountain",
+        "description": "Motonari extends the castle over the whole mountain and lives on the summit.",
+        "note": "Mid-16th century; no exact date."
+      },
+      {
+        "date": { "year": 1571 },
+        "type": "other",
+        "title": "Death of Motonari",
+        "description": "Motonari dies and is buried on the mountain. His grandson Terumoto has been head of the clan since 1563."
+      },
+      {
+        "date": { "year": 1584 },
+        "type": "reconstruction",
+        "title": "Work under Terumoto",
+        "description": "Terumoto orders repairs to the castle and work on the town."
+      },
+      {
+        "date": { "year": 1591 },
+        "type": "change-of-control",
+        "title": "Move to Hiroshima",
+        "description": "Terumoto moves to Hiroshima Castle, and Kōriyama loses its role.",
+        "note": "A letter of 1594 shows that it was still kept up."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "The Mōri lose Aki",
+        "description": "After Sekigahara the province goes to Fukushima Masanori. No source says that he used this castle."
+      },
+      {
+        "date": { "year": 1615 },
+        "type": "destruction",
+        "title": "Demolished",
+        "description": "The castle is demolished under the order that allows one castle to a province.",
+        "note": "After the Shimabara Rebellion walls and moats were broken again in 1637, for fear of a Christian rising."
+      },
+      {
+        "date": { "year": 1940, "month": 8, "day": 30 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site. Since 1988 it has been grouped with Motonari’s earlier castle Tajihi-Sarugake."
+      }
+    ],
+    "visiting": {
+      "access": "By bus from the Hiroshima Bus Center (about 1 h 40 min) or Kabe Station (JR, about 50 min) to Akitakata-shiyakusho-mae (安芸高田市役所前), then 5 min on foot to the museum. From there about 45 min on foot to the main bailey.",
+      "openingHours": "No hours are stated for the ruins. Akitakata City Museum of History and Folklore: 9:00–17:00, closed Tuesdays (next day if a holiday), the day after public holidays and 29 December to 3 January.",
+      "admission": "No fee is mentioned for the ruins. Museum: ages 15 and over ¥500, junior high school age and under free.",
+      "website": "https://www.akitakata.jp/ja/hakubutsukan/",
+      "stampLocation": "At the reception of the Akitakata City Museum of History and Folklore (安芸高田市歴史民俗博物館). When it is closed on a weekday, at the Lifelong Learning Division on the 3rd floor of 安芸高田市民文化センター, 9:00–17:00.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Yoshida-Kōriyama Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yoshida-K%C5%8Driyama_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "吉田郡山城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E9%83%A1%E5%B1%B1%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Siege of Yoshida-Kōriyama Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Yoshida-K%C5%8Driyama_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "吉田郡山城の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E9%83%A1%E5%B1%B1%E5%9F%8E%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Akitakata City Museum",
+        "url": "https://www.akitakata.jp/ja/hakubutsukan/general/generalinformation/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Akitakata City Museum",
+        "url": "https://www.akitakata.jp/ja/hakubutsukan/general/access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "郡山城跡 — Akitakata City Museum",
+        "url": "https://www.akitakata.jp/ja/hakubutsukan/assets/koriyama/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "毛利氏の遺跡 — Akitakata City Museum",
+        "url": "https://www.akitakata.jp/ja/hakubutsukan/assets/mouri/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "毛利氏城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/db/heritages/detail/206293",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Chronology — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/history/chronology",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "073-hiroshima",
+    "nicknames": [{ "ja": "鯉城", "en": "Rijō (Carp Castle)" }],
+    "summary": "Mōri Terumoto left his mountain in 1591 for this new castle in the river delta, but lost it after Sekigahara. Fukushima Masanori was ruined for repairing it without permission, and the Asano then held it for 250 years. No battle was ever fought here. The black keep of the 1590s was brought down by the blast of the atomic bomb. The concrete keep of 1958 closed to visitors for good in March 2026.",
+    "founded": {
+      "date": { "year": 1589 },
+      "by": "Mōri Terumoto",
+      "note": "Terumoto moved in in 1591. The walls were finished in 1593 and the whole castle in 1599."
+    },
+    "architecture": {
+      "castleType": "hirajiro",
+      "keep": {
+        "status": "concrete-reconstruction",
+        "outerStoreys": 5,
+        "innerFloors": 5,
+        "heightMetres": 26.6,
+        "note": "The keep of about 1592, linked to two smaller keeps, was destroyed by the atomic bomb on 6 August 1945. The present one was finished in 1958. The height is without the 12.4 m stone base. It has been closed to visitors since 22 March 2026 because of its ageing concrete; the city is studying a reconstruction."
+      },
+      "features": [
+        "The black-boarded keep, rebuilt on the outside only",
+        "The main gate and three turrets of the second bailey, rebuilt in wood in 1991–1994",
+        "A broken stretch of wall, thought to be the part that Fukushima Masanori had to pull down in 1619",
+        "The inner moat; 88 turrets once stood behind three rings of water",
+        "A half-buried army bunker of 1945, from which one of the first reports of the bombing was sent; it is part of the Historic Site “Hiroshima atomic bomb sites”",
+        "Three trees that survived the bomb"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Mōri Terumoto",
+        "nameJa": "毛利輝元",
+        "from": { "year": 1591 },
+        "to": { "year": 1600 }
+      },
+      {
+        "name": "Fukushima Masanori",
+        "nameJa": "福島正則",
+        "from": { "year": 1600 },
+        "to": { "year": 1619 }
+      },
+      {
+        "name": "Asano clan",
+        "nameJa": "浅野氏",
+        "from": { "year": 1619 },
+        "to": { "year": 1871 },
+        "notableLords": ["Asano Nagaakira"],
+        "note": "Twelve lords."
+      },
+      {
+        "name": "Imperial Japanese Army",
+        "nameJa": "日本陸軍",
+        "from": { "year": 1871 },
+        "to": { "year": 1945 }
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1589, "endYear": 1599 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Terumoto has seen Osaka Castle and Hideyoshi’s palace in Kyoto, and is said to have found his mountain castle out of date. He builds a new one in the delta of the Ōta River and moves in in 1591."
+      },
+      {
+        "date": { "year": 1592 },
+        "type": "other",
+        "title": "Visit of Hideyoshi",
+        "description": "Toyotomi Hideyoshi stops here on his way to Nagoya Castle in Kyushu."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "The Mōri leave",
+        "description": "After Sekigahara the Mōri lose the castle. Some retainers object, but it is handed to the men of Fukushima Masanori without a fight."
+      },
+      {
+        "date": { "year": 1617 },
+        "type": "disaster",
+        "title": "Flood",
+        "description": "A flood damages walls and turrets.",
+        "note": "English Wikipedia gives 1619."
+      },
+      {
+        "date": { "year": 1619 },
+        "type": "change-of-control",
+        "title": "Masanori loses the castle",
+        "description": "Masanori has repaired the flood damage without the shogunate’s permission and is stripped of his lands. His retainers shut themselves in the castle until his own order comes, then hand it over in good order. Asano Nagaakira moves in.",
+        "note": "No fighting took place."
+      },
+      {
+        "date": { "year": 1624 },
+        "type": "disaster",
+        "title": "Earthquake",
+        "description": "An earthquake brings down walls and turrets.",
+        "note": "In the 12th month of the Japanese calendar, which may fall in early 1625."
+      },
+      {
+        "date": { "year": 1758 },
+        "type": "disaster",
+        "title": "Great fire",
+        "description": "A town fire destroys four turrets."
+      },
+      {
+        "date": { "year": 1864, "endYear": 1866 },
+        "type": "other",
+        "title": "Base against Chōshū",
+        "description": "The shogunate uses the castle as a base in its two expeditions against Chōshū."
+      },
+      {
+        "date": { "year": 1872 },
+        "type": "destruction",
+        "title": "Gates and turrets pulled down",
+        "description": "The army, owner since the domains were abolished, begins to clear the castle. The palace burns in 1874."
+      },
+      {
+        "date": { "year": 1894, "endYear": 1895 },
+        "type": "other",
+        "title": "Imperial Headquarters",
+        "description": "During the war with China Emperor Meiji leads the Imperial Headquarters from the main bailey."
+      },
+      {
+        "date": { "year": 1931 },
+        "type": "designation",
+        "title": "Keep a National Treasure",
+        "description": "The keep becomes a National Treasure under the law of the time."
+      },
+      {
+        "date": { "year": 1945, "month": 8, "day": 6 },
+        "type": "destruction",
+        "title": "Atomic bomb",
+        "description": "The atomic bomb explodes less than a kilometre away. The keep collapses in the blast, and gates and turrets are lost. About 10,000 soldiers in the area are said to have died."
+      },
+      {
+        "date": { "year": 1953, "month": 3, "day": 31 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 1957, "endYear": 1958 },
+        "type": "reconstruction",
+        "title": "Concrete keep",
+        "description": "The keep is rebuilt and opens as a museum in June 1958."
+      },
+      {
+        "date": { "year": 1989, "endYear": 1994 },
+        "type": "reconstruction",
+        "title": "Second bailey",
+        "description": "The main gate, its bridge and three turrets are rebuilt in wood."
+      },
+      {
+        "date": { "year": 2026, "month": 3, "day": 22 },
+        "type": "other",
+        "title": "Keep closed",
+        "description": "The keep closes to visitors for good. A new museum in the third bailey is to open in June 2027."
+      }
+    ],
+    "visiting": {
+      "access": "From Hiroshima Station (JR) by tram 1, 2 or 6 to Kamiyachō, or by bus to Gōdō-chōsha-mae (合同庁舎前). About 25 min on foot from the station.",
+      "openingHours": "The keep is closed to visitors. Turrets of the second bailey: April to September 9:00–17:30, October to March 9:00–16:30 (last entry 30 min earlier), closed 29–31 December.",
+      "admission": "Free.",
+      "bestSeason": "Cherry blossom time; there are about 350 trees.",
+      "website": "https://hiroshimacastle.jp/",
+      "stampLocation": "In the roofed passage in front of the entrance to the keep.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Hiroshima Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiroshima_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "広島城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "official site — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/information",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/access",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "100名城スタンプ — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/about/stamp",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "よくある質問 — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/faq",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "二の丸 — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/castle/castle-ninomaru",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "築城 — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/history/history01",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福島氏と浅野氏 — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/history/history02",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "近現代 — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/history/history04",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "年表 — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/history/chronology",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴代城主 — Hiroshima Castle",
+        "url": "https://hiroshimacastle.jp/history/lord-of-castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "広島城三の丸 (official site)",
+        "url": "https://sannomaru.hiroshimacastle.jp/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "広島城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/139264",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
     "id": "075-hagi",
     "nicknames": [{ "ja": "指月城", "en": "Shizuki Castle" }],
     "summary": "The seat of the Mōri after their defeat at Sekigahara had cost them most of their lands. Mōri Terumoto built it in 1604–1608 at the foot of Mount Shizuki, with the sea on three sides and a second castle on the summit. It was never attacked. In 1863 the lord moved to Yamaguchi, and in 1874 everything was pulled down; the bare base of the keep is still there. With the castle town it has been World Heritage since 2015.",
@@ -3029,5 +3736,263 @@
       }
     ],
     "designations": []
+  },
+  {
+    "id": "080-yuzuki",
+    "summary": "The seat of the Kōno, military governors of Iyo for some 250 years, next to the hot springs of Dōgo. It is a medieval castle without stone walls or a keep: a low hill inside two rings of moats and earth ramparts. The Kōno lost it and won it back more than once, and their own quarrels brought fighting here about 1541. Kobayakawa Takakage surrounded it in 1585 and the last lord gave up. It is now a park with rebuilt samurai houses.",
+    "founded": {
+      "date": { "year": 1335, "circa": true },
+      "by": "Kōno Michimori (traditional)",
+      "note": "No document about the building survives. The first record of the castle is the attack of 1342."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": { "status": "never-built" },
+      "features": [
+        "Two rings of moats and earth ramparts round a hill 31 m high, in the shape of a tortoise shell",
+        "Two samurai houses, a gate and earthen walls, rebuilt from excavations",
+        "A room that shows a cut through the rampart",
+        "About 250,000 finds, among them much Chinese pottery",
+        "A stone spout from the Dōgo hot springs, protected by the prefecture"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Kōno clan",
+        "nameJa": "河野氏",
+        "from": { "year": 1335, "circa": true },
+        "to": { "year": 1585 },
+        "notableLords": ["Kōno Michimori", "Kōno Michitaka", "Kōno Harumichi", "Kōno Michinao"],
+        "note": "Lost for a time to the Hosokawa about 1364, and perhaps to the Southern Court in 1342."
+      },
+      {
+        "name": "Kobayakawa Takakage",
+        "nameJa": "小早川隆景",
+        "from": { "year": 1585 },
+        "to": { "year": 1587 }
+      },
+      {
+        "name": "Fukushima Masanori",
+        "nameJa": "福島正則",
+        "from": { "year": 1587 },
+        "to": { "year": 1588, "circa": true },
+        "note": "One chronology says that he arrived in 1588. He soon moved to another castle."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1335, "circa": true },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Kōno Michimori is said to move the seat of his clan from Kazahaya to Dōgo and to build a castle on the hill.",
+        "note": "An estimate; no document survives."
+      },
+      {
+        "date": { "year": 1342 },
+        "type": "siege",
+        "title": "Attack by the Southern Court",
+        "description": "In the war between the two imperial courts, the Kutsuna and Doi attack the castle of Kōno Michimori, who stands on the northern side.",
+        "note": "The sources say “attacked”, “captured” or “occupied”; one gives 1341.",
+        "conflict": {
+          "war": "Wars of the Northern and Southern Courts",
+          "attackers": [{ "side": "Southern Court", "commanders": ["忽那義範", "土居通世"] }],
+          "defenders": [{ "side": "Kōno (Northern Court)", "commanders": ["Kōno Michimori"] }],
+          "outcome": "inconclusive"
+        }
+      },
+      {
+        "date": { "year": 1364, "circa": true },
+        "type": "change-of-control",
+        "title": "Lost to the Hosokawa",
+        "description": "After the death of Kōno Michitomo at Setayama Castle the Hosokawa hold Yuzuki for a time.",
+        "note": "How they took it is not described."
+      },
+      {
+        "date": { "year": 1365 },
+        "type": "siege",
+        "title": "Kōno Michitaka returns",
+        "description": "Michitaka takes the castle back, and the Hosokawa commander is killed. A few months later a large Hosokawa army drives Michitaka out of Iyo.",
+        "note": "Known only from later chronicles.",
+        "conflict": {
+          "war": "Wars of the Northern and Southern Courts",
+          "attackers": [{ "side": "Kōno", "commanders": ["Kōno Michitaka"] }],
+          "defenders": [{ "side": "Hosokawa", "commanders": ["細川天竺禅門"] }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1465 },
+        "type": "other",
+        "title": "Fighting around the castle",
+        "description": "The Hosokawa and the Ōuchi fight over Iyo, by the park’s chronology around Yuzuki Castle.",
+        "note": "The prefectural history tells it differently and mentions no siege. The outcome is not given."
+      },
+      {
+        "date": { "year": 1535, "circa": true },
+        "type": "construction",
+        "title": "Outer moat",
+        "description": "Kōno Michinao (弾正少弼通直) adds the outer moat and rampart."
+      },
+      {
+        "date": { "year": 1541, "circa": true },
+        "type": "siege",
+        "title": "War over the succession",
+        "description": "Lord Michinao wants his son-in-law, the sea lord Murakami of Kurushima, as his heir. The senior retainers back Harumichi, of a branch family, and take the castle. Michinao and his son-in-law break out to Kurushima. Later there is peace, and Harumichi becomes head of the clan.",
+        "note": "1541 or 1542. The story comes from a later family chronicle; documents confirm the change of power.",
+        "conflict": {
+          "war": "Kōno succession dispute",
+          "attackers": [{ "side": "Retainers of the Kōno", "commanders": ["Kōno Harumichi"] }],
+          "defenders": [
+            {
+              "side": "Kōno Michinao and the Murakami",
+              "commanders": ["Kōno Michinao (弾正少弼通直)", "村上通康"]
+            }
+          ],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1585 },
+        "type": "siege",
+        "title": "Surrender to Kobayakawa Takakage",
+        "description": "In Hideyoshi’s invasion of Shikoku, Takakage takes the castles of Iyo one after another and surrounds Yuzuki. The young lord Michinao is advised to give up and opens the gates.",
+        "note": "No assault is described. English Wikipedia says “without a fight”, Japanese Wikipedia a siege of about a month. The number is for the whole of Iyo.",
+        "conflict": {
+          "war": "Invasion of Shikoku",
+          "attackers": [
+            {
+              "side": "Toyotomi (Mōri forces)",
+              "commanders": ["Kobayakawa Takakage"],
+              "strength": "About 30,000"
+            }
+          ],
+          "defenders": [{ "side": "Kōno", "commanders": ["Kōno Michinao (牛福丸)"] }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1588, "circa": true },
+        "type": "other",
+        "title": "Castle abandoned",
+        "description": "Fukushima Masanori, the new lord, moves to another castle, and Yuzuki is given up."
+      },
+      {
+        "date": { "year": 1602 },
+        "type": "other",
+        "title": "Reused at Matsuyama",
+        "description": "Stones and roof tiles are taken for the new castle at Matsuyama."
+      },
+      {
+        "date": { "year": 1888 },
+        "type": "other",
+        "title": "Dōgo Park",
+        "description": "The site becomes a prefectural park. From 1953 to 1987 it holds a zoo."
+      },
+      {
+        "date": { "year": 1988, "endYear": 1999 },
+        "type": "other",
+        "title": "Excavations",
+        "description": "Digging uncovers streets, houses and a garden."
+      },
+      {
+        "date": { "year": 1998, "endYear": 2002 },
+        "type": "reconstruction",
+        "title": "Samurai houses",
+        "description": "Two houses, a gate and walls are rebuilt. The park reopens in April 2002."
+      },
+      {
+        "date": { "year": 2002, "month": 9, "day": 20 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      }
+    ],
+    "visiting": {
+      "access": "From Matsuyama Station (JR) about 20 min by tram (Iyotetsu) to Dōgo-kōen, next to the park.",
+      "openingHours": "Park always open. Museum and samurai houses: 9:00–17:00, closed Mondays (next weekday if a holiday) and usually 29 December to 3 January.",
+      "admission": "Free.",
+      "bestSeason": "Known for its cherry blossom.",
+      "website": "https://dogokouen.jp/",
+      "stampLocation": "In the Yuzuki Castle Museum (湯築城資料館); on closed days outside its entrance.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Yuzuki Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yuzuki_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "湯築城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E7%AF%89%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "湯築城跡 — Dōgo Park (official site)",
+        "url": "https://dogokouen.jp/yuzukijoato/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Dōgo Park",
+        "url": "https://dogokouen.jp/access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "湯築城跡 leaflet — Dōgo Park",
+        "url": "https://dogokouen.jp/contents/wp-content/uploads/2025/01/Japanese.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "湯築城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/207173",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "湯築城跡 — Ehime prefecture",
+        "url": "https://www.pref.ehime.jp/ehimenotakara/371.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "道後公園・湯築城跡 — Matsuyama tourism",
+        "url": "https://matsuyama-sightseeing.com/spot/18-2/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (medieval volume), section 7820",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/62/view/7820",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (medieval volume), section 7824",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/62/view/7824",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (medieval volume), section 7847",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/62/view/7847",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (medieval volume), section 7861",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/62/view/7861",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (medieval volume), section 7863",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/62/view/7863",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (chronology)",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/67/view/8390",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
   }
 ]
