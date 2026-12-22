@@ -3038,5 +3038,1017 @@
       }
     ],
     "designations": ["historic-site", "important-cultural-property"]
+  },
+  {
+    "id": "039-gifu",
+    "nicknames": [
+      { "ja": "稲葉山城", "en": "Inabayama Castle" },
+      { "ja": "井ノ口城", "en": "Inokuchi Castle" }
+    ],
+    "summary": "The mountain castle from which Oda Nobunaga set out to unite Japan. Saitō Dōsan built it up on Mount Kinka, 329 m high; Nobunaga took it from Dōsan’s grandson in 1567 and renamed it Gifu. It fell again and again, for the last time in a single day in 1600, just before Sekigahara, and was then pulled down. The concrete keep of 1956 is closed for earthquake-proofing until about November 2027.",
+    "founded": {
+      "date": { "year": 1201, "circa": true },
+      "by": "Nikaidō Yukimasa (traditional)",
+      "note": "The first fort is known only from Edo-period records. Saitō Dōsan built the summit castle from 1539, and Oda Nobunaga rebuilt it after 1567."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "concrete-reconstruction",
+        "outerStoreys": 3,
+        "innerFloors": 4,
+        "heightMetres": 17.7,
+        "note": "Built in 1956 of reinforced concrete, using plans of a turret of Kanō Castle to which Gifu’s old keep is said to have been moved. No reliable drawing of the original is known, and Japanese Wikipedia also calls it a mock keep. It replaced a wooden mock keep of 1910 that burned in 1943."
+      },
+      "features": [
+        "Narrow ridges of Mount Kinka cut flat and walled with stone; there is no spring on the summit, only stored rain",
+        "Nobunaga’s residence at the western foot, with rows of huge stones, gardens and ponds found in excavations since 1984",
+        "A ring of forts on the surrounding ridges",
+        "The archives building (1975), in the form of a corner turret",
+        "Two gates are said to survive at the temples Myōshō-ji and Hokke-ji"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Nikaidō and Iga clans",
+        "nameJa": "二階堂氏・伊賀氏",
+        "from": { "year": 1201, "circa": true },
+        "notableLords": ["Nikaidō Yukimasa"],
+        "note": "Traditional; the castle was later abandoned for a long time."
+      },
+      {
+        "name": "Saitō clan, deputy governors of Mino",
+        "nameJa": "斎藤氏",
+        "from": { "year": 1450, "circa": true },
+        "to": { "year": 1525 },
+        "notableLords": ["Saitō Toshinaga"],
+        "note": "Restored in the mid-15th century; the start date is approximate."
+      },
+      {
+        "name": "Nagai clan",
+        "nameJa": "長井氏",
+        "from": { "year": 1525 },
+        "to": { "year": 1539, "circa": true }
+      },
+      {
+        "name": "Saitō clan (line of Dōsan)",
+        "nameJa": "斎藤氏",
+        "from": { "year": 1539 },
+        "to": { "year": 1567 },
+        "notableLords": ["Saitō Dōsan", "Saitō Yoshitatsu", "Saitō Tatsuoki"],
+        "note": "Japanese Wikipedia has Dōsan succeed as lord in 1533."
+      },
+      {
+        "name": "Oda clan",
+        "nameJa": "織田氏",
+        "from": { "year": 1567 },
+        "to": { "year": 1583 },
+        "notableLords": ["Oda Nobunaga", "Oda Nobutada", "Oda Nobutaka"]
+      },
+      {
+        "name": "Ikeda clan",
+        "nameJa": "池田氏",
+        "from": { "year": 1583 },
+        "to": { "year": 1590 },
+        "notableLords": ["Ikeda Motosuke", "Ikeda Terumasa"],
+        "note": "Until 1591 according to Japanese Wikipedia."
+      },
+      {
+        "name": "Toyotomi Hidekatsu",
+        "nameJa": "豊臣秀勝",
+        "from": { "year": 1591 },
+        "to": { "year": 1592 }
+      },
+      {
+        "name": "Oda Hidenobu",
+        "nameJa": "織田秀信",
+        "from": { "year": 1592 },
+        "to": { "year": 1600 },
+        "note": "Nobunaga’s grandson."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1201, "circa": true },
+        "type": "construction",
+        "title": "First fort",
+        "description": "By tradition Nikaidō Yukimasa builds a fort on the mountain."
+      },
+      {
+        "date": { "year": 1525 },
+        "type": "siege",
+        "title": "Nagai revolt",
+        "description": "The Nagai rise against their lords and attack Inabayama Castle, which comes under their control.",
+        "note": "The sources give no numbers.",
+        "conflict": {
+          "war": "Succession struggle in Mino",
+          "attackers": [
+            { "side": "Nagai", "commanders": ["Nagai Nagahiro", "Nagai Shinzaemon-no-jō"] }
+          ],
+          "defenders": [{ "side": "Saitō" }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1539 },
+        "type": "construction",
+        "title": "Dōsan’s castle",
+        "description": "Saitō Toshimasa, later called Dōsan, begins a castle on the summit."
+      },
+      {
+        "date": { "year": 1547 },
+        "type": "other",
+        "title": "Battle of Kanōguchi",
+        "description": "Oda Nobuhide, Nobunaga’s father, advances as far as the town below the castle and is heavily defeated by Dōsan.",
+        "note": "Fought below the castle, not against it. Some date it to 1544."
+      },
+      {
+        "date": { "year": 1561 },
+        "type": "siege",
+        "title": "Nobunaga’s first attack",
+        "description": "After a battle nearby Oda Nobunaga attacks the castle, but is driven off.",
+        "conflict": {
+          "war": "Oda conquest of Mino",
+          "attackers": [{ "side": "Oda", "commanders": ["Oda Nobunaga"] }],
+          "defenders": [{ "side": "Saitō", "commanders": ["Saitō Tatsuoki"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1564 },
+        "type": "change-of-control",
+        "title": "Seized from within",
+        "description": "Tatsuoki’s vassals Takenaka Shigeharu (Hanbei) and Andō Morinari seize the castle and Tatsuoki flees. They hold it for about half a year and then give it back.",
+        "note": "English Wikipedia says Hanbei needed only 13 men, let in to visit his sick brother."
+      },
+      {
+        "date": { "year": 1567 },
+        "type": "siege",
+        "title": "Nobunaga takes Inabayama",
+        "description": "Three leading vassals of the Saitō go over to Nobunaga. He burns the town, rings the castle with fences and takes it after about two weeks. Tatsuoki escapes by boat down the Nagara River.",
+        "note": "The chronicle Shinchō Kōki places it in the eighth month of the Japanese calendar, a city history in the ninth; English Wikipedia says the siege began on 13 September. Older books give 1564. The story that Kinoshita Tōkichirō (Hideyoshi) climbed the cliffs at the back is told only by English Wikipedia.",
+        "conflict": {
+          "war": "Oda conquest of Mino",
+          "attackers": [
+            { "side": "Oda", "commanders": ["Oda Nobunaga", "Kinoshita Tōkichirō (Hideyoshi)"] }
+          ],
+          "defenders": [{ "side": "Saitō", "commanders": ["Saitō Tatsuoki"] }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1567 },
+        "type": "reconstruction",
+        "title": "Renamed Gifu",
+        "description": "Nobunaga moves here from Komakiyama, lays the castle out anew and names it Gifu. He begins to use the seal “tenka fubu”, the realm under military rule."
+      },
+      {
+        "date": { "year": 1569 },
+        "type": "other",
+        "title": "Visit of Luís Fróis",
+        "description": "The missionary Luís Fróis visits Nobunaga at Gifu and describes life in the castle."
+      },
+      {
+        "date": { "year": 1576 },
+        "type": "change-of-control",
+        "title": "Handed to Nobutada",
+        "description": "Nobunaga gives the castle to his heir Nobutada and moves to Azuchi."
+      },
+      {
+        "date": { "year": 1582 },
+        "type": "change-of-control",
+        "title": "Nobutaka becomes lord",
+        "description": "After Nobunaga and Nobutada die in the Honnō-ji incident, the Kiyosu conference gives Mino and the castle to Nobunaga’s third son Nobutaka."
+      },
+      {
+        "date": { "year": 1583 },
+        "type": "siege",
+        "title": "Surrender of Oda Nobutaka",
+        "description": "Nobutaka sides with Shibata Katsuie against Hashiba Hideyoshi. When Katsuie is beaten at Shizugatake, Nobutaka’s brother Nobukatsu surrounds the castle. Nobutaka surrenders, with only 27 men left by one account, and is made to take his own life.",
+        "note": "English Wikipedia says he died at Gifu Castle; the Japanese sources place his death in Owari.",
+        "conflict": {
+          "war": "Shizugatake campaign",
+          "attackers": [
+            { "side": "Oda Nobukatsu, for Hashiba Hideyoshi", "commanders": ["Oda Nobukatsu"] }
+          ],
+          "defenders": [{ "side": "Oda Nobutaka", "commanders": ["Oda Nobutaka"] }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "siege",
+        "title": "Fall of Gifu Castle",
+        "description": "Oda Hidenobu sides with the western army. The day after beating him in the field the eastern army storms the castle. With only the main bailey left Hidenobu gives up, persuaded by Ikeda Terumasa. The castle has fallen in one day.",
+        "note": "The sources give the twenty-third day of the eighth month in the Japanese calendar.",
+        "conflict": {
+          "war": "Sekigahara campaign",
+          "attackers": [
+            {
+              "side": "Eastern army",
+              "commanders": [
+                "Ikeda Terumasa",
+                "Fukushima Masanori",
+                "Asano Yoshinaga",
+                "Ii Naomasa"
+              ]
+            }
+          ],
+          "defenders": [
+            { "side": "Western army (Oda)", "commanders": ["Oda Hidenobu", "Oda Hidenori"] }
+          ],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1601 },
+        "type": "destruction",
+        "title": "Castle abolished",
+        "description": "Tokugawa Ieyasu abolishes the castle. The keep, turrets and stones are said to have been moved to the new Kanō Castle nearby."
+      },
+      {
+        "date": { "year": 1910, "month": 5, "day": 15 },
+        "type": "reconstruction",
+        "title": "Mock keep",
+        "description": "A wooden mock keep is built for visitors with timber from the old Nagara Bridge. It is said to be the first of its kind in Japan."
+      },
+      {
+        "date": { "year": 1943, "month": 2, "day": 17 },
+        "type": "disaster",
+        "title": "Mock keep burns",
+        "description": "The wooden keep is destroyed by an accidental fire."
+      },
+      {
+        "date": { "year": 1956, "month": 7, "day": 25 },
+        "type": "reconstruction",
+        "title": "Concrete keep",
+        "description": "The present keep is completed, paid for largely by donations."
+      },
+      {
+        "date": { "year": 2011, "month": 2, "day": 7 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "About 209 hectares of Mount Kinka, with the castle and Nobunaga’s residence, are designated a national Historic Site."
+      },
+      {
+        "date": { "year": 2026, "endYear": 2027 },
+        "type": "restoration",
+        "title": "Keep closed for strengthening",
+        "description": "The keep closes on 19 May 2026 for earthquake-proofing and a new exhibition. It is to reopen in November 2027."
+      }
+    ],
+    "visiting": {
+      "access": "From JR Gifu or Meitetsu Gifu Station 15 min by bus to Gifu Kōen / Gifu-jō, 3 min on foot to the ropeway, about 4 min up and 8 min on foot to the keep. On foot from Gifu Park about 1 hour.",
+      "openingHours": "The keep and the archives are closed for works until about November 2027. Ropeway: 9:00–18:00, longer on summer nights; out of service 1–28 December 2026 and 7 January to 16 February 2027.",
+      "admission": "Keep, when open: adults ¥200, children ¥100. Ropeway return ¥1,300, children ¥650.",
+      "website": "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1005098.html",
+      "stampLocation": "At the ropeway summit station and the Gifu City Museum of History in Gifu Park (not on Mondays). While the ropeway is out of service, until 16 February 2027, also at the park’s information centre (岐阜公園総合案内所).",
+      "lastChecked": "2026-12-06"
+    },
+    "sources": [
+      {
+        "title": "Gifu Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gifu_Castle",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岐阜城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%9F%8E",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "稲葉山城の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E8%91%89%E5%B1%B1%E5%9F%8E%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岐阜城の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%9F%8E%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岐阜城天守閣（休館中） — Gifu city",
+        "url": "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1005098.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岐阜城天守閣の長期休館のお知らせ — Gifu city",
+        "url": "https://www.city.gifu.lg.jp/info/kouhou/1001155/1039668/1039854/1039856.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岐阜城へはどのようにいけばよいですか — Gifu city",
+        "url": "https://www.city.gifu.lg.jp/shitsumon/kanko/1010077/1010080.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岐阜城の歴代城主 — Gifu city",
+        "url": "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1034742/1034737.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "国史跡 岐阜城跡の概要 — Gifu city",
+        "url": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1005557/1005558.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岐阜城 — Gifu Prefecture Tourism Federation",
+        "url": "https://www.kankou-gifu.jp/spot/detail_912.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "ぎふ金華山ロープウェー — Gifu Prefecture Tourism Federation",
+        "url": "https://www.kankou-gifu.jp/spot/detail_923.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岐阜市歴史博物館 — Gifu Prefecture Tourism Federation",
+        "url": "https://www.kankou-gifu.jp/spot/detail_915.html",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "040-yamanaka",
+    "summary": "A castle made entirely of earth, built by the Hōjō of Odawara on the Hakone road to stop an enemy from the west. When Toyotomi Hideyoshi’s army came in 1590, some 4,000 defenders faced around 67,000 men, and the castle fell in half a day. It was never used again. Its moats, divided by earthen ridges like the bars of a paper screen, have been restored.",
+    "founded": {
+      "date": { "year": 1560, "circa": true },
+      "by": "Later Hōjō clan (Hōjō Ujiyasu)",
+      "note": "Sources give the Eiroku era (1558–1570) or the 1560s; one Mishima city page gives about 1530–1560. Only Wikipedia names Ujiyasu."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": { "status": "never-built", "note": "The castle had no keep and no stone walls." },
+      "features": [
+        "Lattice moats (shōji-bori) and ridged moats (une-bori): dry moats divided by banks of earth, typical of Hōjō castles",
+        "Built of earth alone, without stone; the slippery red loam was bare then and is now covered with turf",
+        "On the western slope below the Hakone Pass, 580 m above the sea, across the old Tōkaidō road",
+        "The Daisaki outer bailey, added in haste before the siege and never finished",
+        "A bridge to the main bailey, half earth and half wood, whose wooden part could be dropped",
+        "Mount Fuji can be seen across the moats on clear days"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Later Hōjō clan",
+        "nameJa": "小田原北条氏",
+        "from": { "year": 1560, "circa": true },
+        "to": { "year": 1590 },
+        "notableLords": ["Matsuda Yasunaga (commander in 1590)"],
+        "note": "A garrison castle without a resident lord."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1560, "circa": true },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "The Hōjō build the castle to guard the western approach to Odawara, together with Ashigara and Nirayama castles."
+      },
+      {
+        "date": { "year": 1589 },
+        "type": "construction",
+        "title": "Strengthened in haste",
+        "description": "With war against Toyotomi Hideyoshi near, the Hōjō widen the moats and begin the Daisaki outer bailey. The work is unfinished when the enemy arrives."
+      },
+      {
+        "date": { "year": 1590 },
+        "type": "siege",
+        "title": "Fall in half a day",
+        "description": "Toyotomi Hidetsugu’s army attacks in the morning. Mamiya Yasutoshi’s men hold the Daisaki bailey for about two hours; then the lines fall one after the other. The commander Matsuda Yasunaga, Mamiya and many of their men are killed, as is the attacking general Hitotsuyanagi Naosue. The way to Odawara is open.",
+        "note": "Attackers are put at 40,000 to 68,000 and defenders at 3,000 or 4,000. The sources give the twenty-ninth day of the third month in the Japanese calendar.",
+        "conflict": {
+          "war": "Odawara campaign",
+          "attackers": [
+            {
+              "side": "Toyotomi",
+              "commanders": ["Toyotomi Hidetsugu", "Tokugawa Ieyasu", "Hitotsuyanagi Naosue"],
+              "strength": "About 67,000"
+            }
+          ],
+          "defenders": [
+            {
+              "side": "Hōjō",
+              "commanders": ["Matsuda Yasunaga", "Mamiya Yasutoshi", "Hōjō Ujikatsu"],
+              "strength": "About 4,000"
+            }
+          ],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1590 },
+        "type": "destruction",
+        "title": "Castle abandoned",
+        "description": "After the war the castle is given up and the site turns to forest."
+      },
+      {
+        "date": { "year": 1620 },
+        "type": "other",
+        "title": "Sōkan-ji",
+        "description": "A daughter of Mamiya Yasutoshi founds the temple Sōkan-ji in the third bailey. Commanders of both sides are buried there."
+      },
+      {
+        "date": { "year": 1934 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site.",
+        "note": "English Wikipedia gives 1988."
+      },
+      {
+        "date": { "year": 1973 },
+        "type": "restoration",
+        "title": "Excavation begins",
+        "description": "Mishima city starts to excavate and restore the site. The finds include 197 musket balls."
+      },
+      {
+        "date": { "year": 1981 },
+        "type": "other",
+        "title": "Park opened",
+        "description": "The restored castle opens as a park for the city’s 40th anniversary."
+      },
+      {
+        "date": { "year": 2019 },
+        "type": "disaster",
+        "title": "Typhoon damage",
+        "description": "A typhoon in October fells trees and brings down parts of the moats."
+      }
+    ],
+    "visiting": {
+      "access": "About 30 min from Mishima Station (south exit, stop 5) by Tōkai Bus for Moto-Hakone to Yamanaka-jō-ato.",
+      "openingHours": "Always open. Information centre and shop: 10:00–16:00 (10:30–15:30 in winter), closed Mondays and at New Year. Parts of the park are closed for works until the end of March 2027.",
+      "admission": "Free.",
+      "website": "https://www.mishima-kankou.com/spot/282/",
+      "stampLocation": "Outside the entrance of the information centre and shop, so it can be used at any time.",
+      "lastChecked": "2026-12-06"
+    },
+    "sources": [
+      {
+        "title": "Yamanaka Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yamanaka_Castle",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "山中城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%AD%E5%9F%8E",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "小田原征伐 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%BE%81%E4%BC%90",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "山中城跡 — Mishima city",
+        "url": "https://www.city.mishima.shizuoka.jp/page/2145.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "戦国・安土桃山時代 — Mishima city",
+        "url": "https://www.city.mishima.shizuoka.jp/page/2695.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "山中城跡公園 — Mishima Tourism Association",
+        "url": "https://www.mishima-kankou.com/spot/282/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "三島市 観光施設一覧 — Shizuoka prefecture open data",
+        "url": "https://opendata.pref.shizuoka.jp/dataset/9732/resource/65915/content.html",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "042-kakegawa",
+    "nicknames": [
+      { "ja": "雲霧城", "en": "Cloud and Mist Castle" },
+      { "ja": "松尾城", "en": "Matsuo Castle" }
+    ],
+    "summary": "A castle on the Tōkaidō with two rarities: one of only four castle palaces left in Japan, and a keep rebuilt in wood in 1994, the first in the country to be reconstructed that way. Here the last Imagawa lord, Ujizane, held out for months against Tokugawa Ieyasu in 1569. Yamauchi Kazutoyo made it a castle of stone and tiles from 1590. Earthquakes brought the keep down in 1604 and again in 1854.",
+    "founded": {
+      "date": { "year": 1512, "circa": true },
+      "by": "Asahina clan, for the Imagawa",
+      "note": "Date of the present site: about 1512 according to the Japan Castle Foundation, 1513 in Japanese Wikipedia. An older castle about 500 m to the east was built between 1469 and 1487 by tradition, or in 1497–1501 according to the castle’s own site."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "wooden-reconstruction",
+        "outerStoreys": 3,
+        "innerFloors": 4,
+        "heightMetres": 16.2,
+        "note": "Yamauchi Kazutoyo’s keep collapsed in an earthquake in 1604; its successor of 1621 collapsed in 1854. The wooden keep of 1994 follows the form of Kōchi Castle, which Kazutoyo built later, so parts of it are conjecture: a drawing shows the 1621 keep in a different style."
+      },
+      "features": [
+        "The palace of the second bailey (rebuilt 1855–1861), an Important Cultural Property with about 20 rooms, built in the shoin style",
+        "The small white keep with a black balcony on its own hilltop bailey",
+        "The drum turret of the 1850s, moved to the main bailey",
+        "The main gate, rebuilt in wood in 1995 about 50 m from its old place, with its original guardhouse",
+        "The “mist-blowing well”: by legend its mist hid the castle from Tokugawa Ieyasu’s attack",
+        "A restored crescent moat, once 8 m deep"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Asahina clan (for the Imagawa)",
+        "nameJa": "朝比奈氏",
+        "from": { "year": 1512, "circa": true },
+        "to": { "year": 1569 },
+        "notableLords": ["Asahina Yasuhiro", "Asahina Yasuyoshi (泰能)", "Asahina Yasutomo"],
+        "note": "They also held the older castle nearby."
+      },
+      {
+        "name": "Tokugawa clan",
+        "nameJa": "徳川氏",
+        "from": { "year": 1569 },
+        "to": { "year": 1590 },
+        "notableLords": ["Ishikawa Ienari (castellan)", "Ishikawa Yasumichi (castellan)"]
+      },
+      {
+        "name": "Yamauchi Kazutoyo",
+        "nameJa": "山内一豊",
+        "from": { "year": 1590 },
+        "to": { "year": 1601 }
+      },
+      {
+        "name": "Lords of the Kakegawa Domain",
+        "from": { "year": 1601 },
+        "to": { "year": 1871 },
+        "notableLords": ["Hisamatsu Sadakatsu", "Ōta Sukekatsu"],
+        "note": "A series of families loyal to the Tokugawa, among them the Matsudaira, Aoyama, Honda, Hōjō, Ii and Ogasawara, and last the Ōta for seven generations. The sources read do not give the years of each."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1512, "circa": true },
+        "type": "construction",
+        "title": "Castle on the present hill",
+        "description": "The Asahina, retainers of the Imagawa, move from an older castle nearby to the present hill."
+      },
+      {
+        "date": { "year": 1569 },
+        "type": "siege",
+        "title": "Siege of Kakegawa",
+        "description": "Driven from Sunpu by Takeda Shingen, Imagawa Ujizane takes refuge with Asahina Yasutomo. Tokugawa Ieyasu surrounds the castle, and after months of fighting it is given up in return for the lives of Ujizane and his men. This is usually seen as the end of the Imagawa as a warring power.",
+        "note": "The siege began in the last days of the Japanese year usually equated with 1568. Two Japanese Wikipedia articles place the surrender in the fifth month of the next year, a third already in February 1569. English Wikipedia gives 1568.",
+        "conflict": {
+          "war": "Tokugawa invasion of Tōtōmi",
+          "attackers": [{ "side": "Tokugawa", "commanders": ["Tokugawa Ieyasu"] }],
+          "defenders": [
+            { "side": "Imagawa", "commanders": ["Asahina Yasutomo", "Imagawa Ujizane"] }
+          ],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1590 },
+        "type": "reconstruction",
+        "title": "Yamauchi Kazutoyo",
+        "description": "Ieyasu is moved to the Kantō and Yamauchi Kazutoyo receives the castle. He rebuilds it with stone walls, tiled roofs and its first keep, and lays out the town."
+      },
+      {
+        "date": { "year": 1601 },
+        "type": "change-of-control",
+        "title": "Yamauchi move to Tosa",
+        "description": "After Sekigahara Kazutoyo is rewarded with Tosa. Lords loyal to the Tokugawa follow at Kakegawa.",
+        "note": "The sources give 1600 or 1601."
+      },
+      {
+        "date": { "year": 1604 },
+        "type": "disaster",
+        "title": "Earthquake",
+        "description": "The keep collapses in an earthquake. It is rebuilt in 1621."
+      },
+      {
+        "date": { "year": 1707 },
+        "type": "disaster",
+        "title": "Earthquake",
+        "description": "An earthquake destroys the palace of the main bailey, and the palace moves to the second bailey."
+      },
+      {
+        "date": { "year": 1854 },
+        "type": "disaster",
+        "title": "Ansei Tōkai earthquake",
+        "description": "Most of the castle collapses, with the keep, the drum turret and the main gate."
+      },
+      {
+        "date": { "year": 1855, "endYear": 1861 },
+        "type": "reconstruction",
+        "title": "Palace rebuilt",
+        "description": "Ōta Sukekatsu rebuilds the palace and some of the turrets and gates, but not the keep."
+      },
+      {
+        "date": { "year": 1869 },
+        "type": "other",
+        "title": "Castle abolished",
+        "description": "The castle is given up. The palace goes on to serve as a school, town office, city hall and fire station."
+      },
+      {
+        "date": { "year": 1980, "month": 1, "day": 26 },
+        "type": "designation",
+        "title": "Important Cultural Property",
+        "description": "The palace, repaired in 1972–1975, is designated an Important Cultural Property."
+      },
+      {
+        "date": { "year": 1994 },
+        "type": "reconstruction",
+        "title": "Wooden keep",
+        "description": "The rebuilt keep opens in April, paid for largely by donations. The main gate follows in 1995."
+      },
+      {
+        "date": { "year": 2022, "endYear": 2023 },
+        "type": "restoration",
+        "title": "Keep repaired",
+        "description": "The keep is closed for major repairs and reopens on 1 April 2023."
+      }
+    ],
+    "visiting": {
+      "access": "7 min on foot from JR Kakegawa Station.",
+      "openingHours": "Keep and palace: 9:00–17:00 (last entry 16:30), every day. In November and December 2026 only until 16:30 (last entry 16:00).",
+      "admission": "Keep and palace: adults ¥410, elementary and junior high school pupils ¥150.",
+      "website": "https://kakegawajo.com/",
+      "stampLocation": "In the castle palace (admission needed).",
+      "lastChecked": "2026-12-06"
+    },
+    "sources": [
+      {
+        "title": "Kakegawa Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakegawa_Castle",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "掛川城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8E%9B%E5%B7%9D%E5%9F%8E",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "朝比奈泰朝 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%AF%94%E5%A5%88%E6%B3%B0%E6%9C%9D",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "今川氏真 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%B7%9D%E6%B0%8F%E7%9C%9F",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "掛川城の歴史 — Kakegawa Castle",
+        "url": "https://kakegawajo.com/history/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "天守閣 — Kakegawa Castle",
+        "url": "https://kakegawajo.com/tenshukaku/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "御殿 — Kakegawa Castle",
+        "url": "https://kakegawajo.com/goten/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "ご利用案内 — Kakegawa Castle",
+        "url": "https://kakegawajo.com/user-guide/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "アクセス — Kakegawa Castle",
+        "url": "https://kakegawajo.com/access/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "営業時間変更のご案内 — Kakegawa Castle",
+        "url": "https://kakegawajo.com/news/2026/10/18/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "掛川城 — Kakegawa city",
+        "url": "https://www.city.kakegawa.shizuoka.jp/kanko/spot-list/kakegawajyo.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "掛川城御殿 — Kakegawa city",
+        "url": "https://www.city.kakegawa.shizuoka.jp/kanko/spot-list/kakegawajyogoten.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "スタンプ設置について — Kakegawa city",
+        "url": "https://www.city.kakegawa.shizuoka.jp/kanko/spot-list/spot-news/12278.html",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "designations": ["important-cultural-property"]
+  },
+  {
+    "id": "043-inuyama",
+    "nicknames": [{ "ja": "白帝城", "en": "Hakutei Castle (White Emperor Castle)" }],
+    "summary": "A small, early keep on a cliff above the Kiso River, one of the five that are National Treasures. Oda Nobuyasu, Nobunaga’s uncle, is said to have built the castle in 1537. Nobunaga took it from a cousin in 1565, and it changed hands again in the wars of 1584 and 1600. From 1617 the Naruse family held it, and they went on owning the keep privately until 2004.",
+    "founded": {
+      "date": { "year": 1537, "circa": true },
+      "by": "Oda Nobuyasu",
+      "note": "Traditional; the Agency for Cultural Affairs notes that no reliable document exists. Japanese Wikipedia adds that Oda Hirochika is said to have built a fort here in 1469."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "original",
+        "outerStoreys": 3,
+        "innerFloors": 4,
+        "basementFloors": 2,
+        "heightMetres": 19,
+        "note": "19 m high, or about 24 m with its stone base. Its date is debated. It was long thought that the lower part was built in 1537 or 1601 and the top added about 1620. A tree-ring study begun in 2019 found timber felled from 1585 on and concluded that all four floors were built at once. Tales that the keep was moved here from Kanayama Castle were disproved when it was taken apart in 1961–1965."
+      },
+      "features": [
+        "A lookout with an open balcony on top of a two-storey hall, an early style of keep",
+        "The cliff of the Kiso River protects the back; the baileys step down to the south",
+        "Stone walls of roughly stacked stone and dry moats survive; of the buildings only the keep does",
+        "Haritsuna Shrine and Sankō Inari Shrine now stand in the former lower baileys",
+        "Several gates survive at temples in the area",
+        "By tradition a red carpet was laid on the top floor by a lord who was friendly with the head of the Dutch trading post"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Oda clan of Inuyama",
+        "nameJa": "織田氏",
+        "from": { "year": 1537 },
+        "to": { "year": 1565 },
+        "notableLords": ["Oda Nobuyasu", "Oda Nobukiyo"]
+      },
+      {
+        "name": "Oda Nobunaga (through vassals and a son)",
+        "nameJa": "織田信長",
+        "from": { "year": 1565 },
+        "to": { "year": 1582 },
+        "notableLords": ["Ikeda Tsuneoki"]
+      },
+      {
+        "name": "Oda Nobukatsu",
+        "nameJa": "織田信雄",
+        "from": { "year": 1582 },
+        "to": { "year": 1590 },
+        "notableLords": ["Nakagawa Sadanari (castellan)"],
+        "note": "Lost to Hashiba Hideyoshi’s side in 1584 and returned after the peace, in 1584 or 1587."
+      },
+      {
+        "name": "Toyotomi Hidetsugu",
+        "nameJa": "豊臣秀次",
+        "from": { "year": 1590 },
+        "to": { "year": 1595 },
+        "note": "Through castellans."
+      },
+      {
+        "name": "Ishikawa Sadakiyo",
+        "nameJa": "石川貞清",
+        "from": { "year": 1595 },
+        "to": { "year": 1600 },
+        "note": "From 1590 according to his Japanese Wikipedia article."
+      },
+      {
+        "name": "Ogasawara Yoshitsugu",
+        "nameJa": "小笠原吉次",
+        "from": { "year": 1601 },
+        "to": { "year": 1607 }
+      },
+      {
+        "name": "Hiraiwa Chikayoshi",
+        "nameJa": "平岩親吉",
+        "from": { "year": 1607 },
+        "to": { "year": 1617 },
+        "note": "He died in 1612; a nephew then kept the castle."
+      },
+      {
+        "name": "Naruse clan",
+        "nameJa": "成瀬氏",
+        "from": { "year": 1617 },
+        "to": { "year": 1871 },
+        "notableLords": ["Naruse Masanari"],
+        "note": "Senior retainers of the Owari Tokugawa; lords of their own domain only from 1868."
+      },
+      {
+        "name": "Aichi prefecture",
+        "nameJa": "愛知県",
+        "from": { "year": 1871 },
+        "to": { "year": 1895 }
+      },
+      {
+        "name": "Naruse family",
+        "nameJa": "成瀬家",
+        "from": { "year": 1895 },
+        "to": { "year": 2004 },
+        "note": "Private owners."
+      },
+      {
+        "name": "Inuyama Castle Hakuteibunko foundation",
+        "nameJa": "犬山城白帝文庫",
+        "from": { "year": 2004 }
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1537, "circa": true },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Oda Nobuyasu is said to have moved here from nearby Kinoshita Castle."
+      },
+      {
+        "date": { "year": 1565 },
+        "type": "siege",
+        "title": "Nobunaga takes Inuyama",
+        "description": "Oda Nobukiyo has allied himself with the Saitō of Mino against his cousin Nobunaga. Two of his senior vassals change sides, and Nobunaga burns a temple below the castle and attacks. Nobukiyo flees to Kai. Nobunaga now rules all Owari.",
+        "note": "The castle’s site and the Agency for Cultural Affairs give 1565; English and Japanese Wikipedia give 1564.",
+        "conflict": {
+          "war": "Unification of Owari",
+          "attackers": [{ "side": "Oda Nobunaga", "commanders": ["Oda Nobunaga"] }],
+          "defenders": [{ "side": "Oda Nobukiyo", "commanders": ["Oda Nobukiyo"] }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1584 },
+        "type": "siege",
+        "title": "Surprised by Ikeda Tsuneoki",
+        "description": "At the start of the Komaki–Nagakute campaign Ikeda Tsuneoki, expected to support Oda Nobukatsu, joins Hashiba Hideyoshi instead. He takes Inuyama by surprise while its lord is away. Two weeks later Hideyoshi arrives and makes it his base.",
+        "note": "No source describes the fighting.",
+        "conflict": {
+          "war": "Komaki–Nagakute campaign",
+          "attackers": [{ "side": "Hashiba", "commanders": ["Ikeda Tsuneoki"] }],
+          "defenders": [{ "side": "Oda Nobukatsu’s garrison" }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1590 },
+        "type": "change-of-control",
+        "title": "Toyotomi rule",
+        "description": "Oda Nobukatsu loses his lands, and Inuyama goes to Toyotomi Hidetsugu."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "Given up before Sekigahara",
+        "description": "Ishikawa Sadakiyo holds the castle for the western army with several other lords. When Gifu Castle falls they go over to the east, and Ishikawa leaves.",
+        "note": "The castle’s site says the eastern army captured it; no source describes fighting."
+      },
+      {
+        "date": { "year": 1617 },
+        "type": "change-of-control",
+        "title": "Naruse clan",
+        "description": "Naruse Masanari receives the castle from the shogun Hidetada. The curved gable of the keep is added in his time."
+      },
+      {
+        "date": { "year": 1842 },
+        "type": "disaster",
+        "title": "Fire",
+        "description": "Fire destroys turrets and palaces in the lower baileys. They are rebuilt."
+      },
+      {
+        "date": { "year": 1871 },
+        "type": "destruction",
+        "title": "Castle abolished",
+        "description": "The castle is given up and everything but the keep is demolished or sold over the next years."
+      },
+      {
+        "date": { "year": 1891, "month": 10, "day": 28 },
+        "type": "disaster",
+        "title": "Nōbi earthquake",
+        "description": "The great earthquake badly damages the keep."
+      },
+      {
+        "date": { "year": 1895 },
+        "type": "change-of-control",
+        "title": "Returned to the Naruse",
+        "description": "Aichi prefecture gives the castle back to the former lord’s family on condition that they repair it. Townspeople help to pay."
+      },
+      {
+        "date": { "year": 1935, "month": 5, "day": 13 },
+        "type": "designation",
+        "title": "National Treasure",
+        "description": "The keep is protected as a National Treasure, and again under the present law on 29 March 1952."
+      },
+      {
+        "date": { "year": 1961, "endYear": 1965 },
+        "type": "restoration",
+        "title": "Keep dismantled and repaired",
+        "description": "The keep is taken apart, studied and rebuilt."
+      },
+      {
+        "date": { "year": 2004, "month": 4, "day": 1 },
+        "type": "change-of-control",
+        "title": "Foundation",
+        "description": "The Naruse family hands the keep to a foundation."
+      },
+      {
+        "date": { "year": 2018, "month": 2, "day": 13 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site. It is extended on 18 September 2025."
+      }
+    ],
+    "visiting": {
+      "access": "About 20 min on foot from Inuyama Station (Meitetsu, about 25 min from Nagoya).",
+      "openingHours": "9:00–17:00 (last entry 16:30). Closed 29–31 December. In January and February 2027 the top-floor balcony is closed for repairs.",
+      "admission": "Adults ¥1,000, elementary and junior high school pupils ¥200.",
+      "website": "https://inuyama-castle.jp/",
+      "stampLocation": "In the management office on the upper floor of the entrance gate (paid area).",
+      "lastChecked": "2026-12-06"
+    },
+    "sources": [
+      {
+        "title": "Inuyama Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Inuyama_Castle",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "犬山城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B1%B1%E5%9F%8E",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "小牧・長久手の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%89%A7%E3%83%BB%E9%95%B7%E4%B9%85%E6%89%8B%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "石川貞清 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E8%B2%9E%E6%B8%85",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "国宝犬山城 (official site)",
+        "url": "https://inuyama-castle.jp/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "犬山城について — Inuyama Castle",
+        "url": "https://inuyama-castle.jp/about/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "「犬山城の戦いと織田信清」 — Inuyama Castle",
+        "url": "https://inuyama-castle.jp/news/detail/244/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "観覧案内 — Inuyama Castle",
+        "url": "https://inuyama-castle.jp/guidance/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "交通案内 — Inuyama Castle",
+        "url": "https://inuyama-castle.jp/access/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "よくあるご質問 — Inuyama Castle",
+        "url": "https://inuyama-castle.jp/faq/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "犬山城天守高欄等修理工事 — Inuyama Castle",
+        "url": "https://inuyama-castle.jp/news/detail/256/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "犬山城跡 — Agency for Cultural Affairs",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004024",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "犬山城 — Aichi prefecture (あいち歴史観光)",
+        "url": "https://rekishi-kanko.pref.aichi.jp/column/4256-2.html",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "designations": ["national-treasure", "historic-site"]
   }
 ]
