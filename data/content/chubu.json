@@ -4050,5 +4050,773 @@
       }
     ],
     "designations": ["national-treasure", "historic-site"]
+  },
+  {
+    "id": "044-nagoya",
+    "nicknames": [
+      { "ja": "金鯱城", "en": "Golden Shachi Castle" },
+      { "ja": "金城", "en": "Golden Castle" },
+      { "ja": "名城", "en": "Meijō" },
+      { "ja": "蓬左城", "en": "Hōsa Castle" }
+    ],
+    "summary": "The great castle that Tokugawa Ieyasu had some twenty lords build from 1610 for his ninth son Yoshinao. Its keep, crowned by a pair of golden dolphins, was among the largest ever built. The Owari Tokugawa held it until the end of the domains, and nobody ever attacked it. It outlived the Meiji period but burned in an air raid in 1945. The concrete keep of 1959 has been closed since 2018; the palace was rebuilt in wood by 2018.",
+    "founded": {
+      "date": { "year": 1610 },
+      "by": "Tokugawa Ieyasu",
+      "note": "Ordered in 1609 and begun in 1610. An earlier castle, Nagoya (那古野), stood on the site of the later second bailey from the 1520s until about 1582. The Japan Castle Foundation gives 1615, the year the palace was finished."
+    },
+    "architecture": {
+      "castleType": "hirajiro",
+      "keep": {
+        "status": "concrete-reconstruction",
+        "outerStoreys": 5,
+        "innerFloors": 7,
+        "basementFloors": 1,
+        "heightMetres": 55.6,
+        "note": "The original of 1612 had five storeys and five floors above a basement and burned in 1945. The present keep (1959) keeps the outside form but has seven floors. The height, 55.6 m, includes 19.5 m of stone base and is that of the original. The keep has been closed since 7 May 2018 because of its low earthquake resistance; a plan to rebuild it in wood has been delayed again and again."
+      },
+      "features": [
+        "A main keep joined to a small keep by a walled passage",
+        "A pair of golden shachi (dolphins) on the roof; the first pair held about 215 kg of gold",
+        "Three corner turrets from the 1610s and three gates, all Important Cultural Properties",
+        "The palace of the main bailey (Honmaru Goten), rebuilt in wood in 2009–2018; more than 1,000 of its original paintings were saved from the fire",
+        "About 8.2 km of stone walls, with the marks of the lords who built them",
+        "The garden of the second bailey, a Place of Scenic Beauty"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Imagawa clan (earlier castle)",
+        "nameJa": "今川氏",
+        "from": { "year": 1521, "circa": true },
+        "to": { "year": 1538, "circa": true },
+        "notableLords": ["Imagawa Ujitoyo"]
+      },
+      {
+        "name": "Oda clan (earlier castle)",
+        "nameJa": "織田氏",
+        "from": { "year": 1538, "circa": true },
+        "to": { "year": 1582, "circa": true },
+        "notableLords": ["Oda Nobuhide", "Oda Nobunaga", "Oda Nobumitsu"],
+        "note": "Deserted from about 1582 until 1609."
+      },
+      {
+        "name": "Owari Tokugawa family",
+        "nameJa": "尾張徳川家",
+        "from": { "year": 1610 },
+        "to": { "year": 1871 },
+        "notableLords": ["Tokugawa Yoshinao", "Tokugawa Muneharu", "Tokugawa Yoshikatsu"]
+      },
+      {
+        "name": "Army Ministry",
+        "nameJa": "陸軍省",
+        "from": { "year": 1872 },
+        "to": { "year": 1893 },
+        "note": "The army kept the second and third baileys after 1893."
+      },
+      {
+        "name": "Imperial Household Ministry (Nagoya Detached Palace)",
+        "nameJa": "宮内省（名古屋離宮）",
+        "from": { "year": 1893 },
+        "to": { "year": 1930 }
+      },
+      { "name": "City of Nagoya", "nameJa": "名古屋市", "from": { "year": 1930 } }
+    ],
+    "events": [
+      {
+        "date": { "year": 1521, "endYear": 1528, "circa": true },
+        "type": "construction",
+        "title": "Earlier castle",
+        "description": "Imagawa Ujichika builds a castle here, called Yanagi-no-maru, for his son Ujitoyo."
+      },
+      {
+        "date": { "year": 1538, "circa": true },
+        "type": "change-of-control",
+        "title": "Taken by Oda Nobuhide",
+        "description": "Oda Nobuhide drives out Ujitoyo by a trick. His son Nobunaga later lives here until he moves to Kiyosu in 1555.",
+        "note": "Older books give 1532. That Nobunaga was born here is now doubted; Shobata Castle is thought more likely."
+      },
+      {
+        "date": { "year": 1582, "circa": true },
+        "type": "other",
+        "title": "Earlier castle abandoned",
+        "description": "The old castle falls out of use."
+      },
+      {
+        "date": { "year": 1610 },
+        "type": "construction",
+        "title": "New castle begun",
+        "description": "Ieyasu has about twenty lords of western and northern Japan build the stone walls, most of them within the year. Katō Kiyomasa builds the base of the keep. The town of Kiyosu is moved here as well."
+      },
+      {
+        "date": { "year": 1612 },
+        "type": "construction",
+        "title": "Keeps completed",
+        "description": "The main and small keeps are finished under the master carpenter Nakai Masakiyo."
+      },
+      {
+        "date": { "year": 1615 },
+        "type": "construction",
+        "title": "Palace completed",
+        "description": "The palace of the main bailey is finished.",
+        "note": "Yoshinao moves into the castle in 1616."
+      },
+      {
+        "date": { "year": 1634 },
+        "type": "other",
+        "title": "Visit of the shogun",
+        "description": "The shogun Iemitsu stays in new rooms built for him in the palace."
+      },
+      {
+        "date": { "year": 1752, "endYear": 1755 },
+        "type": "restoration",
+        "title": "Keep straightened",
+        "description": "The keep has sunk to the north-west. It is jacked up, its base is rebuilt and the upper roofs are covered with copper."
+      },
+      {
+        "date": { "year": 1868 },
+        "type": "other",
+        "title": "Aomatsuba incident",
+        "description": "As the Boshin War begins, retainers of the domain who favour the shogunate are executed in the second bailey."
+      },
+      {
+        "date": { "year": 1871 },
+        "type": "other",
+        "title": "Dolphins taken down",
+        "description": "The golden dolphins are removed and sent to exhibitions, one of them to Vienna in 1873. The army moves in and clears the second and third baileys."
+      },
+      {
+        "date": { "year": 1879 },
+        "type": "restoration",
+        "title": "Decision to preserve",
+        "description": "The army decides to preserve the castle along with Himeji. The golden dolphins return to the roof."
+      },
+      {
+        "date": { "year": 1891 },
+        "type": "disaster",
+        "title": "Nōbi earthquake",
+        "description": "The earthquake wrecks long turrets and walls, but the keep and palace come through."
+      },
+      {
+        "date": { "year": 1893 },
+        "type": "change-of-control",
+        "title": "Imperial palace",
+        "description": "The castle becomes the Nagoya Detached Palace of the imperial family."
+      },
+      {
+        "date": { "year": 1930 },
+        "type": "designation",
+        "title": "National Treasure",
+        "description": "The castle is given to the city, and 24 of its buildings become National Treasures under the law of the time, the first at any castle.",
+        "note": "Japanese Wikipedia dates the designation to 6 April, English Wikipedia to December."
+      },
+      {
+        "date": { "year": 1945, "month": 5, "day": 14 },
+        "type": "destruction",
+        "title": "Air raid",
+        "description": "American fire bombs burn down both keeps, the palace and other buildings."
+      },
+      {
+        "date": { "year": 1952, "month": 3, "day": 29 },
+        "type": "designation",
+        "title": "Special Historic Site",
+        "description": "The castle site becomes a Special Historic Site."
+      },
+      {
+        "date": { "year": 1959, "month": 10, "day": 1 },
+        "type": "reconstruction",
+        "title": "Concrete keeps",
+        "description": "The two keeps are rebuilt in reinforced concrete with new golden dolphins."
+      },
+      {
+        "date": { "year": 2009, "endYear": 2018 },
+        "type": "reconstruction",
+        "title": "Palace rebuilt",
+        "description": "The palace is rebuilt in wood from surviving records. It opens fully on 8 June 2018."
+      }
+    ],
+    "visiting": {
+      "access": "5 min on foot from exit 7 of Nagoyajō Station (subway Meijō Line).",
+      "openingHours": "9:00–16:30 (last entry to the palace 16:00). Closed 29 December to 1 January. The keep is closed.",
+      "admission": "Adults ¥1,000; junior high school age and under free.",
+      "website": "https://www.nagoyajo.city.nagoya.jp/",
+      "stampLocation": "At the ticket gates of the main gate and the east gate, and at the information centre (総合案内所).",
+      "lastChecked": "2026-12-06"
+    },
+    "sources": [
+      {
+        "title": "Nagoya Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagoya_Castle",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "名古屋城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "那古野城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E5%8F%A4%E9%87%8E%E5%9F%8E",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "前史・那古野城跡 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/learn/history/zenshi/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "近世 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/learn/history/kinse/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "近代 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/learn/history/kindai/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "現代 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/learn/history/gendai/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "年表 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/learn/history/chronology/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "特別史跡 概要 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/learn/outline/nagoyajo/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "文化財一覧 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/learn/property/list/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "天守閣 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/guide/tenshu/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "天守閣の整備 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/save/tenshu/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "隅櫓 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/guide/sumiyagura/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "開園時間・休園日 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/info/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "料金 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/info/fee/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "アクセス — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/access/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "よくある質問 — Nagoya Castle",
+        "url": "https://www.nagoyajo.city.nagoya.jp/info/faq/",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "designations": ["special-historic-site", "important-cultural-property"]
+  },
+  {
+    "id": "045-okazaki",
+    "nicknames": [{ "ja": "龍城", "en": "Tatsu Castle (dragon castle)" }],
+    "summary": "The birthplace of Tokugawa Ieyasu. The Saigō built the first castle in the 1450s; Ieyasu’s grandfather took it over and moved it to the present hill. Ieyasu came back as his own master in 1560, after years in the hands of the Imagawa. Tanaka Yoshimasa gave it stone walls from 1590. The three-storey keep of 1617 was pulled down in 1873–74 and rebuilt in concrete in 1959.",
+    "founded": {
+      "date": { "year": 1455, "circa": true },
+      "by": "Saigō Tsugiyori (Yoritsugu)",
+      "note": "Built between 1452 and 1455. The tourist association and English Wikipedia place the first castle at Myōdaiji, south of the river, with a move to the present hill by Matsudaira Kiyoyasu about 1531; Japanese Wikipedia places a fort of the 1450s on the present hill already."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "concrete-reconstruction",
+        "outerStoreys": 3,
+        "innerFloors": 5,
+        "heightMetres": 28,
+        "note": "The keep of 1617 had three storeys and a well turret beside it and was demolished in 1873–1874. The concrete keep of 1959 follows old photographs outside. The original stone base survives, with the foundation stone of the old central pillar inside."
+      },
+      "features": [
+        "On a terrace about 24 m high above the Oto River",
+        "Stone walls and moats of the main bailey and the enclosures around it",
+        "A stone wall about 400 m long by the river, found again in 2015 and called the longest surviving castle wall in Japan",
+        "The main gate, rebuilt in wood in 1993 about 50 m from its old place",
+        "The east corner turret, rebuilt in wood in 2010",
+        "By legend a golden dragon appeared at Ieyasu’s birth, whence the name “dragon castle”"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Saigō clan",
+        "nameJa": "西郷氏",
+        "from": { "year": 1455, "circa": true },
+        "to": { "year": 1470, "circa": true },
+        "notableLords": ["Saigō Tsugiyori"]
+      },
+      {
+        "name": "Okazaki Matsudaira clan",
+        "nameJa": "岡崎松平家",
+        "from": { "year": 1470, "circa": true },
+        "to": { "year": 1524 },
+        "notableLords": ["Matsudaira Mitsushige"],
+        "note": "Married into the Saigō."
+      },
+      {
+        "name": "Matsudaira clan (Anjō line)",
+        "nameJa": "松平氏",
+        "from": { "year": 1524 },
+        "to": { "year": 1549 },
+        "notableLords": ["Matsudaira Kiyoyasu", "Matsudaira Hirotada"]
+      },
+      {
+        "name": "Imagawa clan",
+        "nameJa": "今川氏",
+        "from": { "year": 1549 },
+        "to": { "year": 1560 },
+        "note": "Through castellans. Recent research sees the young Ieyasu as still lord in name."
+      },
+      {
+        "name": "Tokugawa clan",
+        "nameJa": "徳川氏",
+        "from": { "year": 1560 },
+        "to": { "year": 1590 },
+        "notableLords": [
+          "Tokugawa Ieyasu",
+          "Matsudaira Nobuyasu",
+          "Ishikawa Kazumasa (castellan)",
+          "Honda Shigetsugu (castellan)"
+        ]
+      },
+      {
+        "name": "Tanaka Yoshimasa",
+        "nameJa": "田中吉政",
+        "from": { "year": 1590 },
+        "to": { "year": 1601, "circa": true }
+      },
+      {
+        "name": "Honda clan (line of Yasushige)",
+        "nameJa": "本多氏",
+        "from": { "year": 1601 },
+        "to": { "year": 1645 },
+        "notableLords": ["Honda Yasushige", "Honda Yasunori", "Honda Tadatoshi"],
+        "note": "1602 in another list."
+      },
+      {
+        "name": "Mizuno clan",
+        "nameJa": "水野氏",
+        "from": { "year": 1645 },
+        "to": { "year": 1762 }
+      },
+      {
+        "name": "Matsudaira (Matsui) clan",
+        "nameJa": "松平（松井）氏",
+        "from": { "year": 1762 },
+        "to": { "year": 1769 },
+        "notableLords": ["Matsudaira Yasuyoshi"]
+      },
+      {
+        "name": "Honda clan (line of Tadakatsu)",
+        "nameJa": "本多氏",
+        "from": { "year": 1769 },
+        "to": { "year": 1871 },
+        "notableLords": ["Honda Tadanao"]
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1452, "endYear": 1455, "circa": true },
+        "type": "construction",
+        "title": "First castle",
+        "description": "Saigō Tsugiyori, of the deputy governors of Mikawa, builds a castle at Okazaki."
+      },
+      {
+        "date": { "year": 1524 },
+        "type": "change-of-control",
+        "title": "Matsudaira Kiyoyasu",
+        "description": "Kiyoyasu, Ieyasu’s grandfather, takes nearby Yamanaka Castle in a night attack and makes its lord hand over Okazaki as well."
+      },
+      {
+        "date": { "year": 1531, "circa": true },
+        "type": "construction",
+        "title": "Castle on the present hill",
+        "description": "Kiyoyasu makes the present castle his base."
+      },
+      {
+        "date": { "year": 1543, "month": 1, "day": 31 },
+        "type": "other",
+        "title": "Birth of Tokugawa Ieyasu",
+        "description": "Ieyasu is born in the castle as Matsudaira Takechiyo.",
+        "note": "Western date from English Wikipedia; in the Japanese calendar it was still the year usually equated with 1542."
+      },
+      {
+        "date": { "year": 1549 },
+        "type": "change-of-control",
+        "title": "Imagawa castellans",
+        "description": "Ieyasu’s father Hirotada dies. The Imagawa put their own men in the castle, and the boy grows up as their hostage in Sunpu.",
+        "note": "No source describes fighting at the castle."
+      },
+      {
+        "date": { "year": 1560 },
+        "type": "change-of-control",
+        "title": "Ieyasu returns",
+        "description": "After Imagawa Yoshimoto falls at Okehazama, Ieyasu takes back Okazaki and breaks with the Imagawa."
+      },
+      {
+        "date": { "year": 1570 },
+        "type": "other",
+        "title": "Move to Hamamatsu",
+        "description": "Ieyasu moves to Hamamatsu and leaves Okazaki to his son Nobuyasu."
+      },
+      {
+        "date": { "year": 1579 },
+        "type": "other",
+        "title": "Death of Nobuyasu",
+        "description": "Nobuyasu, suspected of treason, is made to take his own life. Castellans take his place."
+      },
+      {
+        "date": { "year": 1590 },
+        "type": "reconstruction",
+        "title": "Tanaka Yoshimasa",
+        "description": "Ieyasu is moved to the Kantō. Tanaka Yoshimasa, a vassal of Toyotomi Hideyoshi, enlarges the castle with stone walls and leads the Tōkaidō road through the town. A moat of 4.7 km round the town follows in 1592."
+      },
+      {
+        "date": { "year": 1601 },
+        "type": "change-of-control",
+        "title": "Okazaki Domain",
+        "description": "Honda Yasushige becomes the first lord of the Okazaki Domain.",
+        "note": "1602 according to another list."
+      },
+      {
+        "date": { "year": 1617 },
+        "type": "construction",
+        "title": "Keep built",
+        "description": "The three-storey keep is completed under Honda Yasunori."
+      },
+      {
+        "date": { "year": 1644 },
+        "type": "construction",
+        "title": "Stone walls completed",
+        "description": "Honda Tadatoshi finishes the stone walls."
+      },
+      {
+        "date": { "year": 1873, "endYear": 1874 },
+        "type": "destruction",
+        "title": "Castle demolished",
+        "description": "The castle is abolished, the buildings are taken down and the land is sold."
+      },
+      {
+        "date": { "year": 1959 },
+        "type": "reconstruction",
+        "title": "Concrete keep",
+        "description": "The keep is rebuilt in reinforced concrete and opens on 5 April."
+      },
+      {
+        "date": { "year": 1962, "month": 6, "day": 15 },
+        "type": "designation",
+        "title": "City historic site",
+        "description": "Okazaki city protects the castle site; it is extended in 2016."
+      },
+      {
+        "date": { "year": 2010 },
+        "type": "reconstruction",
+        "title": "East corner turret",
+        "description": "The east corner turret and 45 m of wall are rebuilt in wood.",
+        "note": "No drawing of the turret survives; it is modelled on one at Matsuyama Castle."
+      },
+      {
+        "date": { "year": 2015 },
+        "type": "other",
+        "title": "River wall found",
+        "description": "Excavation uncovers about 400 m of stone wall along the river."
+      }
+    ],
+    "visiting": {
+      "access": "15 min on foot from Higashi-Okazaki Station (Meitetsu) or Naka-Okazaki Station (Aichi Loop Line).",
+      "openingHours": "9:00–17:00 (last entry 16:30). Closed 29–31 December.",
+      "admission": "Adults (from junior high school) ¥300, children from 5 ¥150; with the Ieyasu museum ¥650 / ¥320.",
+      "website": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top",
+      "stampLocation": "In the shop and rest area on the ground floor of the keep.",
+      "lastChecked": "2026-12-06"
+    },
+    "sources": [
+      {
+        "title": "Okazaki Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Okazaki_Castle",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岡崎城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%9F%8E",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岡崎城 — Okazaki Tourist Association",
+        "url": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "沿革 — Okazaki Tourist Association",
+        "url": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/enkaku",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "展示概要 — Okazaki Tourist Association",
+        "url": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/tenji",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "利用案内 — Okazaki Tourist Association",
+        "url": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/riyouannai",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "よくあるご質問 — Okazaki Tourist Association",
+        "url": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/faq",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "アクセス — Okazaki Tourist Association",
+        "url": "https://okazaki-kanko.jp/okazaki-park/access",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "岡崎市指定文化財目録 史跡一覧 — Okazaki city",
+        "url": "https://www.city.okazaki.lg.jp/bunka/torikumi_bunka/1004568/1004592/1004726/1004727.html",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "designations": []
+  },
+  {
+    "id": "046-nagashino",
+    "summary": "A small castle on a cliff where two rivers meet, remembered for the siege of 1575. Okudaira Sadamasa held it with 500 men against Takeda Katsuyori’s 15,000 until Oda Nobunaga and Tokugawa Ieyasu came to the rescue and crushed the Takeda army on the plain nearby. The soldier Torii Sune’emon, who gave his life to tell the garrison that help was near, is its hero. It was abandoned the next year.",
+    "founded": {
+      "date": { "year": 1508 },
+      "by": "Suganuma Motonari",
+      "note": "Traditional. English Wikipedia adds that Imagawa Ujichika ordered it."
+    },
+    "architecture": {
+      "castleType": "hirajiro",
+      "keep": { "status": "never-built", "note": "No source mentions a keep." },
+      "features": [
+        "On a cliff at the meeting of the Toyokawa and Ure rivers, which served as moats at the back",
+        "The large earthen rampart and inner moat of the main bailey, thought to date from Ieyasu’s strengthening after 1573",
+        "The Yagyū enclosure on the river side, now cut off by the JR Iida Line",
+        "A gate at the temple Tōgyū-ji is said to come from the castle",
+        "A museum in the former belt enclosure"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Suganuma clan",
+        "nameJa": "菅沼氏",
+        "from": { "year": 1508 },
+        "to": { "year": 1573 },
+        "notableLords": ["Suganuma Motonari", "Suganuma Masasada"],
+        "note": "They served the Imagawa, from 1560 the Tokugawa and from 1571 the Takeda."
+      },
+      {
+        "name": "Tokugawa clan (Okudaira Sadamasa, castellan)",
+        "nameJa": "徳川氏（奥平氏）",
+        "from": { "year": 1573 },
+        "to": { "year": 1576 },
+        "notableLords": ["Okudaira Sadamasa (Nobumasa)"],
+        "note": "Shinshiro city dates Sadamasa’s appointment to 1575."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1508 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Suganuma Motonari is said to have built the castle at a crossing of roads and river traffic."
+      },
+      {
+        "date": { "year": 1571 },
+        "type": "siege",
+        "title": "First Takeda attack",
+        "description": "Amano Kagetsura attacks for Takeda Shingen during the invasion of Mikawa. Both sides lose heavily and the castle holds, but its lord Suganuma Masasada is soon persuaded to submit to the Takeda.",
+        "note": "Shinshiro city’s museum says simply that Masasada surrendered to Shingen in 1571.",
+        "conflict": {
+          "war": "Takeda–Tokugawa war",
+          "attackers": [{ "side": "Takeda", "commanders": ["Amano Kagetsura"] }],
+          "defenders": [
+            { "side": "Suganuma (for the Tokugawa)", "commanders": ["Suganuma Masasada"] }
+          ],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1573 },
+        "type": "siege",
+        "title": "Retaken by the Tokugawa",
+        "description": "After Shingen’s death Tokugawa Ieyasu attacks the castle. Suganuma Masasada opens the gates and leaves. Ieyasu strengthens the castle and gives it to Okudaira Sadamasa, who has deserted the Takeda; the Takeda execute the hostages his family had given.",
+        "note": "How much fighting there was is uncertain: English Wikipedia says the garrison was defeated, Japanese Wikipedia that the castle was surrendered.",
+        "conflict": {
+          "war": "Takeda–Tokugawa war",
+          "attackers": [
+            {
+              "side": "Tokugawa",
+              "commanders": ["Tokugawa Ieyasu", "Honda Tadakatsu", "Sakakibara Yasumasa"]
+            }
+          ],
+          "defenders": [
+            { "side": "Suganuma (for the Takeda)", "commanders": ["Suganuma Masasada"] }
+          ],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1575 },
+        "type": "siege",
+        "title": "Siege of Nagashino",
+        "description": "Takeda Katsuyori surrounds the castle. When heavy assaults fail he tries to starve it out, and its food store burns. Torii Sune’emon slips out to ask for help. Caught on his way back, he is told to call out that no help is coming; instead he shouts that it is near, and is crucified. A raid by Sakai Tadatsugu on the Takeda forts opposite the castle then breaks the siege.",
+        "note": "Shinshiro city’s pages date the start to the first or the eighth day of the fifth month in the Japanese calendar. Torii’s words differ from source to source.",
+        "conflict": {
+          "war": "Takeda–Tokugawa war",
+          "attackers": [
+            {
+              "side": "Takeda",
+              "commanders": ["Takeda Katsuyori", "Kawakubo Nobuzane"],
+              "strength": "15,000"
+            }
+          ],
+          "defenders": [
+            {
+              "side": "Tokugawa (Okudaira)",
+              "commanders": ["Okudaira Sadamasa"],
+              "strength": "500"
+            },
+            {
+              "side": "Oda–Tokugawa relief army",
+              "commanders": ["Oda Nobunaga", "Tokugawa Ieyasu", "Sakai Tadatsugu"],
+              "strength": "About 38,000"
+            }
+          ],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1575, "month": 7, "day": 9 },
+        "type": "other",
+        "title": "Battle of Shitaragahara",
+        "description": "On the day the siege is broken, the Oda and Tokugawa, armed with many guns, destroy the Takeda army on the plain about 4 km to the west. Many of the best-known Takeda generals are killed.",
+        "note": "Fought away from the castle. The date is in the modern (Gregorian) calendar; it was 29 June in the calendar then used in Europe. Takeda losses are given as anything from about 1,000 to over 10,000, and the tale of 3,000 guns firing in turns is thought to be a later invention."
+      },
+      {
+        "date": { "year": 1576 },
+        "type": "destruction",
+        "title": "Castle abandoned",
+        "description": "Okudaira Sadamasa, now called Nobumasa, builds a new castle at Shinshiro and leaves Nagashino."
+      },
+      {
+        "date": { "year": 1929, "month": 12, "day": 17 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 1992 },
+        "type": "other",
+        "title": "Oak from the Alamo",
+        "description": "A live oak from the Alamo in Texas is planted here. It recalls a monument of 1914 by Shiga Shigetaka that links the Alamo and Nagashino."
+      },
+      {
+        "date": { "year": 1999, "endYear": 2006 },
+        "type": "other",
+        "title": "Excavations",
+        "description": "Excavations show that the visible ramparts and gates stand on a layer later than the first castle."
+      }
+    ],
+    "visiting": {
+      "access": "About 8 min on foot from Nagashinojō Station (JR Iida Line, about one train an hour). By car about 3 km from the Shinshiro interchange.",
+      "openingHours": "No hours are stated for the castle site. Museum: 9:00–17:00 (last entry 16:30), closed Tuesdays and 29 December to 3 January.",
+      "admission": "Museum ¥300, elementary and junior high school pupils ¥100.",
+      "website": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/nagashinojyoshi/yokoso.html",
+      "stampLocation": "Outside the Nagashino Castle museum (長篠城址史跡保存館), beside the vending machine, so it can be used at any time.",
+      "lastChecked": "2026-12-06"
+    },
+    "sources": [
+      {
+        "title": "Nagashino Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagashino_Castle",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Battle of Nagashino — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nagashino",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "長篠城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%AF%A0%E5%9F%8E",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "長篠の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%AF%A0%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "国指定史跡長篠城跡の案内 — Shinshiro city",
+        "url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/nagashinojyoshi/goannai.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "長篠城址史跡保存館 — Shinshiro city",
+        "url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/nagashinojyoshi/yokoso.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "保存館展示解説 — Shinshiro city",
+        "url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/nagashinojyoshi/tenjikaisetsu.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "長篠・設楽原の戦い — Shinshiro city",
+        "url": "https://www.city.shinshiro.lg.jp/kanko/meisyo/nagashino-shitaragah.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "国指定文化財一覧 — Shinshiro city",
+        "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/kunishitei.html",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "designations": ["historic-site"]
   }
 ]
