@@ -2264,6 +2264,444 @@
     "designations": ["historic-site"]
   },
   {
+    "id": "057-sasayama",
+    "nicknames": [{ "ja": "桐ヶ城", "en": "Kiri Castle" }],
+    "summary": "A square castle put up within a year in 1609, when Tokugawa Ieyasu had twenty lords and some 80,000 workers close the San’in road against the Toyotomi in Osaka. It has a base for a keep but never had the keep: a tower, Ieyasu is said to have remarked, only gives the enemy something to aim at. Two of its three rare horseshoe outworks survive. The great hall, burned in 1944, was rebuilt in wood in 2000.",
+    "founded": {
+      "date": { "year": 1609 },
+      "by": "Tokugawa Ieyasu",
+      "note": "For its first lord Matsudaira Yasushige, with Ikeda Terumasa as general director; the plan is credited to Tōdō Takatora. English Wikipedia gives 1608 in one place."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "never-built",
+        "note": "The keep base stands at a corner of the main bailey, with only a turret and walls on it. Haste, defence and the lords being needed for Nagoya Castle are given as reasons."
+      },
+      "features": [
+        "A square plan of about 400 m a side",
+        "Horseshoe-shaped outworks (umadashi) before the gates; the southern one, of earth, is almost complete",
+        "Ōshoin, the great hall, a one-storey building of 739 m² under a shingle roof",
+        "More than 1,000 masons’ marks on the stone walls",
+        "A well in the main bailey cut through solid rock",
+        "The plan of the lost palace laid out on the ground beside the hall"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Matsui-Matsudaira clan",
+        "nameJa": "松井松平氏",
+        "from": { "year": 1609 },
+        "to": { "year": 1619 },
+        "notableLords": ["Matsudaira Yasushige"]
+      },
+      {
+        "name": "Fujii-Matsudaira clan",
+        "nameJa": "藤井松平氏",
+        "from": { "year": 1619 },
+        "to": { "year": 1649 }
+      },
+      {
+        "name": "Katanohara-Matsudaira clan",
+        "nameJa": "形原松平氏",
+        "from": { "year": 1649 },
+        "to": { "year": 1748 }
+      },
+      {
+        "name": "Aoyama clan",
+        "nameJa": "青山氏",
+        "from": { "year": 1748 },
+        "to": { "year": 1871 },
+        "notableLords": ["Aoyama Tadayuki"]
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1608 },
+        "type": "other",
+        "title": "Search for a site",
+        "description": "Ieyasu sends Matsudaira Yasushige to Yakami Castle nearby with orders to find a place for a new castle. Ieyasu picks the hill Sasayama out of three."
+      },
+      {
+        "date": { "year": 1609 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Twenty lords from fifteen provinces raise the walls between summer and autumn, and Yasushige moves in at the end of the year.",
+        "note": "The time is given as six months to just under a year, depending on what is counted."
+      },
+      {
+        "date": { "year": 1614, "endYear": 1615 },
+        "type": "other",
+        "title": "Against Osaka",
+        "description": "Yasushige marches from here to both campaigns against Osaka."
+      },
+      {
+        "date": { "year": 1748 },
+        "type": "change-of-control",
+        "title": "Aoyama clan",
+        "description": "The Aoyama become lords and stay until the end of the domains."
+      },
+      {
+        "date": { "year": 1854 },
+        "type": "disaster",
+        "title": "Earthquake",
+        "description": "Stone walls collapse in the Iga-Ueno earthquake."
+      },
+      {
+        "date": { "year": 1868 },
+        "type": "change-of-control",
+        "title": "Handed to the new government",
+        "description": "The domain submits to an army under 西園寺公望 and hands over the castle.",
+        "note": "No fighting is mentioned."
+      },
+      {
+        "date": { "year": 1873 },
+        "type": "destruction",
+        "title": "Castle demolished",
+        "description": "The buildings are pulled down. A former retainer saves the great hall, which becomes a school.",
+        "note": "The city’s plan gives 1872 in one place."
+      },
+      {
+        "date": { "year": 1944, "month": 1, "day": 6 },
+        "type": "disaster",
+        "title": "Great hall burned",
+        "description": "The great hall burns down.",
+        "note": "The city speaks of an accident, Japanese Wikipedia of a fire drill that got out of hand. English Wikipedia’s “air raid” has no support in the Japanese sources."
+      },
+      {
+        "date": { "year": 1956, "month": 12, "day": 28 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "After a campaign by local people the castle becomes a national Historic Site."
+      },
+      {
+        "date": { "year": 1967, "endYear": 1998 },
+        "type": "restoration",
+        "title": "Stone walls repaired",
+        "description": "The walls are repaired in fifteen places, the keep base last."
+      },
+      {
+        "date": { "year": 1996, "endYear": 2000 },
+        "type": "reconstruction",
+        "title": "Great hall rebuilt",
+        "description": "The hall is rebuilt in wood from old plans, photographs and excavations, partly with donations."
+      }
+    ],
+    "visiting": {
+      "access": "From Sasayamaguchi Station (JR Fukuchiyama Line) about 15 min by bus to Nikaimachi, then 5 min on foot.",
+      "openingHours": "Great hall: 9:00–17:00 (last entry 16:30). Closed Mondays and 25 December to 1 January. The grounds close at 19:00.",
+      "admission": "Great hall: adults ¥500, high school age and younger ¥300.",
+      "website": "https://withsasayama.jp/osyoin/",
+      "stampLocation": "At the entrance of the great hall (大書院), according to the Japan Castle Foundation in 2020.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Sasayama Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sasayama_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "篠山城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B1%B1%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Stamp locations (December 2020) — Japan Castle Foundation",
+        "url": "http://jokaku.jp/2020/12/25/2012252/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "篠山城大書院 (official site)",
+        "url": "https://withsasayama.jp/osyoin/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "開門時間 — 篠山城大書院",
+        "url": "http://withsasayama.jp/210201-2/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大書院 — Tamba-Sasayama tourism",
+        "url": "https://tourism.sasayama.jp/ohshoin/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "史跡篠山城跡 — Tamba-Sasayama city",
+        "url": "https://www.city.tambasasayama.lg.jp/photo_history/2/bunkazai_hubutu_huzoku/sasayamasinositeibunnkazai/siseki/14404.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "史跡篠山城跡保存活用計画 第3章 — Tamba-Sasayama city",
+        "url": "https://www.city.tambasasayama.lg.jp/material/files/group/36/03_05614670.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "史跡篠山城跡保存活用計画 第4章 — Tamba-Sasayama city",
+        "url": "https://www.city.tambasasayama.lg.jp/material/files/group/36/04.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "篠山城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/161768",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "058-akashi",
+    "nicknames": [
+      { "ja": "喜春城", "en": "Kishun Castle" },
+      { "ja": "錦江城", "en": "Kinkō Castle" }
+    ],
+    "summary": "Two white three-storey turrets above Akashi Station, all that stands of a castle the second shogun ordered in 1618 as a guard against the lords of the west. Ogasawara Tadazane built it with material from abolished castles; the keep base stayed empty, and one of the turrets served in its place. The swordsman Miyamoto Musashi is said to have planned the town. The turrets came through the earthquake of 1995, rolled aside whole while the walls were rebuilt.",
+    "founded": {
+      "date": { "year": 1619 },
+      "by": "Ogasawara Tadazane",
+      "note": "Ordered by the shogun Tokugawa Hidetada in 1618 (1617 according to Wikipedia), begun in 1619 and finished in 1620."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "never-built",
+        "note": "Only the base was made, 25 × 20 m, large enough for a keep of five storeys. The south-west turret served as the keep."
+      },
+      "features": [
+        "The south-west turret (Hitsujisaru), about 13 m high, which goes back to one brought from Fushimi Castle",
+        "The south-east turret (Tatsumi), said to have come from Funage Castle; both are thought to have been rebuilt after a fire in 1631",
+        "A stone wall about 380 m long and 20 m high",
+        "The wall linking the two turrets, rebuilt in wood after the earthquake of 1995",
+        "A garden recalling one said to have been laid out by Miyamoto Musashi"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Ogasawara Tadazane",
+        "nameJa": "小笠原忠真",
+        "from": { "year": 1619 },
+        "to": { "year": 1632 },
+        "note": "Lord of Akashi from 1617."
+      },
+      {
+        "name": "Toda-Matsudaira clan",
+        "nameJa": "戸田松平氏",
+        "from": { "year": 1633 },
+        "to": { "year": 1639 },
+        "note": "After about six months under the shogunate."
+      },
+      {
+        "name": "Ōkubo clan",
+        "nameJa": "大久保氏",
+        "from": { "year": 1639 },
+        "to": { "year": 1649 }
+      },
+      {
+        "name": "Fujii-Matsudaira clan",
+        "nameJa": "藤井松平氏",
+        "from": { "year": 1649 },
+        "to": { "year": 1679 }
+      },
+      {
+        "name": "Honda clan",
+        "nameJa": "本多氏",
+        "from": { "year": 1679 },
+        "to": { "year": 1682 },
+        "note": "Punished for harsh rule."
+      },
+      {
+        "name": "Echizen-Matsudaira clan",
+        "nameJa": "越前松平氏",
+        "from": { "year": 1682 },
+        "to": { "year": 1871 },
+        "note": "Ten lords."
+      },
+      {
+        "name": "State, private park and imperial household",
+        "from": { "year": 1873 },
+        "to": { "year": 1918 }
+      },
+      { "name": "Hyōgo prefecture", "nameJa": "兵庫県", "from": { "year": 1918 } }
+    ],
+    "events": [
+      {
+        "date": { "year": 1618 },
+        "type": "other",
+        "title": "The shogun’s order",
+        "description": "The shogun Hidetada orders Ogasawara Tadazane, who came to Akashi in 1617, to build a castle against the lords of the west.",
+        "note": "Wikipedia gives 1617."
+      },
+      {
+        "date": { "year": 1619, "endYear": 1620 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "The shogunate pays for walls and moats and has them dug by contractors within the year; the domain adds the buildings. Material comes from Fushimi, Miki and Funage castles. Edo-period books say that Miyamoto Musashi, a guest of the lord, laid out the town."
+      },
+      {
+        "date": { "year": 1631 },
+        "type": "disaster",
+        "title": "Palace burned",
+        "description": "A kitchen fire destroys the palace and turrets of the main bailey. The turrets are rebuilt, the palace is not.",
+        "note": "One page of the castle’s site gives 1628 as another possible year."
+      },
+      {
+        "date": { "year": 1682 },
+        "type": "change-of-control",
+        "title": "Echizen-Matsudaira",
+        "description": "The Echizen-Matsudaira arrive and stay for ten generations."
+      },
+      {
+        "date": { "year": 1739 },
+        "type": "restoration",
+        "title": "Major repairs",
+        "description": "The castle is repaired."
+      },
+      {
+        "date": { "year": 1873 },
+        "type": "destruction",
+        "title": "Castle abolished",
+        "description": "The castle is abolished and its buildings are sold. Two of the four corner turrets are taken down in 1881 and 1901.",
+        "note": "Wikipedia gives 1874."
+      },
+      {
+        "date": { "year": 1883 },
+        "type": "other",
+        "title": "Park",
+        "description": "Former retainers and townspeople open the castle as a park. It has belonged to the prefecture since 1918."
+      },
+      {
+        "date": { "year": 1945, "month": 6, "day": 26 },
+        "type": "disaster",
+        "title": "Air raid",
+        "description": "About sixty bombs fall on and around the park."
+      },
+      {
+        "date": { "year": 1957, "month": 6, "day": 18 },
+        "type": "designation",
+        "title": "Turrets protected",
+        "description": "The two turrets become Important Cultural Properties."
+      },
+      {
+        "date": { "year": 1995, "month": 1, "day": 17 },
+        "type": "disaster",
+        "title": "Great Hanshin earthquake",
+        "description": "Stone walls collapse and the turrets are damaged. They are rolled aside in one piece while the walls beneath are rebuilt; the work ends about 1999–2000."
+      },
+      {
+        "date": { "year": 2004, "month": 9, "day": 30 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      }
+    ],
+    "visiting": {
+      "access": "5 min on foot from Akashi Station (JR) or San’yō-Akashi Station.",
+      "openingHours": "Park always open. The turrets can be entered on weekends and holidays, 10:00–16:00: the south-east one from March to May, the south-west one from mid-September to mid-December; not in rain.",
+      "bestSeason": "Spring.",
+      "website": "https://www.akashijo.jp/",
+      "stampLocation": "At the Akashi Park Service Centre (明石公園サービスセンター), 9:00–17:00, closed 29 December to 3 January.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Akashi Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Akashi_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "明石城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E7%9F%B3%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴史 — Akashi Castle",
+        "url": "https://www.akashijo.jp/history/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴代藩主 — Akashi Castle",
+        "url": "https://www.akashijo.jp/hanshu/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "明石城とは — Akashi Castle",
+        "url": "https://www.akashijo.jp/about/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "豆知識 — Akashi Castle",
+        "url": "https://www.akashijo.jp/trivia/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Akashi Castle",
+        "url": "https://www.akashijo.jp/guide/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "明石城 — Akashi Park",
+        "url": "https://hyogo-akashipark.jp/aboucastle/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Akashi Park",
+        "url": "https://hyogo-akashipark.jp/info/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "100名城スタンプ — Akashi Park",
+        "url": "https://hyogo-akashipark.jp/souvenir/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "明石城の歴史 leaflet — Akashi Park",
+        "url": "https://hyogo-akashipark.jp/wp-content/uploads/2025/01/akashijo-no-rekishi-new.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "櫓の公開 — Akashi Tourism Association",
+        "url": "https://www.yokoso-akashi.jp/facility/2684",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "明石城 — Akashi city",
+        "url": "https://www.city.akashi.lg.jp/bunka/b_shinkou_ka/akashijyou.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "明石城跡 — Agency for Cultural Affairs",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3404",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "明石城櫓 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/174026",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["important-cultural-property", "historic-site"]
+  },
+  {
     "id": "059-himeji",
     "nicknames": [{ "ja": "白鷺城", "en": "White Heron Castle (Hakuro-jō or Shirasagi-jō)" }],
     "summary": "Japan's most famous castle: a hilltop complex of 83 buildings crowned by an original keep, whose white plastered walls earned it the name White Heron Castle. The present castle was built by Ikeda Terumasa between 1601 and 1609. It came through the bombing of Himeji in 1945 almost untouched, and in 1993 it became one of Japan's first UNESCO World Heritage Sites.",
