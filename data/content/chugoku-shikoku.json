@@ -632,11 +632,11 @@
         "type": "siege",
         "title": "Attack by a local uprising",
         "description": "Warriors and villagers of the Nōgi district rise and attack the castle of Amago Kiyosada.",
-        "note": "The outcome is not stated, but the Amago were still in charge until 1484.",
+        "note": "The source does not state the outcome. The Amago were still in charge in 1484.",
         "conflict": {
           "attackers": [{ "side": "Nōgi district uprising" }],
           "defenders": [{ "side": "Amago", "commanders": ["Amago Kiyosada"] }],
-          "outcome": "held"
+          "outcome": "inconclusive"
         }
       },
       {
@@ -1266,7 +1266,7 @@
         "A natural cliff more than 10 m high joined with stone walls at the front gate",
         "Older works on the neighbouring peaks, with a stone-lined pond",
         "Platforms from which drum signals were passed down the mountain",
-        "One of Japan’s three great mountain castles; in autumn it seems to float on a sea of clouds"
+        "In autumn it can seem to float on a sea of clouds"
       ]
     },
     "holders": [
@@ -1819,7 +1819,7 @@
         "date": { "year": 1590, "endYear": 1597, "circa": true },
         "type": "construction",
         "title": "Present castle",
-        "description": "Hideie builds a new main bailey on the hill Okayama and has the river moved. The keep is finished in 1597. Edo-period texts say that Hideyoshi himself guided the work."
+        "description": "Hideie builds a new main bailey on the hill Okayama. The keep is finished in 1597. Edo-period texts say that Hideyoshi himself guided the work."
       },
       {
         "date": { "year": 1600 },
