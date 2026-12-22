@@ -2833,5 +2833,201 @@
       }
     ],
     "designations": ["important-cultural-property", "historic-site"]
+  },
+  {
+    "id": "079-imabari",
+    "nicknames": [{ "ja": "吹揚城", "en": "Fukiage Castle" }],
+    "summary": "A square castle on the beach, with sea water in its moats that still rises and falls with the tide. Tōdō Takatora, lord of half of Iyo after Sekigahara, began it in 1602 on a shore of drifting sand. Whether his five-storey keep ever stood here is not proven; the concrete one of 1980 stands on the place of a corner turret. A branch of the Matsudaira ruled from 1635 until 1869, when the castle was given up. No attack on it is known.",
+    "founded": {
+      "date": { "year": 1602 },
+      "by": "Tōdō Takatora",
+      "note": "The stonework was done by 1604 and the buildings probably by about 1608. Some accounts simply give 1604."
+    },
+    "architecture": {
+      "castleType": "hirajiro",
+      "keep": {
+        "status": "mock",
+        "outerStoreys": 5,
+        "innerFloors": 6,
+        "note": "Reinforced concrete, built in 1980 on the site of the north corner turret. An 18th-century chronicle says that Takatora built a five-storey keep, and that it was given to Tokugawa Ieyasu in 1610 for Kameyama Castle in Tanba. No base or contemporary record of it has been found."
+      },
+      "features": [
+        "Moats of sea water, the inner one about 50 m wide",
+        "Stone walls of natural stone with a 4–5 m wide ledge at the waterline",
+        "A harbour inside the castle, the forerunner of today’s port",
+        "The Kurogane Gate, rebuilt in wood in 2007, where attackers could be shot at from three sides",
+        "Turrets rebuilt in 1980, 1985 and 1990",
+        "A bronze statue of Tōdō Takatora",
+        "One of Japan’s three great sea castles, with Takamatsu and Nakatsu",
+        "A Historic Site of Ehime prefecture"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Tōdō clan",
+        "nameJa": "藤堂氏",
+        "from": { "year": 1602 },
+        "to": { "year": 1635 },
+        "notableLords": ["Tōdō Takatora", "Tōdō Takayoshi"],
+        "note": "Takatora left in 1608 or 1609; his adopted son Takayoshi stayed with 20,000 koku."
+      },
+      {
+        "name": "Hisamatsu-Matsudaira clan",
+        "nameJa": "久松松平氏",
+        "from": { "year": 1635 },
+        "to": { "year": 1869 },
+        "notableLords": ["Matsudaira Sadafusa"],
+        "note": "Ten lords."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1602, "endYear": 1608, "circa": true },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Takatora leaves his mountain castle for the shore, probably to control the sea lanes. Watanabe Kanbei draws the plan.",
+        "note": "By tradition even gravestones from the islands were taken for the walls."
+      },
+      {
+        "date": { "year": 1604 },
+        "type": "other",
+        "title": "The Haishi incident",
+        "description": "A servant of the Tōdō kills a colleague and flees to Haishi, a branch castle of Katō Yoshiaki of Matsuyama. A Tōdō envoy is speared at its gate, and Takayoshi marches to the border but is talked out of a fight. The shogunate decides for Takatora and has Takayoshi confined for three years."
+      },
+      {
+        "date": { "year": 1608 },
+        "type": "change-of-control",
+        "title": "Takatora moves away",
+        "description": "Takatora receives Iga and Ise. Takayoshi stays behind at Imabari.",
+        "note": "Other sources give 1609."
+      },
+      {
+        "date": { "year": 1610 },
+        "type": "other",
+        "title": "A keep for Ieyasu",
+        "description": "Takatora is said to present the keep of Imabari to Tokugawa Ieyasu, who has it put up at Kameyama in Tanba.",
+        "note": "From Edo-period chronicles. Whether this keep had ever stood at Imabari is disputed."
+      },
+      {
+        "date": { "year": 1635 },
+        "type": "change-of-control",
+        "title": "Matsudaira",
+        "description": "Takayoshi is moved to Nabari in Iga, and Matsudaira Sadafusa receives Imabari."
+      },
+      {
+        "date": { "year": 1869 },
+        "type": "destruction",
+        "title": "Castle given up",
+        "description": "The domain is returned to the emperor and the castle is abandoned. Its buildings are pulled down by 1872."
+      },
+      {
+        "date": { "year": 1871 },
+        "type": "disaster",
+        "title": "Explosion",
+        "description": "Fire reaches the gunpowder in the surviving armoury turret and destroys it."
+      },
+      {
+        "date": { "year": 1872 },
+        "type": "other",
+        "title": "Fukiage Shrine",
+        "description": "A shrine is founded in the main bailey."
+      },
+      {
+        "date": { "year": 1953, "month": 10, "day": 9 },
+        "type": "other",
+        "title": "Prefectural Historic Site",
+        "description": "Ehime prefecture protects the castle site."
+      },
+      {
+        "date": { "year": 1980 },
+        "type": "reconstruction",
+        "title": "Concrete keep",
+        "description": "For the 60th anniversary of the city a keep and an armoury turret are built."
+      },
+      {
+        "date": { "year": 1985, "endYear": 1990 },
+        "type": "reconstruction",
+        "title": "Turrets",
+        "description": "The Okane turret (1985) and the Yamazato turret (1990) are rebuilt."
+      },
+      {
+        "date": { "year": 2007 },
+        "type": "reconstruction",
+        "title": "Kurogane Gate",
+        "description": "After an excavation the main gate of the second bailey is rebuilt in wood with its turrets, using old photographs."
+      }
+    ],
+    "visiting": {
+      "access": "From Imabari Station (JR) about 9 min by Setouchi Bus to Imabarijō-mae (今治城前), or about 20 min on foot. 10 min on foot from the port.",
+      "openingHours": "9:00–17:00 (last entry 16:30). Closed 29–31 December. The grounds are always open.",
+      "admission": "Adults ¥520, students ¥260, ages 65 and over ¥420, high school age and under free. The grounds are free.",
+      "bestSeason": "Spring.",
+      "website": "https://www.city.imabari.ehime.jp/museum/imabarijo/",
+      "stampLocation": "At the entrance of the keep (as last stated by the castle in 2021).",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Imabari Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Imabari_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "今治城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B2%BB%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "今治城について — Imabari city",
+        "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/about/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Imabari Castle",
+        "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/info/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Imabari Castle",
+        "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "今治城 staff blog",
+        "url": "https://imabarijo.blogspot.com/search?q=100%E5%90%8D%E5%9F%8E%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "今治城跡 — Ehime prefecture",
+        "url": "https://www.pref.ehime.jp/ehimenotakara/420.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "今治城 — Ehime tourism",
+        "url": "https://www.iyokannet.jp/spot/201",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 近世 上: Tōdō Takatora",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/64/view/8044",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 近世 上: Tōdō Takayoshi",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/64/view/8045",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 地誌Ⅱ: the castle after 1869",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4735",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": []
   }
 ]
