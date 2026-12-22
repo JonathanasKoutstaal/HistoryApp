@@ -3994,5 +3994,281 @@
       }
     ],
     "designations": ["historic-site"]
+  },
+  {
+    "id": "081-iyo-matsuyama",
+    "nicknames": [
+      { "ja": "金亀城", "en": "Kinki Castle" },
+      { "ja": "勝山城", "en": "Katsuyama Castle" },
+      { "ja": "伊予松山城", "en": "Iyo-Matsuyama Castle" }
+    ],
+    "summary": "The largest castle on Shikoku, on a 132 m hill in the middle of the city, with one of Japan’s twelve original keeps. Katō Yoshiaki began it in 1602 and was moved away 25 years later, before it was done. Lightning destroyed the keep in 1784, and the present one was completed only in 1852. The castle was handed over without a fight in 1868. Twenty-one of its buildings are Important Cultural Properties.",
+    "founded": {
+      "date": { "year": 1602 },
+      "by": "Katō Yoshiaki",
+      "note": "Completed about 25 years later, it is said by Gamō Tadatomo."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "original",
+        "outerStoreys": 3,
+        "innerFloors": 3,
+        "basementFloors": 1,
+        "heightMetres": 20,
+        "note": "Completed in 1852 and inaugurated in 1854. The first keep is said to have had five storeys, which a city study doubts; a three-storey one of 1642 burned in 1784."
+      },
+      "features": [
+        "A keep, small keep and corner turrets linked round a courtyard, a plan shared only with Himeji among the twelve; all but the keep were rebuilt in wood in 1968",
+        "Climbing stone walls between the hilltop and the second bailey, one of them 230 m long, the largest in Japan",
+        "The Nohara turret, the only two-storey lookout-type turret left in Japan",
+        "The Hidden Gate (Kakure-mon), from which attackers of the Tsutsui Gate could be struck from behind",
+        "The Tonashi-mon, a “gate without doors” that never had any",
+        "Stone walls up to 17 m high with zigzag lines",
+        "The Tokugawa hollyhock crest on the tiles of the keep"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Katō Yoshiaki",
+        "nameJa": "加藤嘉明",
+        "from": { "year": 1602 },
+        "to": { "year": 1627 }
+      },
+      {
+        "name": "Gamō Tadatomo",
+        "nameJa": "蒲生忠知",
+        "from": { "year": 1627 },
+        "to": { "year": 1634 }
+      },
+      {
+        "name": "Hisamatsu-Matsudaira clan",
+        "nameJa": "久松松平氏",
+        "from": { "year": 1635 },
+        "to": { "year": 1869 },
+        "notableLords": ["Matsudaira Sadayuki"],
+        "note": "Fourteen or fifteen generations, depending on the count. The Katō of Ōzu looked after the castle in 1634–1635."
+      },
+      {
+        "name": "City of Matsuyama",
+        "nameJa": "松山市",
+        "from": { "year": 1923 },
+        "note": "A gift of Hisamatsu Sadakoto, of the former lords’ family."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1602 },
+        "type": "construction",
+        "title": "Castle begun",
+        "description": "Katō Yoshiaki, rewarded after Sekigahara, begins a new castle to replace Masaki. The valley between two peaks is filled in to make the hilltop level. He moves in in 1603 and names the place Matsuyama.",
+        "note": "Several gates and turrets are said to come from Masaki."
+      },
+      {
+        "date": { "year": 1627 },
+        "type": "change-of-control",
+        "title": "Gamō Tadatomo",
+        "description": "Yoshiaki is moved to Aizu. Gamō Tadatomo takes over and is said to complete the castle."
+      },
+      {
+        "date": { "year": 1635 },
+        "type": "change-of-control",
+        "title": "Matsudaira",
+        "description": "Tadatomo has died the year before without an heir. Matsudaira Sadayuki, a nephew of Tokugawa Ieyasu, arrives from Kuwana."
+      },
+      {
+        "date": { "year": 1639, "endYear": 1642 },
+        "type": "reconstruction",
+        "title": "Three-storey keep",
+        "description": "Sadayuki rebuilds the centre of the castle with a three-storey keep."
+      },
+      {
+        "date": { "year": 1784 },
+        "type": "disaster",
+        "title": "Lightning",
+        "description": "Lightning strikes on New Year’s Day of the Japanese calendar. The keep and the buildings linked to it burn down."
+      },
+      {
+        "date": { "year": 1820, "endYear": 1852 },
+        "type": "reconstruction",
+        "title": "Present keep",
+        "description": "Rebuilding begins in 1820, is given up, and starts again in 1847. The keep is completed in 1852 and inaugurated in 1854."
+      },
+      {
+        "date": { "year": 1868 },
+        "type": "change-of-control",
+        "title": "Bloodless handover",
+        "description": "The domain is declared an enemy of the court and submits. Troops from Tosa occupy the castle.",
+        "note": "No fighting took place."
+      },
+      {
+        "date": { "year": 1870, "endYear": 1872 },
+        "type": "disaster",
+        "title": "Palaces burned",
+        "description": "Fires destroy the palaces of the third and second baileys.",
+        "note": "Japanese Wikipedia dates the second fire to 1871."
+      },
+      {
+        "date": { "year": 1874 },
+        "type": "other",
+        "title": "Hilltop park",
+        "description": "The main bailey opens as a park. The army closes it from 1886 to 1910."
+      },
+      {
+        "date": { "year": 1923 },
+        "type": "change-of-control",
+        "title": "Given to the city",
+        "description": "Hisamatsu Sadakoto buys the castle and gives it to the city."
+      },
+      {
+        "date": { "year": 1933, "month": 7, "day": 9 },
+        "type": "destruction",
+        "title": "Arson",
+        "description": "Arson destroys the small keep and eight other buildings.",
+        "note": "The day is given by Japanese Wikipedia."
+      },
+      {
+        "date": { "year": 1935, "month": 5, "day": 13 },
+        "type": "designation",
+        "title": "Keep protected",
+        "description": "The keep and 34 other buildings are protected as National Treasures under the law of the time. Since 1950 the 21 that were left have been Important Cultural Properties."
+      },
+      {
+        "date": { "year": 1945, "month": 7, "day": 26 },
+        "type": "destruction",
+        "title": "Air raid",
+        "description": "Eleven buildings burn in an American air raid.",
+        "note": "The day is given by Japanese Wikipedia."
+      },
+      {
+        "date": { "year": 1949, "month": 2, "day": 27 },
+        "type": "destruction",
+        "title": "Tsutsui Gate burned",
+        "description": "The Tsutsui Gate and its two side turrets burn. The castle’s history calls it arson.",
+        "note": "The day is given by Japanese Wikipedia."
+      },
+      {
+        "date": { "year": 1952, "month": 3, "day": 29 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 1958, "endYear": 1990 },
+        "type": "reconstruction",
+        "title": "Lost buildings return",
+        "description": "About 30 buildings are rebuilt, nearly all in wood, among them the small keep group in 1968."
+      },
+      {
+        "date": { "year": 2004, "endYear": 2006 },
+        "type": "restoration",
+        "title": "Keep repaired",
+        "description": "The keep and other buildings are repaired. A sketch of a samurai from the Edo period is found on a board."
+      },
+      {
+        "date": { "year": 2024, "month": 7, "day": 12 },
+        "type": "disaster",
+        "title": "Landslide",
+        "description": "Before dawn the east slope of the castle hill slides into the town below. Three people die.",
+        "note": "The deaths are reported by Japanese Wikipedia. The repair was finished in May 2026."
+      }
+    ],
+    "visiting": {
+      "access": "From Matsuyama Station (JR) about 10 min by tram to Ōkaidō (大街道), 5 min on foot to the ropeway or chairlift, 3–6 min up, then 10 min on foot.",
+      "openingHours": "Keep: 9:00–17:00, August to 17:30, December and January to 16:30 (last entry 30 min earlier). Closed on the third Wednesday of December.",
+      "admission": "Keep: adults ¥520, elementary school pupils ¥160. Ropeway or chairlift return ¥520 and ¥260. The hilltop itself is free.",
+      "bestSeason": "Cherry blossom time.",
+      "website": "https://www.matsuyamajo.jp/",
+      "stampLocation": "Next to the ticket office of the keep on the summit, from 9:00 until ticket sales end.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Matsuyama Castle (Iyo) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Matsuyama_Castle_(Iyo)",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松山城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松山城の歴史 — Matsuyama Castle",
+        "url": "https://www.matsuyamajo.jp/discover/history.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "天守 — Matsuyama Castle",
+        "url": "https://www.matsuyamajo.jp/discover/tenshu.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "建造物 — Matsuyama Castle",
+        "url": "https://www.matsuyamajo.jp/discover/connection.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松山城 — Matsuyama Castle",
+        "url": "https://www.matsuyamajo.jp/guide/matsuyamacastle.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Matsuyama Castle",
+        "url": "https://www.matsuyamajo.jp/guide/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Matsuyama Castle",
+        "url": "https://www.matsuyamajo.jp/guide/access.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "よくある質問 — Matsuyama Castle",
+        "url": "https://www.matsuyamajo.jp/guide/qa.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松山城 leaflet — Matsuyama Castle",
+        "url": "https://www.matsuyamajo.jp/assets/files/pamphlet-ja.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松山城天守 — Matsuyama city",
+        "url": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/kuni/matsuyamajou_tenshu.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松山城跡 — Matsuyama city",
+        "url": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/kuni/matsuyamajou_ato.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "松山城の文化財 — Matsuyama city",
+        "url": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/shitestukoen/matsuyamajyo/matsuyamajyobunkazai.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "城山公園 plan, ch. 2 — Matsuyama city",
+        "url": "https://www.city.matsuyama.ehime.jp/bosyu/zyumokukanrikeikaku.files/1.2shou.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "2024 landslide — Matsuyama city",
+        "url": "https://www.city.matsuyama.ehime.jp/kurashi/bosai/bousai/saigai/r6/midorimachi_taiou.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "2024 landslide, repair progress — Matsuyama city",
+        "url": "https://www.city.matsuyama.ehime.jp/kurashi/bosai/bousai/saigai/r6/midorimachi_sintyoku.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["important-cultural-property", "historic-site"]
   }
 ]
