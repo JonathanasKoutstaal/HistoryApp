@@ -1845,6 +1845,425 @@
     "designations": ["special-historic-site", "important-cultural-property"]
   },
   {
+    "id": "055-chihaya",
+    "nicknames": [{ "ja": "金剛山城", "en": "Kongōsan Castle" }],
+    "summary": "The mountain fort where Kusunoki Masashige, with fewer than a thousand men, tied down the army of the Kamakura shogunate for some three and a half months in 1333. The siege broke the belief that the Hōjō could not be beaten, and Kamakura fell twelve days after it ended. The tales of straw soldiers, rolling rocks and a burning bridge come from the war epic Taiheiki. Today there are only levelled terraces and a shrine.",
+    "founded": { "date": { "year": 1332 }, "by": "Kusunoki Masashige" },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "never-built",
+        "note": "No keep is recorded. A small earth platform at the end of the main bailey may have carried a watchtower."
+      },
+      "features": [
+        "The tip of a ridge of Mount Kongō, 673 m high, with deep valleys on nearly every side",
+        "Five terraces in a row; the fourth is the largest",
+        "Chihaya Shrine on the second terrace, dedicated to Masashige and his son Masatsura",
+        "Two forts across the valleys formed one system with the castle",
+        "A stone monument said to be the grave of Kusunoki Masanori"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Kusunoki clan",
+        "nameJa": "楠木氏",
+        "from": { "year": 1332 },
+        "to": { "year": 1392 },
+        "notableLords": [
+          "Kusunoki Masashige",
+          "Kusunoki Masatsura",
+          "Kusunoki Masanori",
+          "Kusunoki Masakatsu"
+        ],
+        "note": "Other sources end their time in 1384 or 1390."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1332 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Masashige, who had risen for Emperor Go-Daigo the year before and lost his castle at Akasaka, takes up arms again and builds Chihaya as his last line of defence."
+      },
+      {
+        "date": { "year": 1333 },
+        "type": "siege",
+        "title": "Siege of Chihaya",
+        "description": "After taking Kami-Akasaka the shogunate’s army closes in on Chihaya. The defenders throw down stones, trick the enemy with straw dummies in armour and burn a great assault bridge. Mountain fighters cut the besiegers’ supplies. When Ashikaga Takauji changes sides and takes Kyoto, the army breaks up and retreats to Nara. The shogunate falls twelve days later.",
+        "note": "The Taiheiki speaks of a million attackers; a modern historian works out about 25,000, others up to 100,000. The dummies and the bridge are known mainly from the Taiheiki.",
+        "conflict": {
+          "war": "Genkō War",
+          "attackers": [
+            {
+              "side": "Kamakura shogunate",
+              "commanders": ["Aso Harutoki", "大仏家時", "Nagasaki Takasada"],
+              "strength": "About 25,000 (modern estimate)"
+            }
+          ],
+          "defenders": [
+            {
+              "side": "Kusunoki (for Emperor Go-Daigo)",
+              "commanders": ["Kusunoki Masashige"],
+              "strength": "Fewer than 1,000"
+            }
+          ],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1392 },
+        "type": "siege",
+        "title": "Fall of Chihaya",
+        "description": "Hatakeyama Motokuni takes the castle from Kusunoki Masakatsu for the Northern Court. It is then abandoned.",
+        "note": "English Wikipedia’s article on the siege gives 1390; the Agency for Cultural Affairs gives a year that corresponds to 1384.",
+        "conflict": {
+          "war": "Wars of the Northern and Southern Courts",
+          "attackers": [{ "side": "Northern Court", "commanders": ["Hatakeyama Motokuni"] }],
+          "defenders": [
+            { "side": "Southern Court (Kusunoki)", "commanders": ["Kusunoki Masakatsu"] }
+          ],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1874 },
+        "type": "reconstruction",
+        "title": "Shrine rebuilt",
+        "description": "The shrine in the castle, which traces itself to a guardian shrine of 1332, is rebuilt. It takes the name Chihaya Shrine in 1879."
+      },
+      {
+        "date": { "year": 1934, "month": 3, "day": 13 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site becomes a national Historic Site on the same day as the two Akasaka castles."
+      }
+    ],
+    "visiting": {
+      "access": "By Nankai bus from Kawachi-Nagano Station (Nankai, Kintetsu) to Kongō-tozanguchi (金剛登山口), then 20–30 min on foot up a long stone stairway.",
+      "openingHours": "No hours are stated. The main bailey itself may not be entered.",
+      "website": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/kyoiku/syakaikyoiku/bunnkazai/9118.html",
+      "stampLocation": "At the tofu shop Kongōsan Yama no Tōfu (金剛山 山の豆腐) at the foot of the mountain, 5 min on foot from the bus stop. Daily 9:00–17:00, closed at New Year.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Chihaya Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chihaya_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Siege of Chihaya — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Chihaya",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "千早城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%97%A9%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "千早城の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%97%A9%E5%9F%8E%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "千早城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/161678",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "千早城跡 — Chihayaakasaka village",
+        "url": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/kyoiku/syakaikyoiku/bunnkazai/9118.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "千早城跡 leaflet — Chihayaakasaka village",
+        "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/10/chihayajou.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴史 — Chihayaakasaka village",
+        "url": "https://www.vill.chihayaakasaka.osaka.jp/kanko/rekishi/index.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Chihayaakasaka Tourism Association",
+        "url": "https://www.chihayaakasaka.org/info/access.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "由緒 — Chihaya Shrine",
+        "url": "https://www.chihayajinja.com/history.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "千早城 — 金剛山 山の豆腐",
+        "url": "https://tofu.matsumasa.org/castle.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "営業案内 — 金剛山 山の豆腐",
+        "url": "https://tofu.matsumasa.org/eigyo.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "056-takeda",
+    "nicknames": [
+      { "ja": "虎臥城", "en": "Torafusu Castle (Crouching Tiger Castle)" },
+      { "ja": "天空の城", "en": "Castle in the Sky" }
+    ],
+    "summary": "The “castle in the sky”: complete stone walls on a 354 m summit that seem to float when autumn mist fills the valley. The Otagaki held it for the Yamana from the 1440s; Hideyoshi’s brother Hidenaga took it in 1577. The last lord, Akamatsu Hirohide, rebuilt it all in stone. He was blamed for a fire at Tottori in 1600 and had to kill himself.",
+    "founded": {
+      "date": { "year": 1443, "circa": true },
+      "by": "Yamana Sōzen",
+      "note": "Oral tradition: begun in 1431 and finished in 1443, with Otagaki Mitsukage as first castellan. The stone castle is the work of Akamatsu Hirohide, 1585–1600."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "lost",
+        "outerStoreys": 3,
+        "innerFloors": 3,
+        "note": "Only the stone base of about 11 × 13 m and foundation stones remain. The three storeys are given by Japanese Wikipedia; it quotes no picture or document of the keep."
+      },
+      "features": [
+        "Stone walls round every bailey, standing almost as they were built, up to 10.6 m high",
+        "Three wings spread out from the keep base, a plan compared to a bird with open wings or a crouching tiger",
+        "Walls of rough stones, said to be by the Anō masons of Ōmi",
+        "Staggered and box-shaped gateways",
+        "Roof tiles from the same moulds as tiles of Himeji Castle",
+        "Seen above the clouds from 立雲峡 on the hill opposite"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Otagaki clan (for the Yamana)",
+        "nameJa": "太田垣氏",
+        "from": { "year": 1443, "circa": true },
+        "to": { "year": 1577 },
+        "notableLords": ["Otagaki Mitsukage", "Otagaki Terunobu"],
+        "note": "They came back for a short time about 1579–1580."
+      },
+      {
+        "name": "Hashiba Hidenaga",
+        "nameJa": "羽柴秀長",
+        "from": { "year": 1577 },
+        "to": { "year": 1580, "circa": true }
+      },
+      {
+        "name": "Kuwayama Shigeharu",
+        "nameJa": "桑山重晴",
+        "from": { "year": 1580, "circa": true },
+        "to": { "year": 1585 },
+        "note": "Recent research dates his arrival to 1583."
+      },
+      {
+        "name": "Akamatsu Hirohide",
+        "nameJa": "赤松広秀",
+        "from": { "year": 1585 },
+        "to": { "year": 1600 },
+        "note": "Also called Saimura Masahiro (斎村政広)."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1431, "endYear": 1443, "circa": true },
+        "type": "construction",
+        "title": "Traditional founding",
+        "description": "Yamana Sōzen, governor of Tajima, has a border fort built against the Akamatsu of Harima.",
+        "note": "Oral tradition, written down only late in the Edo period."
+      },
+      {
+        "date": { "year": 1468 },
+        "type": "other",
+        "title": "Battle of Yakuno",
+        "description": "In the Ōnin War the garrison marches out and beats a Hosokawa force at Yakuno.",
+        "note": "Not fought at the castle."
+      },
+      {
+        "date": { "year": 1569 },
+        "type": "other",
+        "title": "First Oda campaign in Tajima",
+        "description": "Hideyoshi overruns eighteen castles of Tajima in ten days for Oda Nobunaga. Takeda is thought to have been one of them.",
+        "note": "No fighting at Takeda is described."
+      },
+      {
+        "date": { "year": 1575 },
+        "type": "siege",
+        "title": "Surprise attack by Ogino Naomasa",
+        "description": "Ogino Naomasa of Tanba seizes the castle by surprise. The Yamana ask Nobunaga for help, and Naomasa withdraws when Akechi Mitsuhide attacks Tanba.",
+        "note": "No details of the fighting are known.",
+        "conflict": {
+          "attackers": [{ "side": "Ogino", "commanders": ["Ogino Naomasa"] }],
+          "defenders": [{ "side": "Yamana", "commanders": ["Otagaki Terunobu"] }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1577 },
+        "type": "siege",
+        "title": "Taken by Hashiba Hidenaga",
+        "description": "During Hideyoshi’s campaign in the west his brother Hidenaga attacks with 3,000 men. The garrison gives way, and Hidenaga is put in the castle. The silver mine at Ikuno nearby was one of the aims.",
+        "note": "A story of three days of fighting with rocks and 300 guns comes from a source that is considered very doubtful.",
+        "conflict": {
+          "war": "Oda conquest of the Chūgoku region",
+          "attackers": [{ "side": "Oda", "commanders": ["Hashiba Hidenaga"], "strength": "3,000" }],
+          "defenders": [{ "side": "Otagaki", "commanders": ["Otagaki Terunobu"] }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1580 },
+        "type": "change-of-control",
+        "title": "End of the Otagaki",
+        "description": "The Otagaki have come back while Hidenaga was away. When he returns with 6,400 men they surrender without much resistance."
+      },
+      {
+        "date": { "year": 1585 },
+        "type": "change-of-control",
+        "title": "Akamatsu Hirohide",
+        "description": "Hirohide is moved here from Tatsuno. He is remembered as a kind lord who encouraged silk and lacquer."
+      },
+      {
+        "date": { "year": 1590, "endYear": 1600, "circa": true },
+        "type": "reconstruction",
+        "title": "Stone castle",
+        "description": "Hirohide rebuilds the castle in stone, it is believed with Hideyoshi’s support."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "destruction",
+        "title": "Castle abandoned",
+        "description": "Hirohide joins the western army, then changes sides and helps to take Tottori Castle. He is blamed for the burning of the town there and has to kill himself. The castle is given up.",
+        "note": "Sources do not say that he was guilty. No fighting took place at Takeda."
+      },
+      {
+        "date": { "year": 1943, "month": 9, "day": 8 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site. It is extended in 2009."
+      },
+      {
+        "date": { "year": 1971, "endYear": 1980 },
+        "type": "restoration",
+        "title": "Walls repaired",
+        "description": "About 1,000 m² of stone wall are repaired."
+      },
+      {
+        "date": { "year": 1989 },
+        "type": "other",
+        "title": "Film set",
+        "description": "A temporary keep is built in the ruins for the film Ten to Chi to."
+      },
+      {
+        "date": { "year": 2013 },
+        "type": "other",
+        "title": "Entry fee",
+        "description": "After a boom that brought 238,000 visitors in a year, an entry fee is introduced."
+      }
+    ],
+    "visiting": {
+      "access": "From Takeda Station (JR Bantan Line) by the Tenkū bus or taxi to the stop Takeda-jōseki, then about 20 min on foot; in winter no bus. The path straight up from the station (40 min) is closed because of bears (October 2026); the south path takes about 60 min.",
+      "openingHours": "March to May 8:00–17:00; June to early December 5:00–17:00; early December to 3 January 10:00–15:00 (last entry 30 min before closing). Closed 4 January to the end of February.",
+      "admission": "High school age and over ¥500, younger free.",
+      "bestSeason": "Mid-September to early December for the sea of clouds.",
+      "website": "https://www.city.asago.hyogo.jp/site/takeda/",
+      "stampLocation": "At the ticket building of the ruins, at the information centre 情報館 天空の城 in the town (9:00–17:00) and at 山城の郷. No longer at Takeda Station.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Takeda Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takeda_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%B0%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 歴史 — Asago city",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/3092.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 縄張りと石垣 — Asago city",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/3094.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 開山時間 — Asago city",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/3090.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 冬季の営業 — Asago city",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/27863.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 観覧料 — Asago city",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/3102.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 アクセス — Asago city",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/3086.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 登山道の閉鎖 — Asago city",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/20888.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 よくある質問 — Asago city",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/3095.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 スタンプ — Asago city",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/3089.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/161758",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "竹田城跡 (2009) — Agency for Cultural Affairs",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1874",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
     "id": "059-himeji",
     "nicknames": [{ "ja": "白鷺城", "en": "White Heron Castle (Hakuro-jō or Shirasagi-jō)" }],
     "summary": "Japan's most famous castle: a hilltop complex of 83 buildings crowned by an original keep, whose white plastered walls earned it the name White Heron Castle. The present castle was built by Ikeda Terumasa between 1601 and 1609. It came through the bombing of Himeji in 1945 almost untouched, and in 1993 it became one of Japan's first UNESCO World Heritage Sites.",
@@ -2032,5 +2451,699 @@
         "accessed": "2026-12-05"
       }
     ]
+  },
+  {
+    "id": "060-ako",
+    "nicknames": [{ "ja": "加里屋城", "en": "Kariya Castle" }],
+    "summary": "A seaside castle of the peaceful 17th century, laid out by a military scholar with bent walls and jutting platforms for crossfire. Asano Naganao built it in 1648–1661 with a base for a keep that never came. The third lord Naganori’s attack on Kira in Edo Castle in 1701 cost the family everything: the chief retainer Ōishi Kuranosuke gave the castle up without a fight, and the next year led the Forty-seven Rōnin to their revenge.",
+    "founded": {
+      "date": { "year": 1648 },
+      "by": "Asano Naganao",
+      "note": "The year of the shogunate’s permission; stone was already being quarried in 1646 and the castle was finished in 1661. A simple moated castle of the Ikeda had stood here since about 1600."
+    },
+    "architecture": {
+      "castleType": "hirajiro",
+      "keep": {
+        "status": "never-built",
+        "note": "Only the stone base was built, about 9 m high. Cost is thought to be one reason why the keep was given up."
+      },
+      "features": [
+        "Many bends and projecting platforms, so that attackers could be shot at from the side",
+        "Ten corner turrets and twelve gates originally; a turret and the main gate were rebuilt in 1955",
+        "The gate of the main bailey, rebuilt in 1996 from excavations, drawings and old photographs",
+        "The plan of the lost palace marked out at full size on the ground",
+        "Two gardens that are together a national Place of Scenic Beauty",
+        "The row-house gate of Ōishi Kuranosuke’s residence, itself a Historic Site, and the Ōishi Shrine",
+        "Piped water from the Akō waterworks of 1616, as the wells by the sea were brackish"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Ikeda clan",
+        "nameJa": "池田氏",
+        "from": { "year": 1600 },
+        "to": { "year": 1645 },
+        "notableLords": ["Ikeda Nagamasa", "Ikeda Masatsuna", "Ikeda Teruoki"],
+        "note": "An earlier, simpler castle on the same site."
+      },
+      {
+        "name": "Asano clan",
+        "nameJa": "浅野氏",
+        "from": { "year": 1645 },
+        "to": { "year": 1701 },
+        "notableLords": ["Asano Naganao", "Asano Nagatomo", "Asano Naganori"]
+      },
+      {
+        "name": "Nagai clan",
+        "nameJa": "永井氏",
+        "from": { "year": 1702 },
+        "to": { "year": 1706 },
+        "note": "In 1701–1702 the Wakisaka of Tatsuno guarded the castle for the shogunate."
+      },
+      { "name": "Mori clan", "nameJa": "森氏", "from": { "year": 1706 }, "to": { "year": 1871 } }
+    ],
+    "events": [
+      {
+        "date": { "year": 1600 },
+        "type": "construction",
+        "title": "First castle on the site",
+        "description": "Ikeda Terumasa receives Harima and puts his youngest brother Nagamasa at Akō to guard the border. A simple moated castle is built.",
+        "note": "Another account credits the magistrate Tarumi Katsushige, after 1603."
+      },
+      {
+        "date": { "year": 1616 },
+        "type": "construction",
+        "title": "Akō waterworks",
+        "description": "A system bringing river water to the castle and town is completed."
+      },
+      {
+        "date": { "year": 1645 },
+        "type": "change-of-control",
+        "title": "Asano Naganao arrives",
+        "description": "Ikeda Teruoki suddenly kills his wife and two maids and loses his domain. Asano Naganao is moved here from Kasama."
+      },
+      {
+        "date": { "year": 1648, "endYear": 1661 },
+        "type": "construction",
+        "title": "Present castle",
+        "description": "With the shogunate’s permission Naganao builds a new castle, designed by Kondō Masazumi, a scholar of the Kōshū school of warfare. The thinker Yamaga Sokō is said to have changed the plan of the second-bailey gate."
+      },
+      {
+        "date": { "year": 1701 },
+        "type": "change-of-control",
+        "title": "The castle is given up",
+        "description": "Asano Naganori attacks Kira Yoshihisa in Edo Castle and has to kill himself the same day. His family is abolished. Ōishi Kuranosuke, who hopes that the house may be restored, hands the castle over without a fight.",
+        "note": "Kira’s given name follows the reading used by Akō city."
+      },
+      {
+        "date": { "year": 1702 },
+        "type": "other",
+        "title": "Revenge of the Forty-seven Rōnin",
+        "description": "Ōishi and other former retainers break into Kira’s mansion in Edo and kill him. They are later ordered to take their own lives.",
+        "note": "The raid was on the fourteenth day of the twelfth month in the Japanese calendar."
+      },
+      {
+        "date": { "year": 1706 },
+        "type": "change-of-control",
+        "title": "Mori clan",
+        "description": "The Mori receive Akō and stay for twelve generations."
+      },
+      {
+        "date": { "year": 1861 },
+        "type": "reconstruction",
+        "title": "Palace rebuilt",
+        "description": "The palace of the main bailey is rebuilt."
+      },
+      {
+        "date": { "year": 1862 },
+        "type": "other",
+        "title": "Murder of the chief retainer",
+        "description": "Samurai loyal to the emperor kill the chief retainer 森主税 at the castle."
+      },
+      {
+        "date": { "year": 1872 },
+        "type": "destruction",
+        "title": "Castle abolished",
+        "description": "The castle is given up, and its buildings are taken down over the following years.",
+        "note": "Wikipedia gives 1873."
+      },
+      {
+        "date": { "year": 1955 },
+        "type": "reconstruction",
+        "title": "Main gate and turret",
+        "description": "The main gate and a corner turret are rebuilt. They differ from the originals in some details."
+      },
+      {
+        "date": { "year": 1971, "month": 3, "day": 31 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 1996 },
+        "type": "reconstruction",
+        "title": "Gate of the main bailey",
+        "description": "The gate of the main bailey is rebuilt."
+      },
+      {
+        "date": { "year": 2002, "month": 9, "day": 20 },
+        "type": "designation",
+        "title": "Gardens",
+        "description": "The gardens of the main and second baileys become a Place of Scenic Beauty.",
+        "note": "English Wikipedia gives 2021."
+      }
+    ],
+    "visiting": {
+      "access": "20 min on foot from Banshū-Akō Station (JR).",
+      "openingHours": "Main bailey and second-bailey garden: 9:00–16:30 (last entry 16:00), closed 28 December to 4 January. The rest is always open. City history museum: 9:00–17:00, closed Wednesdays.",
+      "admission": "The main bailey is free. City history museum: adults ¥200, elementary and junior high school pupils ¥100.",
+      "website": "https://www.ako-hyg.ed.jp/bunkazai/akojo/",
+      "stampLocation": "Under the gate of the main bailey (本丸櫓門) and in the Akō City Museum of History; from 28 December to 4 January in front of the museum.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Akō Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ak%C5%8D_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "赤穂城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "赤穂城跡 — Akō City Board of Education",
+        "url": "https://www.ako-hyg.ed.jp/bunkazai/akojo/index.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "赤穂城とは — Akō City Board of Education",
+        "url": "https://www.ako-hyg.ed.jp/bunkazai/akojo/shirohistory.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "赤穂城の歴史 — Akō City Board of Education",
+        "url": "https://www.ako-hyg.ed.jp/bunkazai/akojo/history.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "データBOX — Akō City Board of Education",
+        "url": "https://www.ako-hyg.ed.jp/bunkazai/akojo/restoration.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "整備の歩み — Akō City Board of Education",
+        "url": "https://www.ako-hyg.ed.jp/bunkazai/akojo/restoration2.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "本丸門 — Akō City Board of Education",
+        "url": "https://www.ako-hyg.ed.jp/bunkazai/akojo/map/map_a.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "The construction of Akō Castle (赤穂城の築城) — Akō Castle Digital Museum",
+        "url": "https://ako-castle.jp/learn/the-construction-of-ako-castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "赤穂城の構造 — Akō Castle Digital Museum",
+        "url": "https://ako-castle.jp/learn/the-structure-of-ako-castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "忠臣蔵のふるさと — Akō Castle Digital Museum",
+        "url": "https://ako-castle.jp/learn/the-birthplace-of-chushingura",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "赤穂市立歴史博物館 — Akō Tourism Association",
+        "url": "https://ako-kankou.jp/sightseeing/ako-museum.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "061-takatori",
+    "nicknames": [{ "ja": "芙蓉城", "en": "Fuyō Castle (Lotus Castle)" }],
+    "summary": "One of Japan’s three great mountain castles, on a 584 m summit above the Nara basin. The local Ochi began it by tradition in 1332; Honda Toshihisa rebuilt it in stone from 1585, with a keep and more than twenty turrets, whose white walls looked like snow from the plain. It threw back attacks in 1532 and 1600. The buildings are gone, but the stone walls stand almost complete deep in the forest.",
+    "founded": {
+      "date": { "year": 1332 },
+      "by": "Ochi Kunizumi",
+      "note": "Traditional date and founder. The stone castle dates from 1585 and later; the Agency for Cultural Affairs says its history is not known in detail."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "lost",
+        "outerStoreys": 3,
+        "innerFloors": 3,
+        "basementFloors": 1,
+        "note": "A three-storey keep joined to a small keep and turrets by galleries. It stood until about 1887–1891; accounts differ on whether it collapsed or was pulled down. Its base with the cellar survives, with walls about 12 m high."
+      },
+      "features": [
+        "The inner castle measures about 3 km round, the whole castle about 30 km",
+        "Stone walls almost completely preserved",
+        "A water-filled moat, rare for a mountain castle",
+        "A gate moved to the temple Kojima-dera",
+        "The Monkey Stone, an ancient carved figure said to have been brought from Asuka as building stone",
+        "A view from the Kunimi turret site over the Nara basin, on clear days as far as Osaka"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Ochi clan",
+        "nameJa": "越智氏",
+        "from": { "year": 1332, "circa": true },
+        "to": { "year": 1583, "circa": true }
+      },
+      {
+        "name": "Tsutsui clan",
+        "nameJa": "筒井氏",
+        "from": { "year": 1584, "circa": true },
+        "to": { "year": 1585 },
+        "notableLords": ["Tsutsui Junkei"]
+      },
+      {
+        "name": "Wakisaka Yasuharu",
+        "nameJa": "脇坂安治",
+        "from": { "year": 1585 },
+        "to": { "year": 1585 },
+        "note": "For a short time, under Toyotomi Hidenaga."
+      },
+      {
+        "name": "Honda clan",
+        "nameJa": "本多氏",
+        "from": { "year": 1585 },
+        "to": { "year": 1637 },
+        "notableLords": ["Honda Toshihisa", "Honda Toshimasa", "Honda Masatake"]
+      },
+      {
+        "name": "Uemura clan",
+        "nameJa": "植村氏",
+        "from": { "year": 1640 },
+        "to": { "year": 1871 },
+        "notableLords": ["Uemura Iemasa"],
+        "note": "Fourteen lords. In 1637–1640 caretakers held the castle."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1332 },
+        "type": "construction",
+        "title": "Traditional founding",
+        "description": "The Ochi, on the side of the Southern Court, build a castle of earthworks on the mountain."
+      },
+      {
+        "date": { "year": 1532 },
+        "type": "siege",
+        "title": "Attack by the Ikkō league",
+        "description": "Followers of the Hongan-ji rise in Nara and burn much of the temple Kōfuku-ji. They then attack Takatori, where monks have taken refuge with the Ochi. After about two weeks a relief force of the Tsutsui drives them off.",
+        "note": "Japanese Wikipedia’s article on the war gives the seventh and eighth months of the Japanese calendar; the articles on the castle say June.",
+        "conflict": {
+          "war": "Tenbun War",
+          "attackers": [{ "side": "Ikkō-ikki" }],
+          "defenders": [{ "side": "Ochi" }, { "side": "Tsutsui relief force" }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1580 },
+        "type": "other",
+        "title": "Order to abandon",
+        "description": "Oda Nobunaga allows only one castle, Kōriyama, in Yamato, and Takatori is given up.",
+        "note": "The town’s own chronology says that Tsutsui Junkei instead repaired it this year as a support for Kōriyama."
+      },
+      {
+        "date": { "year": 1584 },
+        "type": "reconstruction",
+        "title": "Tsutsui Junkei",
+        "description": "Junkei puts the castle back in use."
+      },
+      {
+        "date": { "year": 1585 },
+        "type": "reconstruction",
+        "title": "Stone castle",
+        "description": "Toyotomi Hidenaga receives Yamato and places his retainer Honda Toshihisa here. In the following years the castle is rebuilt in stone, on a new plan of 1589."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "siege",
+        "title": "Attack before Sekigahara",
+        "description": "The lord, Honda Toshimasa, is away with Tokugawa Ieyasu. Troops sent by Ishida Mitsunari attack the castle, and his cousin 本多正広 drives them off.",
+        "note": "Told only briefly. The town names a different attacker, 松蔵重政.",
+        "conflict": {
+          "war": "Sekigahara campaign",
+          "attackers": [{ "side": "Western army (sent by Ishida Mitsunari)" }],
+          "defenders": [{ "side": "Honda (eastern army)", "commanders": ["本多正広"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1615 },
+        "type": "other",
+        "title": "Spared",
+        "description": "The castle is exempted from the rule of one castle for each province."
+      },
+      {
+        "date": { "year": 1640 },
+        "type": "change-of-control",
+        "title": "Uemura Iemasa",
+        "description": "The Honda have died out in 1637. Uemura Iemasa becomes lord, and his family stays for fourteen generations."
+      },
+      {
+        "date": { "year": 1863 },
+        "type": "other",
+        "title": "Tenchūgumi beaten off",
+        "description": "More than 1,000 rebels of the Tenchūgumi, who want to restore the emperor, march to storm the castle. The domain’s cannon and guns stop them at dawn on the approach near the town, and they flee.",
+        "note": "Fought below the mountain, not at the castle walls."
+      },
+      {
+        "date": { "year": 1873 },
+        "type": "destruction",
+        "title": "Castle abolished",
+        "description": "The castle is abolished and most of its buildings are sold, many of them to temples."
+      },
+      {
+        "date": { "year": 1890, "circa": true },
+        "type": "destruction",
+        "title": "End of the keep",
+        "description": "The keep and the last buildings on the summit disappear.",
+        "note": "They collapsed about 1887 or were demolished about 1890–1891."
+      },
+      {
+        "date": { "year": 1953, "month": 3, "day": 31 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      }
+    ],
+    "visiting": {
+      "access": "From Tsubosakayama Station (Kintetsu Yoshino Line) about 2 hours on foot (4.5 km). On weekends and holidays by bus to the temple Tsubosaka-dera and about 1 hour on foot. By taxi to Hachimanguchi, then about 20 min on foot. No car park at the castle.",
+      "openingHours": "No hours are stated. There are no lights, shops or water on the mountain.",
+      "bestSeason": "Around 23 November for the autumn leaves; the castle festival is held on that day.",
+      "website": "https://sightseeing2.takatori.info/takatorijyou-d/",
+      "stampLocation": "At the tourist information centre Musōkan (夢創舘) in the castle town, 7 min on foot from the station, not at the castle. 9:30–16:30; at other times beside its entrance.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Takatori Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takatori_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高取城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8F%96%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "享禄・天文の乱 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%AB%E7%A6%84%E3%83%BB%E5%A4%A9%E6%96%87%E3%81%AE%E4%B9%B1",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "天誅組の変 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E8%AA%85%E7%B5%84%E3%81%AE%E5%A4%89",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "本多俊政 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%A4%9A%E4%BF%8A%E6%94%BF",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高取城跡 — Takatori town",
+        "url": "https://www.town.takatori.nara.jp/contents_detail.php?frmId=236",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Takatori Castle (English) — Takatori town",
+        "url": "https://www.town.takatori.nara.jp/contents_detail.php?frmId=2485",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "夢創舘 — Takatori town",
+        "url": "https://www.town.takatori.nara.jp/contents_detail.php?frmId=241",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高取城 — Takatori Tourism Association",
+        "url": "https://sightseeing2.takatori.info/takatorijyou-d/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高取城 FAQ — Takatori Tourism Association",
+        "url": "https://sightseeing2.takatori.info/takatorijyofaq/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Takatori Tourism Association",
+        "url": "https://sightseeing2.takatori.info/access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "年間行事 — Takatori Tourism Association",
+        "url": "https://sightseeing2.takatori.info/annual-event/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高取城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/db/heritages/detail/138964",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site"]
+  },
+  {
+    "id": "062-wakayama",
+    "nicknames": [{ "ja": "虎伏城", "en": "Crouching Tiger Castle" }],
+    "summary": "The seat of the Kishū Tokugawa, one of the three senior branches of the shogun’s family, which gave Japan the shoguns Yoshimune and Iemochi. Toyotomi Hideyoshi had his brother Hidenaga build it in 1585 on Crouching Tiger Hill. The keep burned after a lightning strike in 1846 and again in the air raid of July 1945; the present one is a concrete copy of 1958. Three kinds of stone wall tell of its three families of builders.",
+    "founded": {
+      "date": { "year": 1585 },
+      "by": "Toyotomi Hidenaga",
+      "note": "On the orders of his brother Hideyoshi, with Tōdō Takatora in charge of the works."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "concrete-reconstruction",
+        "outerStoreys": 3,
+        "innerFloors": 3,
+        "note": "The keep of 1850, itself a close copy of the one burned in 1846, was destroyed in 1945. The concrete keep of 1958 follows its outside. It is linked with a small keep and turrets around a courtyard."
+      },
+      "features": [
+        "Rough walls of green schist (Toyotomi), dressed sandstone (Asano) and close-fitting granite porphyry (Tokugawa)",
+        "More than 2,100 stones with carved marks",
+        "The Okaguchi Gate of 1621, an Important Cultural Property",
+        "The slanting roofed bridge Ohashirōka, rebuilt in 2006, on which the lord could cross the moat unseen",
+        "The Nishinomaru garden (Momijidani), a Place of Scenic Beauty"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Toyotomi clan (Kuwayama Shigeharu, castellan)",
+        "nameJa": "豊臣氏（桑山氏）",
+        "from": { "year": 1585 },
+        "to": { "year": 1600 },
+        "notableLords": ["Toyotomi Hidenaga", "Kuwayama Shigeharu", "Kuwayama Kazuharu"]
+      },
+      {
+        "name": "Asano clan",
+        "nameJa": "浅野氏",
+        "from": { "year": 1600 },
+        "to": { "year": 1619 },
+        "notableLords": ["Asano Yoshinaga", "Asano Nagaakira"]
+      },
+      {
+        "name": "Kishū Tokugawa family",
+        "nameJa": "紀州徳川家",
+        "from": { "year": 1619 },
+        "to": { "year": 1871 },
+        "notableLords": [
+          "Tokugawa Yorinobu",
+          "Tokugawa Yoshimune",
+          "Tokugawa Harutomi",
+          "Tokugawa Iemochi"
+        ]
+      },
+      { "name": "Ministry of War", "from": { "year": 1871 }, "note": "A public park from 1901." },
+      { "name": "City of Wakayama", "nameJa": "和歌山市", "from": { "year": 1912 } }
+    ],
+    "events": [
+      {
+        "date": { "year": 1585 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Hideyoshi conquers Kii and has his brother Hidenaga build a castle at Wakayama. Kuwayama Shigeharu runs it from the next year."
+      },
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "Asano Yoshinaga",
+        "description": "After Sekigahara Asano Yoshinaga receives Kii. He builds a keep with black boarded walls and lays out the town.",
+        "note": "Some date the first keep to the Tokugawa."
+      },
+      {
+        "date": { "year": 1615 },
+        "type": "other",
+        "title": "Battle of Kashii",
+        "description": "In the summer campaign against Osaka Asano Nagaakira marches out with 5,000 men. At Kashii in Izumi he beats the vanguard of a Toyotomi force sent against him.",
+        "note": "English Wikipedia says that the castle was attacked; the other sources describe fighting only at Kashii."
+      },
+      {
+        "date": { "year": 1619 },
+        "type": "change-of-control",
+        "title": "Kishū Tokugawa",
+        "description": "The Asano move to Hiroshima. Tokugawa Yorinobu, a son of Ieyasu, founds the Kishū Domain."
+      },
+      {
+        "date": { "year": 1621 },
+        "type": "reconstruction",
+        "title": "Enlargement",
+        "description": "Yorinobu begins to enlarge the castle with silver from the shogunate. The works are so large that he is suspected of planning a revolt.",
+        "note": "English Wikipedia links the suspicion to a plot of 1651."
+      },
+      {
+        "date": { "year": 1655 },
+        "type": "disaster",
+        "title": "Fire",
+        "description": "A fire that starts in retainers’ houses burns the palaces of the second and west baileys."
+      },
+      {
+        "date": { "year": 1798 },
+        "type": "reconstruction",
+        "title": "White keep",
+        "description": "The black boards of the keep are replaced by white plaster.",
+        "note": "Japanese Wikipedia says the keep turned white only in 1850."
+      },
+      {
+        "date": { "year": 1846 },
+        "type": "disaster",
+        "title": "Keep burned",
+        "description": "Lightning burns down the keep and the buildings linked to it."
+      },
+      {
+        "date": { "year": 1850 },
+        "type": "reconstruction",
+        "title": "Keep rebuilt",
+        "description": "The keep is rebuilt almost unchanged, by special permission because of the family’s rank."
+      },
+      {
+        "date": { "year": 1871 },
+        "type": "destruction",
+        "title": "Castle abolished",
+        "description": "With the end of the domain many buildings are taken down or moved. The site opens as a park in 1901."
+      },
+      {
+        "date": { "year": 1931, "month": 3, "day": 30 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site. In 1935 the keep and ten other buildings become National Treasures under the law of the time."
+      },
+      {
+        "date": { "year": 1945, "month": 7, "day": 9 },
+        "type": "destruction",
+        "title": "Air raid",
+        "description": "The keep and ten other protected buildings burn in an American air raid."
+      },
+      {
+        "date": { "year": 1957, "month": 6, "day": 18 },
+        "type": "designation",
+        "title": "Okaguchi Gate",
+        "description": "The Okaguchi Gate becomes an Important Cultural Property."
+      },
+      {
+        "date": { "year": 1958 },
+        "type": "reconstruction",
+        "title": "Concrete keep",
+        "description": "The keep and the buildings around its courtyard are rebuilt."
+      },
+      {
+        "date": { "year": 2006 },
+        "type": "reconstruction",
+        "title": "Roofed bridge",
+        "description": "The Ohashirōka Bridge is rebuilt in wood from Edo-period drawings."
+      }
+    ],
+    "visiting": {
+      "access": "From Wakayama Station (JR) about 10 min by bus to Wakayamajō-mae; from Wakayamashi Station (Nankai) about 15 min on foot.",
+      "openingHours": "Keep: 9:00–17:30 (last entry 17:00). Nishinomaru garden: 9:00–17:00. Closed 29–31 December.",
+      "admission": "Keep: adults ¥410, elementary and junior high school pupils ¥200. The garden is free.",
+      "bestSeason": "Late March to early April for the cherry blossoms.",
+      "website": "https://wakayamajo.jp/",
+      "stampLocation": "At the ticket office of the keep.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Wakayama Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wakayama_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "和歌山城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "樫井の戦い — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AB%E4%BA%95%E3%81%AE%E6%88%A6%E3%81%84",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴史 — Wakayama Castle",
+        "url": "https://wakayamajo.jp/history/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "建造物 — Wakayama Castle",
+        "url": "https://wakayamajo.jp/kouzou/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Wakayama Castle",
+        "url": "https://wakayamajo.jp/riyou/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Wakayama Castle",
+        "url": "https://wakayamajo.jp/access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "よくある質問 — Wakayama Castle",
+        "url": "https://wakayamajo.jp/faq/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Wakayama Castle leaflet (English)",
+        "url": "https://wakayamajo.jp/pdf/pamphlet/castle/eng.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "和歌山城 — Agency for Cultural Affairs",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2067",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "和歌山城岡口門 — Agency for Cultural Affairs",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2823",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "樫井の合戦 — Izumisano city",
+        "url": "https://www.city.izumisano.lg.jp/material/files/group/19/20151113.pdf",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site", "important-cultural-property"]
   }
 ]
