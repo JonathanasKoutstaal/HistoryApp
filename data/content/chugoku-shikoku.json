@@ -5102,7 +5102,7 @@
         "date": { "year": 1727 },
         "type": "disaster",
         "title": "Great fire",
-        "description": "A town fire burns the whole castle except the main gate."
+        "description": "A town fire destroys the keep and most other buildings. The main gate survives."
       },
       {
         "date": { "year": 1729, "endYear": 1753 },
