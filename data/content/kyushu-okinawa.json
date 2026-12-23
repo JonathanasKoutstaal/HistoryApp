@@ -1,5 +1,440 @@
 [
   {
+    "id": "085-fukuoka",
+    "nicknames": [
+      { "ja": "舞鶴城", "en": "Maizuru Castle (Dancing Crane Castle)" },
+      { "ja": "石城", "en": "Seki Castle (Stone Castle)" }
+    ],
+    "summary": "The castle that gave Fukuoka its name. Kuroda Nagamasa built it in 1601–1607 as his reward for Sekigahara, with the help of his father Kanbei, known as a master castle builder. The keep is a riddle: a huge stone base stands on the hill, but no one knows whether a keep ever stood on it, and the city is digging for an answer. The only fight here came in 1877, when former samurai attacked the garrison at dawn and were driven off within hours.",
+    "founded": {
+      "date": { "year": 1601 },
+      "by": "Kuroda Nagamasa",
+      "note": "Completed in 1607. His father Kuroda Yoshitaka (Kanbei) took part."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "never-built",
+        "note": "Disputed. Only the stone base is known. The traditional view is that no keep was built, out of respect for the shogunate, and a picture of 1646 shows none. But a letter of 1620 says that Nagamasa spoke of pulling down his keep, and roof tiles have been found round the base."
+      },
+      "features": [
+        "The keep base, a group of three; the largest measures about 25 by 22 m",
+        "The Tamon turret of the south bailey, 72 m long, an Important Cultural Property",
+        "The Shiomi (“tide-viewing”) turret, back in its place since 2025 with its original timber",
+        "The Shimonohashi Gate, burned in 2000 and reopened in 2008",
+        "Stone walls and a layout that survive almost as they were; once 47 turrets",
+        "Ōhori Park, a tidal inlet that was turned into the great western moat",
+        "The remains of the Kōrokan, an ancient guest house for foreign envoys, inside the castle"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Kuroda clan",
+        "nameJa": "黒田氏",
+        "from": { "year": 1601 },
+        "to": { "year": 1871 },
+        "notableLords": ["Kuroda Nagamasa", "Kuroda Tadayuki"]
+      },
+      {
+        "name": "Imperial Japanese Army",
+        "nameJa": "日本陸軍",
+        "from": { "year": 1872 },
+        "to": { "year": 1945 },
+        "note": "Other sources give 1873."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "The Kuroda receive Chikuzen",
+        "description": "After Sekigahara Kuroda Nagamasa is moved here from Nakatsu. He first lives in Najima Castle, which is too cramped for a castle town."
+      },
+      {
+        "date": { "year": 1601, "endYear": 1607 },
+        "type": "construction",
+        "title": "Castle built",
+        "description": "Nagamasa builds a new castle at Fukuzaki, near Hakata. He names it after Fukuoka in Bizen, the home of his ancestors."
+      },
+      {
+        "date": { "year": 1671 },
+        "type": "other",
+        "title": "New residence",
+        "description": "The lord’s residence is moved within the third bailey. It burns in 1763 and is rebuilt the next year."
+      },
+      {
+        "date": { "year": 1853 },
+        "type": "reconstruction",
+        "title": "Tamon turret",
+        "description": "The Tamon turret is largely rebuilt.",
+        "note": "Other sources give 1854."
+      },
+      {
+        "date": { "year": 1871 },
+        "type": "other",
+        "title": "Prefectural office",
+        "description": "The domains are abolished, and the new prefecture has its office in the castle until 1876."
+      },
+      {
+        "date": { "year": 1873 },
+        "type": "other",
+        "title": "Bamboo-spear rising",
+        "description": "About 100,000 peasants march on the prefectural office in June and set fire to official buildings. Troops put the rising down within days.",
+        "note": "Whether the castle itself was entered is not clear."
+      },
+      {
+        "date": { "year": 1877, "month": 3, "day": 28 },
+        "type": "siege",
+        "title": "Fukuoka uprising",
+        "description": "Former samurai of Fukuoka rise in support of Saigō Takamori. Before dawn one column attacks the garrison in the castle, where only a platoon is left. It is driven back to the hills by early afternoon, and the leaders are later executed.",
+        "conflict": {
+          "war": "Satsuma Rebellion",
+          "attackers": [
+            {
+              "side": "Former Fukuoka samurai",
+              "commanders": ["越智彦四郎", "武部小四郎"],
+              "strength": "Just under 500 in all"
+            }
+          ],
+          "defenders": [
+            {
+              "side": "Imperial Japanese Army",
+              "strength": "One platoon, with police and supply troops"
+            }
+          ],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1908 },
+        "type": "other",
+        "title": "Turrets sold",
+        "description": "The Shiomi and Hanami turrets go to the temple Sōfuku-ji."
+      },
+      {
+        "date": { "year": 1957, "month": 8, "day": 29 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 1971 },
+        "type": "designation",
+        "title": "Tamon turret",
+        "description": "The Tamon turret becomes an Important Cultural Property. It is restored in 1972–1975."
+      },
+      {
+        "date": { "year": 1987 },
+        "type": "other",
+        "title": "Kōrokan found",
+        "description": "Remains of the ancient guest house are found next to the baseball stadium."
+      },
+      {
+        "date": { "year": 2000 },
+        "type": "disaster",
+        "title": "Gate burned",
+        "description": "The Shimonohashi Gate burns in part in a suspicious fire. It reopens in 2008 with two storeys."
+      },
+      {
+        "date": { "year": 2025 },
+        "type": "reconstruction",
+        "title": "Shiomi turret",
+        "description": "The turret is rebuilt at its original place."
+      },
+      {
+        "date": { "year": 2025, "endYear": 2026 },
+        "type": "other",
+        "title": "Digging for the keep",
+        "description": "The city excavates the base of the keep.",
+        "note": "No results had been published when this was written."
+      }
+    ],
+    "visiting": {
+      "access": "About 10 min on foot from Akasaka Station (Fukuoka City Subway, exit 2) or Ōhorikōen Station (exit 5).",
+      "openingHours": "Grounds: no hours are stated. Fukuoka Castle Mukashi Tanbōkan and Sannomaru Square: 9:00–17:00, closed 29 December to 3 January. Keep base closed for excavation until the end of December 2026; Kōrokan hall closed until late March 2027.",
+      "admission": "Free.",
+      "bestSeason": "Late March to early April, with a cherry blossom festival.",
+      "website": "https://fukuokajyo.com/",
+      "stampLocation": "At the Mukashi Tanbōkan (福岡城むかし探訪館), Sannomaru Square (三の丸スクエア) and the Kōrokan exhibition hall (at its entrance while it is closed).",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Fukuoka Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fukuoka_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福岡城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福岡の変 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E3%81%AE%E5%A4%89",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "筑前竹槍一揆 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%89%8D%E7%AB%B9%E6%A7%8D%E4%B8%80%E6%8F%86",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福岡城・鴻臚館 (official site) — Fukuoka city",
+        "url": "https://fukuokajyo.com/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "潮見櫓 — Fukuoka city",
+        "url": "https://fukuokajyo.com/restored-shiomiyagura/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福岡城を歩く — Fukuoka city",
+        "url": "https://fukuokajyo.com/walking/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "黒田官兵衛 — Fukuoka city",
+        "url": "https://fukuokajyo.com/person/kuroda-kanbe/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福岡城むかし探訪館 — Fukuoka city",
+        "url": "https://fukuokajyo.com/facility/mukashi-tanboukan/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "三の丸スクエア — Fukuoka city",
+        "url": "https://fukuokajyo.com/facility/sannomaru-square/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "天守台の閉鎖 — Fukuoka city",
+        "url": "https://fukuokajyo.com/24704/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "鴻臚館跡展示館の休館 — Fukuoka city",
+        "url": "https://fukuokajyo.com/24803/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福岡城跡 — Fukuoka city cultural properties",
+        "url": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/62",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "多聞櫓 leaflet — Fukuoka city",
+        "url": "https://bunkazai.city.fukuoka.lg.jp/files/NewsBlocks/9b6a3319-14ab-42d2-b585-7048b57accb2/value01/NewsParagraph394fileja.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "福岡城跡 — Fukuoka prefecture tourism",
+        "url": "https://www.crossroadfukuoka.jp/spot/12579",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["historic-site", "important-cultural-property"]
+  },
+  {
+    "id": "086-ono",
+    "summary": "A fortress of 665, built in fear of an invasion that never came. After Japan’s defeat in Korea, exiled nobles from the lost kingdom of Baekje led the work on this mountain above Dazaifu, the government’s seat in Kyushu. Some 8 km of earth ramparts and stone walls ring the ridges, with rows of raised storehouses inside. No enemy ever attacked. The largest stone wall, the Hyakken-ishigaki, stands beside the road.",
+    "founded": {
+      "date": { "year": 665 },
+      "by": "Yamato court",
+      "note": "Recorded in the Nihon Shoki. The nobles 憶礼福留 and 四比福夫 from Baekje were sent to build it."
+    },
+    "architecture": {
+      "castleType": "kodai-sanjo",
+      "keep": { "status": "never-built", "note": "Ancient mountain fortresses had no keep." },
+      "features": [
+        "Ramparts of rammed earth on the ridges and stone walls across the valleys, about 8 km in all",
+        "The Hyakken-ishigaki (“hundred-ken wall”), about 180 m long",
+        "Nine gates; the largest, on the Dazaifu side, was rebuilt twice",
+        "A “hanging gate”, its threshold 1.4 m above the ground outside and reached by ladder",
+        "Foundation stones of about 70 buildings, mostly storehouses",
+        "The pond Kagami-ike, with a legend of a mirror and rain-making"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Yamato court (Dazaifu government office)",
+        "nameJa": "大和朝廷・大宰府",
+        "from": { "year": 665 },
+        "to": { "year": 900, "circa": true },
+        "note": "In use until around the 10th century."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 665 },
+        "type": "construction",
+        "title": "Fortress built",
+        "description": "Tang China and Silla have beaten Japan and its Baekje allies in Korea in 663. The court first builds the great embankment Mizuki, then the fortresses Ōno to the north of Dazaifu and Kii to the south."
+      },
+      {
+        "date": { "year": 698 },
+        "type": "restoration",
+        "title": "Repairs ordered",
+        "description": "The court orders Dazaifu to repair the fortresses of Ōno, Kii and Kikuchi."
+      },
+      {
+        "date": { "year": 774 },
+        "type": "other",
+        "title": "Temple of the Four Heavenly Kings",
+        "description": "A temple is founded on the mountain to ward off harm from Silla. The mountain takes the name Shiōji from it."
+      },
+      {
+        "date": { "year": 823 },
+        "type": "other",
+        "title": "A post for the castle",
+        "description": "A new office is created among the officials who run the fortress."
+      },
+      {
+        "date": { "year": 900, "circa": true },
+        "type": "other",
+        "title": "End of the fortress",
+        "description": "The fortress goes out of use around the 10th century. In the 12th century many sutras are buried on the mountain."
+      },
+      {
+        "date": { "year": 1932, "month": 7, "day": 23 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 1953, "month": 3, "day": 31 },
+        "type": "designation",
+        "title": "Special Historic Site",
+        "description": "The site becomes a Special Historic Site."
+      },
+      {
+        "date": { "year": 1973 },
+        "type": "other",
+        "title": "Excavations",
+        "description": "The Kyushu Historical Museum begins to excavate."
+      },
+      {
+        "date": { "year": 2003, "month": 7, "day": 19 },
+        "type": "disaster",
+        "title": "Record rain",
+        "description": "Extreme rain sets off more than 500 landslips on the mountain and washes away the wall Ō-ishigaki. Repairs begin in 2004 and take about six years."
+      }
+    ],
+    "visiting": {
+      "access": "About 50–60 min on foot uphill from Nishitetsu Dazaifu Station to the Dazaifu-side gate. By car to the centre of the Shiōji forest park (四王寺県民の森).",
+      "openingHours": "No hours are stated for the site. Park office: April to September 9:00–18:00, October to March 9:00–17:00, closed Mondays (open daily 20 July to 31 August) and over the New Year.",
+      "admission": "Free.",
+      "website": "https://www.onojo-occm.jp/",
+      "stampLocation": "At several places, among them the Ōnojō City Museum (大野城心のふるさと館, 3rd floor, 9:00–18:00, closed Mondays), Ōnojō City Hall on weekdays, the city gymnasium and 大宰府展示館 in Dazaifu.",
+      "lastChecked": "2026-12-23"
+    },
+    "sources": [
+      {
+        "title": "Ōno Castle (Chikuzen Province) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Cno_Castle_(Chikuzen_Province)",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大野城 (筑前国) — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%9F%8E_(%E7%AD%91%E5%89%8D%E5%9B%BD)",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大野城跡 — Agency for Cultural Affairs",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2622",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大野城跡 — Ōnojō City Museum",
+        "url": "https://www.onojo-occm.jp/kiji0036595/index.html",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "大野城と古代の記録 — Ōnojō City Museum",
+        "url": "https://www.onojo-occm.jp/kiji0037811/index.html",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "太宰府口城門 — Ōnojō City Museum",
+        "url": "https://www.onojo-occm.jp/kiji0036729/index.html",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "北石垣 — Ōnojō City Museum",
+        "url": "https://www.onojo-occm.jp/kiji0036723/index.html",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "百間石垣 — Ōnojō City Museum",
+        "url": "https://www.onojo-occm.jp/kiji0036721/index.html",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "100名城スタンプ — Ōnojō City Museum",
+        "url": "https://www.onojo-occm.jp/kiji0036615/index.html",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "大野城跡 — Umi town",
+        "url": "https://www.town.umi.lg.jp/site/spot/kanko165.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大野城跡 — Dazaifu city",
+        "url": "https://www.city.dazaifu.lg.jp/site/kanko/12102.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大野城跡 — Kyushu National Museum",
+        "url": "https://www.kyuhaku.jp/dazaifu/d-map/kaisetu06.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "県民の森: アクセス — Shiōji forest park",
+        "url": "https://shioujikenminnomori.org/access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "四王寺県民の森 — Fukuoka prefecture tourism",
+        "url": "https://www.crossroadfukuoka.jp/spot/12341",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Ōnojō Fortress — Japan Tourism Agency",
+        "url": "https://www.mlit.go.jp/tagengo-db/R5-00331.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "Ōnojō Fortress, buildings — Japan Tourism Agency",
+        "url": "https://www.mlit.go.jp/tagengo-db/R5-00335.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["special-historic-site"]
+  },
+  {
     "id": "092-kumamoto",
     "nicknames": [{ "ja": "銀杏城", "en": "Ginkgo Castle (Ginnan-jō)" }],
     "summary": "Built by Katō Kiyomasa around 1600, Kumamoto is famous for its steep, curving musha-gaeshi stone walls. In 1877 its government garrison held out against Saigō Takamori's Satsuma army, although the keep and palace had burned at the start of the siege. The keep, rebuilt in concrete in 1960, was badly damaged in the 2016 Kumamoto earthquakes and reopened in 2021; full repair of the castle is expected to take until 2052.",
@@ -37,12 +472,7 @@
         "from": { "year": 1496 },
         "to": { "year": 1550 }
       },
-      {
-        "name": "Jō clan",
-        "nameJa": "城氏",
-        "from": { "year": 1550 },
-        "to": { "year": 1587 }
-      },
+      { "name": "Jō clan", "nameJa": "城氏", "from": { "year": 1550 }, "to": { "year": 1587 } },
       {
         "name": "Sassa clan",
         "nameJa": "佐々氏",
