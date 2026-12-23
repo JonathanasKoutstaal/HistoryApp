@@ -4449,5 +4449,800 @@
       }
     ],
     "designations": ["important-cultural-property", "historic-site"]
+  },
+  {
+    "id": "082-ozu",
+    "nicknames": [
+      { "ja": "地蔵ヶ岳城", "en": "Jizōgatake Castle" },
+      { "ja": "大津城", "en": "Ōtsu Castle (old name)" }
+    ],
+    "summary": "A keep above the Hiji River that was rebuilt in 2004 in wood, from old photographs and a wooden model of its frame. The Utsunomiya held the hill until they surrendered to the Mōri in 1568. The castle took its later shape under Tōdō Takatora and Wakisaka Yasuharu, and the Katō ruled from here for two and a half centuries. Four turrets survive. Guests can now spend the night in the castle.",
+    "founded": {
+      "date": { "year": 1331 },
+      "by": "Utsunomiya Toyofusa (traditional)",
+      "note": "Rebuilt as an early modern castle between about 1585 and 1617, under the Toda, Tōdō and Wakisaka."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "wooden-reconstruction",
+        "outerStoreys": 4,
+        "innerFloors": 4,
+        "heightMetres": 19.15,
+        "note": "The original keep, by Tōdō Takatora or Wakisaka Yasuharu, was taken down in 1888 because of decay. The present one was finished in 2004."
+      },
+      "features": [
+        "Four two-storey turrets, all Important Cultural Properties: Daidokoro, Kōran, Owata and the South Corner turret of the third bailey (1766), the oldest building",
+        "A keep joined by passages to the Daidokoro and Kōran turrets",
+        "The Kōran turret, with a balcony and railing",
+        "The Owata turret, alone by the river; its base was raised 2.6 m in 1959 against floods",
+        "The storehouse-like kitchen building, protected by the prefecture",
+        "In legend a young woman named Ohiji was buried alive under the riverside wall and gave the river its name"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Utsunomiya clan",
+        "nameJa": "宇都宮氏",
+        "from": { "year": 1331 },
+        "to": { "year": 1568 },
+        "notableLords": ["Utsunomiya Toyofusa", "Utsunomiya Toyotsuna"],
+        "note": "The city’s list lets them stay until 1579."
+      },
+      {
+        "name": "Ōno clan",
+        "nameJa": "大野氏",
+        "from": { "year": 1568 },
+        "to": { "year": 1585 },
+        "notableLords": ["大野直昌", "Ōno Naoyuki"],
+        "note": "The sources differ on who held the castle in these years."
+      },
+      {
+        "name": "Kobayakawa Takakage",
+        "nameJa": "小早川隆景",
+        "from": { "year": 1585 },
+        "to": { "year": 1587 }
+      },
+      {
+        "name": "Toda Katsutaka",
+        "nameJa": "戸田勝隆",
+        "from": { "year": 1587 },
+        "to": { "year": 1594 }
+      },
+      {
+        "name": "Tōdō Takatora",
+        "nameJa": "藤堂高虎",
+        "from": { "year": 1595 },
+        "to": { "year": 1608 }
+      },
+      {
+        "name": "Wakisaka clan",
+        "nameJa": "脇坂氏",
+        "from": { "year": 1609 },
+        "to": { "year": 1617 },
+        "notableLords": ["Wakisaka Yasuharu"]
+      },
+      {
+        "name": "Katō clan",
+        "nameJa": "加藤氏",
+        "from": { "year": 1617 },
+        "to": { "year": 1869 },
+        "notableLords": ["Katō Sadayasu"],
+        "note": "Twelve or thirteen generations."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1331 },
+        "type": "construction",
+        "title": "First castle",
+        "description": "Utsunomiya Toyofusa, military governor of Iyo, is said to build a castle on the hill where two rivers meet.",
+        "note": "Tradition."
+      },
+      {
+        "date": { "year": 1568 },
+        "type": "siege",
+        "title": "Surrender to the Mōri",
+        "description": "The Mōri send an army under Kobayakawa Takakage to help the Kōno. Utsunomiya Toyotsuna is shut up in his castle and in the end surrenders.",
+        "note": "The prefectural history places this in the spring, Japanese Wikipedia in the 11th month of the Japanese calendar.",
+        "conflict": {
+          "war": "Mōri expedition to Iyo",
+          "attackers": [{ "side": "Mōri and Kōno", "commanders": ["Kobayakawa Takakage"] }],
+          "defenders": [{ "side": "Utsunomiya", "commanders": ["Utsunomiya Toyotsuna"] }],
+          "outcome": "surrendered"
+        }
+      },
+      {
+        "date": { "year": 1579, "circa": true },
+        "type": "other",
+        "title": "Ōno Naoyuki rebels",
+        "description": "Naoyuki, allied with Chōsokabe Motochika, turns against the Kōno and fights them from this castle.",
+        "note": "The accounts differ on the course and on his end. None clearly says that the castle was attacked."
+      },
+      {
+        "date": { "year": 1585 },
+        "type": "change-of-control",
+        "title": "Kobayakawa Takakage",
+        "description": "In Hideyoshi’s conquest of Shikoku Naoyuki is defeated, and Takakage receives Iyo. The castle becomes a branch of Yuzuki.",
+        "note": "No assault on the castle is described."
+      },
+      {
+        "date": { "year": 1587 },
+        "type": "change-of-control",
+        "title": "Toda Katsutaka",
+        "description": "Katsutaka makes the castle his main seat. At the end of the year 西園寺公広, a former lord of the region, is lured here and dies."
+      },
+      {
+        "date": { "year": 1595 },
+        "type": "change-of-control",
+        "title": "Tōdō Takatora",
+        "description": "Takatora takes over. In 1597–98 more than a thousand captives are brought here from Korea. One of them, the scholar 姜沆, writes an account of it."
+      },
+      {
+        "date": { "year": 1609 },
+        "type": "change-of-control",
+        "title": "Wakisaka Yasuharu",
+        "description": "Yasuharu arrives. The name is thought to have changed from Ōtsu to Ōzu under him.",
+        "note": "Other views on the name exist."
+      },
+      {
+        "date": { "year": 1617 },
+        "type": "change-of-control",
+        "title": "Katō Sadayasu",
+        "description": "Sadayasu arrives from Yonago. His family stays until the end of the domains."
+      },
+      {
+        "date": { "year": 1707 },
+        "type": "disaster",
+        "title": "Hōei earthquake",
+        "description": "Many stone walls come down, among them the base of the keep."
+      },
+      {
+        "date": { "year": 1722 },
+        "type": "disaster",
+        "title": "Turret burned",
+        "description": "The South Corner turret of the third bailey burns. It is rebuilt in 1766."
+      },
+      {
+        "date": { "year": 1857 },
+        "type": "disaster",
+        "title": "Earthquake",
+        "description": "The Daidokoro and Kōran turrets are badly damaged. They are rebuilt in 1859 and 1860."
+      },
+      {
+        "date": { "year": 1888 },
+        "type": "destruction",
+        "title": "Keep taken down",
+        "description": "The decayed keep is taken down. The castle had been sold to private owners in the 1870s."
+      },
+      {
+        "date": { "year": 1906 },
+        "type": "other",
+        "title": "Town ownership",
+        "description": "The town takes over the main bailey, which becomes a park."
+      },
+      {
+        "date": { "year": 1957, "month": 6, "day": 18 },
+        "type": "designation",
+        "title": "Important Cultural Properties",
+        "description": "The four surviving turrets become Important Cultural Properties. The site has been a prefectural Historic Site since 1953."
+      },
+      {
+        "date": { "year": 2001, "endYear": 2004 },
+        "type": "reconstruction",
+        "title": "Keep rebuilt in wood",
+        "description": "The keep is rebuilt in wood, after photographs of the Meiji era and an Edo-period model. It opens in September 2004."
+      }
+    ],
+    "visiting": {
+      "access": "From Iyo-Ōzu Station (JR) about 10 min by the loop bus ぐるりんおおず to 大洲城前 and 5 min on foot, or about 30 min on foot.",
+      "openingHours": "9:00–17:00 (last entry 16:30), open all year.",
+      "admission": "Adults ¥550, junior high school age and under ¥220. With the villa Garyū Sansō (臥龍山荘) ¥880 and ¥330.",
+      "website": "https://ozucastle.jp/",
+      "stampLocation": "At the castle: ask the staff after buying a ticket (admission required since July 2026).",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Ōzu Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Czu_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大洲城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "毛利氏の伊予出兵 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E5%88%A9%E6%B0%8F%E3%81%AE%E4%BC%8A%E4%BA%88%E5%87%BA%E5%85%B5",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大野直之 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E7%9B%B4%E4%B9%8B",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大洲城の歴史 — Ōzu Castle",
+        "url": "https://ozucastle.jp/ozu_castle/history/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "史跡 — Ōzu Castle",
+        "url": "https://ozucastle.jp/ozu_castle/historic_site/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "天守復元 — Ōzu Castle",
+        "url": "https://ozucastle.jp/story/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Ōzu Castle",
+        "url": "https://ozucastle.jp/ozu_castle/guidance/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "100名城スタンプ — Ōzu Castle",
+        "url": "https://ozucastle.jp/news/1877/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大洲城 handout — Ōzu city",
+        "url": "https://www.city.ozu.ehime.jp/uploaded/attachment/20668.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (medieval volume): wars in southern Iyo",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/62/view/7858",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "愛媛県史 (early modern volume): Ōzu before the Katō",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/64/view/8047",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["important-cultural-property"]
+  },
+  {
+    "id": "083-uwajima",
+    "nicknames": [
+      { "ja": "鶴島城", "en": "Tsurushima Castle" },
+      { "ja": "板島丸串城", "en": "Itajima Marugushi Castle (older name)" }
+    ],
+    "summary": "An original keep on a hill that once stood by the sea. Tōdō Takatora built the castle in 1596–1601 with a five-sided plan. A branch of the Date of Sendai came in 1615, and about 1666 the second lord replaced the keep with a new one, seen as a sign of peaceful times. Its forerunner, Marugushi, was attacked by rebels in the winter of 1587–88 but held. The moats are all filled in now.",
+    "founded": {
+      "date": { "year": 1596 },
+      "by": "Tōdō Takatora",
+      "note": "Completed in 1601. The older castle Itajima Marugushi is recorded in 1546; tradition speaks of a fort in 941."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "original",
+        "outerStoreys": 3,
+        "innerFloors": 3,
+        "heightMetres": 15.7,
+        "note": "Built about 1666; the city says that no document settles the year. It replaced Takatora’s keep of 1601. To the shogunate the new building was reported as a repair."
+      },
+      "features": [
+        "A white keep with many gables and a large porch",
+        "The Noboritachi Gate at the southern approach, protected by the city, perhaps from the time of Takatora",
+        "A plan with five sides, which a story says a spy of the shogunate took for a square",
+        "Stone walls from Takatora to the Date",
+        "The gatehouse of the Kōri, chief retainers, moved here in 1952",
+        "An armoury of 1845, now a local museum"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Saionji clan and retainers",
+        "nameJa": "西園寺氏",
+        "from": { "year": 1546 },
+        "to": { "year": 1585 },
+        "notableLords": ["Iefuji Kenmotsu", "Saionji Nobuhisa"],
+        "note": "The first year on record."
+      },
+      {
+        "name": "Kobayakawa Takakage",
+        "nameJa": "小早川隆景",
+        "from": { "year": 1585 },
+        "to": { "year": 1587 }
+      },
+      {
+        "name": "Toda Katsutaka",
+        "nameJa": "戸田勝隆",
+        "from": { "year": 1587 },
+        "to": { "year": 1594 },
+        "note": "His main seat was Ōzu."
+      },
+      {
+        "name": "Tōdō Takatora",
+        "nameJa": "藤堂高虎",
+        "from": { "year": 1595 },
+        "to": { "year": 1608 }
+      },
+      {
+        "name": "Tomita Nobutaka",
+        "nameJa": "富田信高",
+        "from": { "year": 1608 },
+        "to": { "year": 1613 }
+      },
+      {
+        "name": "Tokugawa shogunate",
+        "nameJa": "江戸幕府",
+        "from": { "year": 1613 },
+        "to": { "year": 1615 },
+        "note": "In the care of Tōdō Takatora."
+      },
+      {
+        "name": "Date clan",
+        "nameJa": "伊達氏",
+        "from": { "year": 1615 },
+        "to": { "year": 1869 },
+        "notableLords": ["Date Hidemune", "Date Munetoshi", "Date Munenari"],
+        "note": "Nine lords. The family owned the keep again from 1889 to 1949."
+      },
+      { "name": "City of Uwajima", "nameJa": "宇和島市", "from": { "year": 1949 } }
+    ],
+    "events": [
+      {
+        "date": { "year": 1546 },
+        "type": "other",
+        "title": "First record",
+        "description": "Iefuji Kenmotsu is recorded as entering Itajima Marugushi Castle, a small hill fort."
+      },
+      {
+        "date": { "year": 1575 },
+        "type": "change-of-control",
+        "title": "Saionji Nobuhisa",
+        "description": "Nobuhisa moves in."
+      },
+      {
+        "date": { "year": 1587, "endYear": 1588 },
+        "type": "siege",
+        "title": "Uprising against the Toda",
+        "description": "A harsh land survey and tax by the new lord Toda Katsutaka set off a rising of local warriors. More than 2,000 of them attack the castles of Marugushi and Kurose (黒瀬). It is put down with the help of 土居清良.",
+        "note": "The details come largely from a war tale. Japanese Wikipedia says only that the castle was surrounded.",
+        "conflict": {
+          "war": "Uprising in Uwa",
+          "attackers": [
+            { "side": "Local warriors", "strength": "More than 2,000 (at two castles)" }
+          ],
+          "defenders": [{ "side": "Toda", "commanders": ["戸田与左衛門"] }],
+          "outcome": "held"
+        }
+      },
+      {
+        "date": { "year": 1596, "endYear": 1601 },
+        "type": "construction",
+        "title": "Present castle",
+        "description": "Tōdō Takatora builds a new castle on the hill, with a three-storey keep and moats of sea water."
+      },
+      {
+        "date": { "year": 1608 },
+        "type": "change-of-control",
+        "title": "Tomita Nobutaka",
+        "description": "Takatora moves to Ise. Nobutaka takes over, but loses the domain in 1613 after a quarrel with his brother-in-law."
+      },
+      {
+        "date": { "year": 1615 },
+        "type": "change-of-control",
+        "title": "Date Hidemune",
+        "description": "Hidemune, eldest son of Date Masamune of Sendai, becomes lord. The place is called Uwajima Castle from about this time."
+      },
+      {
+        "date": { "year": 1649 },
+        "type": "disaster",
+        "title": "Earthquake",
+        "description": "Stone walls near the main gate collapse."
+      },
+      {
+        "date": { "year": 1664, "endYear": 1671 },
+        "type": "reconstruction",
+        "title": "Present keep",
+        "description": "The second lord, Date Munetoshi, rebuilds much of the castle. The keep goes up about 1666.",
+        "note": "The dates of the work vary between 1661 and 1672."
+      },
+      {
+        "date": { "year": 1854 },
+        "type": "disaster",
+        "title": "Ansei earthquake",
+        "description": "The keep and 24 turrets are damaged, and four turrets fall. The keep is thoroughly repaired in 1860."
+      },
+      {
+        "date": { "year": 1866 },
+        "type": "other",
+        "title": "Visit of the British minister",
+        "description": "The British minister Parkes visits the castle, and British troops drill in the third bailey."
+      },
+      {
+        "date": { "year": 1900, "endYear": 1913 },
+        "type": "destruction",
+        "title": "Moats filled",
+        "description": "Moats are filled and walls, gates and turrets removed for harbour works."
+      },
+      {
+        "date": { "year": 1934, "month": 1, "day": 30 },
+        "type": "designation",
+        "title": "Keep protected",
+        "description": "The keep and the main gate become National Treasures under the law of the time. The keep is now an Important Cultural Property."
+      },
+      {
+        "date": { "year": 1937, "month": 12, "day": 24 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      },
+      {
+        "date": { "year": 1945, "month": 7, "day": 12 },
+        "type": "destruction",
+        "title": "Main gate burned",
+        "description": "The main gate burns in an American air raid."
+      },
+      {
+        "date": { "year": 1949 },
+        "type": "change-of-control",
+        "title": "Given to the city",
+        "description": "The Date give the keep and most of the hill to the city."
+      },
+      {
+        "date": { "year": 1960, "endYear": 1962 },
+        "type": "restoration",
+        "title": "Keep repaired",
+        "description": "The keep is taken apart and repaired."
+      }
+    ],
+    "visiting": {
+      "access": "About 15 min on foot from Uwajima Station (JR) to the foot of the hill, about 35 min to the keep.",
+      "openingHours": "Keep: March to October 9:00–17:00, November to February 9:00–16:00, open all year. Castle hill: from 6:00 to 18:30, November to February to 17:00.",
+      "admission": "Keep: adults ¥200, ages 65 and over ¥160, high school age and under free. The hill is free.",
+      "website": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/",
+      "stampLocation": "Inside the keep. Visitors who cannot climb the hill can ask at the tourist centre Shiroshita (シロシタ).",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Uwajima Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Uwajima_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "宇和島城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "戸田勝隆 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%94%B0%E5%8B%9D%E9%9A%86",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "宇和島城 — Uwajima city",
+        "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "概要 — Uwajima city",
+        "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/aramasi.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "城山 — Uwajima city",
+        "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujoushiro.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "天守 — Uwajima city",
+        "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujoutennsyu.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "見どころ — Uwajima city",
+        "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujoumidokoro.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "利用案内 — Uwajima city",
+        "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujouannnai3.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "100名城スタンプ — Uwajima city",
+        "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/r7-100meijyostamp.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "天守の建築年代 — Uwajima city",
+        "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/castle-tower-ehime-np.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "史跡宇和島城 preservation plan — Uwajima city",
+        "url": "https://www.city.uwajima.ehime.jp/uploaded/attachment/58943.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (early modern volume): Toda Katsutaka",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/64/view/8024",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (early modern volume): Uwajima before the Date",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/64/view/8046",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "愛媛県史 (medieval volume): wars in southern Iyo",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/62/view/7858",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "designations": ["historic-site", "important-cultural-property"]
+  },
+  {
+    "id": "084-kochi",
+    "nicknames": [{ "ja": "鷹城", "en": "Takajō (Hawk Castle)" }],
+    "summary": "The only castle in Japan where every building of the main bailey is still in place: keep, palace, gates and turrets. Yamauchi Katsutoyo began it in 1601, when he received Tosa after Sekigahara, and his family stayed for sixteen lords. Nearly all of it burned in 1727, and the keep was rebuilt in the old style by 1749. This castle never saw battle, but an earlier one on the hill, Ōtakasaka, fell in the wars of the 14th century.",
+    "founded": {
+      "date": { "year": 1601 },
+      "by": "Yamauchi Katsutoyo",
+      "note": "Completed in 1611. Ōtakasaka Castle stood on the hill in the 14th century, and Chōsokabe Motochika built here in 1588."
+    },
+    "architecture": {
+      "castleType": "hirayamajiro",
+      "keep": {
+        "status": "original",
+        "outerStoreys": 4,
+        "innerFloors": 6,
+        "heightMetres": 18.5,
+        "note": "Rebuilt after the fire of 1727 and finished in 1749, or 1747 according to Japanese Wikipedia. The official designation counts five floors."
+      },
+      "features": [
+        "The palace Kaitokukan, still joined to the keep",
+        "Fifteen Important Cultural Properties, among them the main gate, the Kurogane Gate and two long Tamon turrets",
+        "A keep and a main gate that both survive, as only at Marugame and Hirosaki",
+        "A balcony with a railing on top of the keep, said to copy Katsutoyo’s earlier castle Kakegawa",
+        "The Tsume Gate, a gate in the dry moat with a covered bridge on top",
+        "Stone spouts that throw rainwater clear of the walls",
+        "Spikes against climbers, called “ninja stoppers”",
+        "A wall of the Chōsokabe period, found under the third bailey in 2000"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Ōtakasaka clan (earlier castle)",
+        "nameJa": "大高坂氏",
+        "from": { "year": 1336 },
+        "to": { "year": 1340, "circa": true },
+        "notableLords": ["大高坂松王丸"],
+        "note": "The first year of fighting on record."
+      },
+      {
+        "name": "Chōsokabe Motochika",
+        "nameJa": "長宗我部元親",
+        "from": { "year": 1588 },
+        "to": { "year": 1591 },
+        "note": "Some think that he was here by 1585 and that work went on after 1591."
+      },
+      {
+        "name": "Yamauchi clan",
+        "nameJa": "山内氏",
+        "from": { "year": 1601 },
+        "to": { "year": 1869 },
+        "notableLords": ["Yamauchi Katsutoyo", "Yamauchi Tadayoshi", "Yamauchi Yōdō"],
+        "note": "Sixteen lords."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1336 },
+        "type": "battle",
+        "title": "Fight at Ōtakasaka Castle",
+        "description": "In the wars between the two imperial courts there is fighting at the main gate of the older castle, and later in the year around it. 大高坂松王丸 defends it for the Southern Court.",
+        "note": "From Japanese Wikipedia only. The outcome is not stated.",
+        "conflict": {
+          "war": "Wars of the Northern and Southern Courts",
+          "attackers": [{ "side": "Northern Court" }],
+          "defenders": [{ "side": "Southern Court (Ōtakasaka)", "commanders": ["大高坂松王丸"] }],
+          "outcome": "inconclusive"
+        }
+      },
+      {
+        "date": { "year": 1339, "endYear": 1340, "circa": true },
+        "type": "siege",
+        "title": "Fall of Ōtakasaka Castle",
+        "description": "Local lords of the Northern Court attack the castle. A relief army with a son of Emperor Go-Daigo camps nearby but is beaten, and the castle falls. Its lord is said to have died in the fight.",
+        "note": "From Japanese Wikipedia only, where one article gives 1341.",
+        "conflict": {
+          "war": "Wars of the Northern and Southern Courts",
+          "attackers": [{ "side": "Northern Court (lords of Tosa)", "commanders": ["細川定禅"] }],
+          "defenders": [{ "side": "Southern Court (Ōtakasaka)", "commanders": ["大高坂松王丸"] }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1588, "endYear": 1591 },
+        "type": "construction",
+        "title": "Chōsokabe Motochika",
+        "description": "Motochika moves here from Okō Castle and builds, but leaves for Urado in 1591, by tradition because of the floods.",
+        "note": "The flood story first appears in Edo-period writings."
+      },
+      {
+        "date": { "year": 1601 },
+        "type": "change-of-control",
+        "title": "Yamauchi Katsutoyo",
+        "description": "The Chōsokabe lose Tosa after Sekigahara, and Katsutoyo receives it. Their former retainers fight the handover at Urado Castle, not here."
+      },
+      {
+        "date": { "year": 1601, "endYear": 1611 },
+        "type": "construction",
+        "title": "Present castle",
+        "description": "Katsutoyo picks the hill between two rivers. He moves in on 26 September 1603, when the main and second baileys are done. The third bailey completes the castle in 1611."
+      },
+      {
+        "date": { "year": 1610 },
+        "type": "other",
+        "title": "The name Kōchi",
+        "description": "Because of the floods the name Kōchiyama, “mountain between rivers”, is written with other characters. It is later shortened to Kōchi."
+      },
+      {
+        "date": { "year": 1727 },
+        "type": "disaster",
+        "title": "Great fire",
+        "description": "A town fire burns the whole castle except the main gate."
+      },
+      {
+        "date": { "year": 1729, "endYear": 1753 },
+        "type": "reconstruction",
+        "title": "Castle rebuilt",
+        "description": "Rebuilding takes 24 years. The keep and palace are finished in 1749.",
+        "note": "Japanese Wikipedia also gives 1747 for the keep."
+      },
+      {
+        "date": { "year": 1801 },
+        "type": "restoration",
+        "title": "Main gate",
+        "description": "The main gate undergoes a major repair."
+      },
+      {
+        "date": { "year": 1873 },
+        "type": "destruction",
+        "title": "Castle abolished",
+        "description": "Everything but the main bailey and the main gate is cleared away. The grounds open as Kōchi Park in 1874."
+      },
+      {
+        "date": { "year": 1934, "month": 1, "day": 30 },
+        "type": "designation",
+        "title": "Buildings protected",
+        "description": "Fifteen structures become National Treasures under the law of the time. They are now Important Cultural Properties."
+      },
+      {
+        "date": { "year": 1948, "endYear": 1959 },
+        "type": "restoration",
+        "title": "Great repair",
+        "description": "The castle undergoes a great repair. The buildings had come through the air raid of 1945."
+      },
+      {
+        "date": { "year": 1959, "month": 6, "day": 18 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle site is designated a national Historic Site."
+      }
+    ],
+    "visiting": {
+      "access": "About 25 min on foot from Kōchi Station (JR), or about 10 min by bus to Kōchijō-mae (高知城前) and 3 min on foot.",
+      "openingHours": "Keep and palace: 9:00–17:00 (last entry 16:30). Closed 26 December to 1 January.",
+      "admission": "Ages 18 and over ¥500, younger free. With the Kōchi Castle Museum of History from ¥800.",
+      "bestSeason": "Late March for the cherry blossom, on average in full bloom on 28 March.",
+      "website": "https://kochipark.jp/kochijyo/",
+      "stampLocation": "At the ticket window of the keep, 9:00–17:00.",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Kōchi Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/K%C5%8Dchi_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高知城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "大高坂松王丸 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%AB%98%E5%9D%82%E6%9D%BE%E7%8E%8B%E4%B8%B8",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "満良親王 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%BA%80%E8%89%AF%E8%A6%AA%E7%8E%8B",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高知城 — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "歴史 — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/history/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "建築 — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/architecture/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "重要文化財 — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/important/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "見どころ — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/highlights/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "マップ — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/map/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "土佐藩主 — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/tosa-hansh/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "山内一豊 — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/katsutoyo/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "料金 — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/usage-fee/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "アクセス — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/access/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "100名城スタンプ — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/castle-stamp100/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "開花情報 — Kōchi Castle",
+        "url": "https://kochipark.jp/kochijyo/flowering-info/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "高知城 earthquake-proofing plan — Kōchi prefecture",
+        "url": "https://www.pref.kochi.lg.jp/doc/2026090300194/file_contents/file_2026982132042_1.pdf",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": ["important-cultural-property", "historic-site"]
   }
 ]
