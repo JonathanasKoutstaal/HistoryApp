@@ -2898,11 +2898,7 @@
         "conflict": {
           "war": "Anglo-Satsuma War",
           "attackers": [
-            {
-              "side": "British Royal Navy",
-              "commanders": ["Augustus Kuper"],
-              "strength": "7 ships"
-            }
+            { "side": "British Royal Navy", "commanders": ["Admiral Kuper"], "strength": "7 ships" }
           ],
           "defenders": [
             { "side": "Satsuma Domain", "commanders": ["Shimazu Mochihisa", "Shimazu Hisamitsu"] }
@@ -3071,6 +3067,251 @@
       }
     ],
     "designations": ["historic-site"]
+  },
+  {
+    "id": "098-nakijin",
+    "nicknames": [
+      { "ja": "北山城", "en": "Hokuzan Castle (Castle of the Northern Mountain)" },
+      { "ja": "今帰仁グスク", "en": "Nakijin Gusuku" }
+    ],
+    "summary": "The seat of the kings of Hokuzan, the northern of Okinawa’s three kingdoms. About 1.5 km of limestone wall runs in long curves over the hill, with cliffs on three sides. In 1416 the army of Chūzan could not break the walls until a commander inside changed sides; the last king killed him and then himself, and Hokuzan was no more. From mid-January to early February the cherry trees flower here.",
+    "founded": {
+      "date": { "year": 1300, "circa": true },
+      "by": "Unknown",
+      "note": "Excavation dates the first fort, inside a wooden palisade, to the end of the 13th century, and the first stone walls to the first half of the 14th. Legends name earlier lords."
+    },
+    "architecture": {
+      "castleType": "gusuku",
+      "keep": {
+        "status": "never-built",
+        "note": "The centre was a main hall in the main enclosure."
+      },
+      "features": [
+        "About 1,500 m of wall in unworked limestone, curved like a folding screen",
+        "The Ūshimi enclosure with the highest walls, where horses and men are said to have been trained",
+        "The main gate 平郎門, restored in 1962",
+        "The old path beside the modern steps, narrow and steep for defence",
+        "Sacred groves and a shrine of the fire god in the main enclosure",
+        "Much Chinese porcelain among the finds; the museum at the site is included in the ticket"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Kings of Hokuzan",
+        "nameJa": "北山王",
+        "from": { "year": 1322, "circa": true },
+        "to": { "year": 1416 },
+        "notableLords": ["Hanishi", "Min", "Han’anchi"],
+        "note": "The lords before them are known only from legend."
+      },
+      {
+        "name": "Ryukyu Kingdom",
+        "nameJa": "琉球王国",
+        "from": { "year": 1416 },
+        "to": { "year": 1665 },
+        "notableLords": ["Shō Chū"],
+        "note": "Royal governors of the north, from 1422 (or 1416)."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1300, "circa": true },
+        "type": "construction",
+        "title": "First fort",
+        "description": "The rocky hill is levelled, and a building goes up inside a wooden palisade. Stone walls follow in the first half of the 14th century."
+      },
+      {
+        "date": { "year": 1322, "circa": true },
+        "type": "change-of-control",
+        "title": "Hanishi, king of Hokuzan",
+        "description": "By tradition Hanishi defeats the ruling lord, a relative of his, and makes himself king.",
+        "note": "Whether the castle itself was attacked is not stated."
+      },
+      {
+        "date": { "year": 1383 },
+        "type": "other",
+        "title": "Tribute to China",
+        "description": "Hokuzan sends its first mission to the Ming court. The records of the Ming are the oldest written trace of the kingdom."
+      },
+      {
+        "date": { "year": 1416 },
+        "type": "siege",
+        "title": "Fall of Hokuzan",
+        "description": "The army of Chūzan attacks with northern lords who have changed sides. The walls hold until Gosamaru wins over the commander Motobu Teihara by a trick. King Han’anchi kills the traitor and then himself. In legend he first slashes the castle’s sacred stone and throws his sword into the river.",
+        "note": "Other sources date this 1422 or 1406.",
+        "conflict": {
+          "war": "Unification of Okinawa",
+          "attackers": [{ "side": "Chūzan", "commanders": ["Shō Hashi", "Gosamaru"] }],
+          "defenders": [{ "side": "Hokuzan", "commanders": ["Han’anchi", "Motobu Teihara"] }],
+          "outcome": "fell"
+        }
+      },
+      {
+        "date": { "year": 1422 },
+        "type": "other",
+        "title": "Governor of the north",
+        "description": "Shō Chū is sent here as the first governor. His successors live in the castle until 1665."
+      },
+      {
+        "date": { "year": 1609 },
+        "type": "destruction",
+        "title": "Satsuma invasion",
+        "description": "Troops of Satsuma land nearby and march on the castle. According to an account of the time they find it empty and set fires.",
+        "note": "Disputed. English Wikipedia speaks of an attack with heavy losses on both sides, so this record does not count it as a battle. Records say that the castle burned, but the excavations found no burnt buildings."
+      },
+      {
+        "date": { "year": 1665 },
+        "type": "other",
+        "title": "End of the castle",
+        "description": "The last governor moves to Shuri. The ruins stay a place of worship."
+      },
+      {
+        "date": { "year": 1749 },
+        "type": "other",
+        "title": "Stone inscription",
+        "description": "A prince of Nakijin sets up a stone about the governors."
+      },
+      {
+        "date": { "year": 1962 },
+        "type": "restoration",
+        "title": "Main gate",
+        "description": "The main gate is restored."
+      },
+      {
+        "date": { "year": 1972, "month": 5, "day": 15 },
+        "type": "designation",
+        "title": "Historic Site",
+        "description": "The castle becomes a national Historic Site on the day Okinawa returns to Japan. The site of Shiina Castle is added in 2010."
+      },
+      {
+        "date": { "year": 1980, "endYear": 1986 },
+        "type": "other",
+        "title": "Excavations",
+        "description": "Digs in two enclosures show four phases of building."
+      },
+      {
+        "date": { "year": 2000 },
+        "type": "designation",
+        "title": "World Heritage",
+        "description": "The castle becomes part of the World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+      }
+    ],
+    "visiting": {
+      "access": "Yanbaru Express Bus to the stop 今帰仁城跡 at the site, or bus 65 or 66 to 今帰仁城跡入口 and about 15 min on foot. By car about 2 h 45 min from Naha Airport.",
+      "openingHours": "September to April 8:00–18:00, May to August 8:00–19:00; last entry 30 min before closing. Open all year, but may close in typhoons. Museum: 9:00–17:00, closed Mondays and 29 December to 3 January (this winter 28 December 2026 to 4 January 2027).",
+      "admission": "Adults ¥1,000, high school and junior high school pupils ¥500, younger children free; museum included.",
+      "bestSeason": "Mid-January to early February for the cherry blossom.",
+      "website": "https://www.nakijinjoseki-osi.jp/",
+      "lastChecked": "2026-12-23"
+    },
+    "sources": [
+      {
+        "title": "Nakijin Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nakijin_Castle",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "今帰仁城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%B8%B0%E4%BB%81%E5%9F%8E",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "北山王国 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B1%B1%E7%8E%8B%E5%9B%BD",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "攀安知 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%94%80%E5%AE%89%E7%9F%A5",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "怕尼芝 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%80%95%E5%B0%BC%E8%8A%9D",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "北山監守 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B1%B1%E7%9B%A3%E5%AE%88",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "琉球侵攻 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%90%89%E7%90%83%E4%BE%B5%E6%94%BB",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "お知らせ — Nakijin Castle",
+        "url": "https://www.nakijinjoseki-osi.jp/",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "利用案内 — Nakijin Castle",
+        "url": "https://www.nakijinjoseki-osi.jp/information.php",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "城内案内 — Nakijin Castle",
+        "url": "https://www.nakijinjoseki-osi.jp/guidance.php",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "歴史 — Nakijin Castle",
+        "url": "https://www.nakijinjoseki-osi.jp/history.php",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "アクセス — Nakijin Castle",
+        "url": "https://www.nakijinjoseki-osi.jp/contact.php",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "今帰仁城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/heritages/detail/206873",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "今帰仁城跡 (dates) — Agency for Cultural Affairs",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3017",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "世界遺産: 今帰仁城跡 — Agency for Cultural Affairs",
+        "url": "https://online.bunka.go.jp/special_content/component/59",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "発掘調査 — Nakijin village",
+        "url": "https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/561.html",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "山北今帰仁城監守来歴碑記 — Nakijin village",
+        "url": "https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/546.html",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "今帰仁城跡 — Nakijin Tourism Association",
+        "url": "https://www.nakijinson.jp/spot.php?id=150",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Nakijin Castle — Japan Tourism Agency",
+        "url": "https://www.mlit.go.jp/tagengo-db/common/001553862.pdf",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "今帰仁城 — nippon.com",
+        "url": "https://www.nippon.com/ja/guide-to-japan/castle00147098/",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "designations": ["unesco-world-heritage", "historic-site"]
   },
   {
     "id": "099-nakagusuku",
