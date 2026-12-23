@@ -2675,6 +2675,185 @@
     "designations": ["historic-site"]
   },
   {
+    "id": "074-iwakuni",
+    "nicknames": [{ "ja": "横山城", "en": "Yokoyama Castle" }],
+    "summary": "A mountain castle that lasted only seven years. Kikkawa Hiroie, a grandson of Mōri Motonari, finished it in 1608 high above the Nishiki River, and in 1615 had to pull it down under the rule of one castle to a province. His family went on governing from a residence at the foot, near the Kintai Bridge of 1673. The keep on the mountain today dates from 1962. It stands some 50 m from the old spot, so that it can be seen from the bridge.",
+    "founded": {
+      "date": { "year": 1603 },
+      "by": "Kikkawa Hiroie",
+      "note": "Completed in 1608. The residence at the foot of the mountain was finished in 1602. English Wikipedia gives 1601 as the start."
+    },
+    "architecture": {
+      "castleType": "yamajiro",
+      "keep": {
+        "status": "concrete-reconstruction",
+        "outerStoreys": 4,
+        "innerFloors": 6,
+        "note": "Built in 1961–1962 after an Edo-period sectional drawing, about 50 m from the original site; a prefectural article calls it a mock keep. The original was pulled down in 1615. The city counts three or four storeys and four floors."
+      },
+      "features": [
+        "A keep in the “southern barbarian” style, with upper floors that jut out over the ones below",
+        "The base of the original keep, excavated in 1994 and restored in 1995–1996",
+        "A dry moat about 20 m wide and 58 m long beside the main bailey",
+        "The Nishiki River as an outer moat",
+        "The moat of the lord’s residence at the foot",
+        "The Kintai Bridge in the town below"
+      ]
+    },
+    "holders": [
+      {
+        "name": "Kikkawa clan",
+        "nameJa": "吉川氏",
+        "from": { "year": 1600 },
+        "to": { "year": 1871 },
+        "notableLords": ["Kikkawa Hiroie", "Kikkawa Tsunemasa"],
+        "note": "The mountain castle existed only until 1615. The shogunate never counted the family as daimyo; it was recognised as lord of a domain in 1868."
+      }
+    ],
+    "events": [
+      {
+        "date": { "year": 1600 },
+        "type": "change-of-control",
+        "title": "Kikkawa Hiroie",
+        "description": "After Sekigahara the Mōri keep only two provinces. Mōri Terumoto gives Iwakuni to Hiroie, who arrives the next year."
+      },
+      {
+        "date": { "year": 1602 },
+        "type": "construction",
+        "title": "Residence",
+        "description": "The residence Odoi (御土居) is finished at the foot of the mountain."
+      },
+      {
+        "date": { "year": 1603, "endYear": 1608 },
+        "type": "construction",
+        "title": "Mountain castle",
+        "description": "Hiroie plans and builds a castle on Mount Yokoyama. In 1606 some of his men are away building walls at Edo Castle."
+      },
+      {
+        "date": { "year": 1615 },
+        "type": "destruction",
+        "title": "Castle demolished",
+        "description": "The castle is pulled down under the order that allows one castle to a province. The Kikkawa rule from the residence from now on.",
+        "note": "It was the only castle in Suō. The main domain ordered it because the castle of its Chōfu branch had to go as well."
+      },
+      {
+        "date": { "year": 1638 },
+        "type": "destruction",
+        "title": "Walls broken",
+        "description": "After the Shimabara Rebellion the shogunate has the stone walls destroyed too. This is done only in part."
+      },
+      {
+        "date": { "year": 1673 },
+        "type": "other",
+        "title": "Kintai Bridge",
+        "description": "吉川広嘉 builds the bridge over the Nishiki River. It is washed away and rebuilt the next year."
+      },
+      {
+        "date": { "year": 1866 },
+        "type": "other",
+        "title": "War with the shogunate",
+        "description": "Before the war Kikkawa Tsunemasa orders a camp to be built on the castle mountain. The fighting stays at the border with Aki.",
+        "note": "It is not known whether the camp was finished."
+      },
+      {
+        "date": { "year": 1868 },
+        "type": "other",
+        "title": "Domain recognised",
+        "description": "The new government recognises Iwakuni as a domain. Tsunemasa has already died, which is kept secret."
+      },
+      {
+        "date": { "year": 1885 },
+        "type": "other",
+        "title": "Kikkō Shrine",
+        "description": "The shrine of the Kikkawa is moved to the site of the residence."
+      },
+      {
+        "date": { "year": 1961, "endYear": 1962 },
+        "type": "reconstruction",
+        "title": "New keep",
+        "description": "A concrete keep is built, paid for largely by donations, some from emigrants from Iwakuni in Hawaii."
+      },
+      {
+        "date": { "year": 1994, "endYear": 1996 },
+        "type": "restoration",
+        "title": "Old keep base",
+        "description": "The base of the original keep is excavated and restored."
+      },
+      {
+        "date": { "year": 2017, "month": 2, "day": 14 },
+        "type": "other",
+        "title": "Protected by the city",
+        "description": "The keep of 1962 becomes the city’s first “landscape-important structure”."
+      }
+    ],
+    "visiting": {
+      "access": "By bus from Iwakuni Station (JR) about 20 min, or from Shin-Iwakuni (Shinkansen) about 15 min, to Kintaikyō (錦帯橋). 10 min on foot to the ropeway, and 10 min more from its top station.",
+      "openingHours": "9:00–16:45 (last entry 16:30). Closed on days when the ropeway is inspected.",
+      "admission": "From junior high school age ¥350, elementary school pupils ¥200. Ropeway return ¥900 and ¥400. Combined ticket with the bridge ¥1,550 and ¥700.",
+      "bestSeason": "Cherry blossom and autumn leaves.",
+      "website": "https://kankou.iwakuni-city.net/iwakunijyo.html",
+      "lastChecked": "2026-12-22"
+    },
+    "sources": [
+      {
+        "title": "Iwakuni Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iwakuni_Castle",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩国城 — Wikipedia (Japanese)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E5%9F%8E",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "日本100名城一覧 — Japan Castle Foundation",
+        "url": "https://jokaku.jp/business/great-castles/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩国城 — Iwakuni city tourism (archived copy)",
+        "url": "https://kankou.iwakuni-city.net/iwakunijyo.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "おもしろ山口学: 岩国城 — Yamaguchi prefecture (archived copy)",
+        "url": "https://happiness-yamaguchi.pref.yamaguchi.lg.jp/kiralink/202206/yamaguchigaku/index.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "おもしろ山口学: 岩国城下町 — Yamaguchi prefecture (archived copy)",
+        "url": "https://happiness-yamaguchi.pref.yamaguchi.lg.jp/kiralink/202205/yamaguchigaku/index.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "景観重要建造物 — Iwakuni city",
+        "url": "https://www.city.iwakuni.lg.jp/site/keikan-keikaku/18334.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "錦帯橋の歴史 — Iwakuni city",
+        "url": "https://kintaikyo.iwakuni-city.net/history/history1.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩国城 — Yamaguchi prefecture tourism",
+        "url": "https://yamaguchi-tourism.jp/spot/detail_11341.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩国城ロープウエー — Yamaguchi prefecture tourism",
+        "url": "https://yamaguchi-tourism.jp/spot/detail_11254.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "title": "岩国城への登城 — Yamaguchi prefecture tourism",
+        "url": "https://yamaguchi-tourism.jp/blog/detail_447.html",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "designations": []
+  },
+  {
     "id": "075-hagi",
     "nicknames": [{ "ja": "指月城", "en": "Shizuki Castle" }],
     "summary": "The seat of the Mōri after their defeat at Sekigahara had cost them most of their lands. Mōri Terumoto built it in 1604–1608 at the foot of Mount Shizuki, with the sea on three sides and a second castle on the summit. It was never attacked. In 1863 the lord moved to Yamaguchi, and in 1874 everything was pulled down; the bare base of the keep is still there. With the castle town it has been World Heritage since 2015.",
