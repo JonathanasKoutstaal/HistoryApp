@@ -121,7 +121,7 @@ const MANUAL_LOCATIONS: Record<string, { lat: number; lng: number; reason: strin
 // Settings
 // ---------------------------------------------------------------------------
 
-const USER_AGENT = 'HistoryAppCastleImport/0.1 (personal project; Wikidata/Commons import script)';
+const USER_AGENT = 'castle-data-import/0.1';
 const LIST_ITEM = 'Q1139439'; // 100 Fine Castles of Japan (日本100名城)
 const LIST_ARTICLE = '日本100名城';
 const THUMB_WIDTH = 1280;
