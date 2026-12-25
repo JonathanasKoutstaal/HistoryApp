@@ -2032,7 +2032,7 @@
     "events": [
       {
         "date": { "year": 1619 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Mizuno Katsunari",
         "description": "Fukushima Masanori has been stripped of his lands. Katsunari receives Bingo-Fukuyama, with the task of keeping an eye on the western lords."
       },
@@ -2713,7 +2713,7 @@
     "events": [
       {
         "date": { "year": 1600 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Kikkawa Hiroie",
         "description": "After Sekigahara the Mōri keep only two provinces. Mōri Terumoto gives Iwakuni to Hiroie, who arrives the next year."
       },
