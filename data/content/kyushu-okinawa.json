@@ -46,7 +46,7 @@
     "events": [
       {
         "date": { "year": 1600 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "The Kuroda receive Chikuzen",
         "description": "After Sekigahara Kuroda Nagamasa is moved here from Nakatsu. He first lives in Najima Castle, which is too cramped for a castle town."
       },
@@ -1389,7 +1389,7 @@
     "events": [
       {
         "date": { "year": 1616 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Matsukura Shigemasa",
         "description": "Shigemasa receives Shimabara as a reward for his service at Osaka. He first lives in the old castle Hinoe."
       },
@@ -3390,7 +3390,7 @@
       },
       {
         "date": { "year": 1470, "circa": true },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Estate of the crown prince",
         "description": "The castle and district become the estate of the crown prince, who bears the title Prince of Nakagusuku."
       },
