@@ -404,7 +404,8 @@
         "date": { "year": 1875 },
         "type": "destruction",
         "title": "Buildings sold",
-        "description": "All buildings except the keep are sold and pulled down. The keep too is sold, for 180 yen, but the farmer 勝部本右衛門 and the former samurai 高城権八 raise the money to save it."
+        "description": "All buildings except the keep are sold and pulled down. The keep too is sold, for 180 yen, but the farmer Katsube Motoemon and the former samurai Takagi Gonpachi raise the money to save it.",
+        "note": "The former samurai’s name is spelled 高城 or 高木."
       },
       {
         "date": { "year": 1894 },
@@ -533,6 +534,11 @@
         "title": "松江城天守の国宝指定 — Shimane prefecture",
         "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/event/kokuhou/",
         "accessed": "2026-12-22"
+      },
+      {
+        "title": "季刊誌 (2025-01, Matsue Castle) — JW Center",
+        "url": "https://jwnet.or.jp/info/kikansi/assets/files/kikansi_202501_h2.pdf",
+        "accessed": "2026-12-25"
       }
     ],
     "designations": ["national-treasure", "historic-site"]
@@ -1177,7 +1183,7 @@
         "date": { "year": 2024, "month": 7, "day": 15 },
         "type": "disaster",
         "title": "Rain damage",
-        "description": "Heavy rain brings down the wall of the turret site 長柄櫓. Repairs follow."
+        "description": "Heavy rain brings down the wall of a turret site (長柄櫓). Repairs follow."
       }
     ],
     "visiting": {
@@ -1407,7 +1413,7 @@
         "note": "One account places this in 1568.",
         "conflict": {
           "attackers": [
-            { "side": "Mimura and Mōri", "commanders": ["Mimura Motochika", "毛利元清"] }
+            { "side": "Mimura and Mōri", "commanders": ["Mimura Motochika", "Mōri Motokiyo"] }
           ],
           "defenders": [{ "side": "Shō", "commanders": ["Shō Takasuke"] }],
           "outcome": "fell"
@@ -1635,7 +1641,7 @@
         "date": { "year": 1971 },
         "type": "other",
         "title": "Recognised as a fortress",
-        "description": "After a forest fire the researcher 高橋護 finds the row of stones and a water gate and sees that this was a fortress."
+        "description": "After a forest fire the researcher Takahashi (高橋護) finds the row of stones and a water gate and sees that this was a fortress."
       },
       {
         "date": { "year": 1978 },
@@ -1838,7 +1844,7 @@
         "date": { "year": 1603 },
         "type": "change-of-control",
         "title": "Ikeda clan",
-        "description": "The castle goes to the Ikeda. Under 池田忠雄, lord in 1615–1632, it reaches its final form."
+        "description": "The castle goes to the Ikeda. Under Ikeda Tadao, lord in 1615–1632, it reaches its final form."
       },
       {
         "date": { "year": 1632 },
@@ -2076,9 +2082,9 @@
         "note": "The first attack on the castle since it was built. A city history calls it a bloodless opening.",
         "conflict": {
           "war": "Boshin War",
-          "attackers": [{ "side": "New government (Chōshū)", "commanders": ["杉孫七郎"] }],
+          "attackers": [{ "side": "New government (Chōshū)", "commanders": ["Sugi Magoshichirō"] }],
           "defenders": [
-            { "side": "Fukuyama Domain (Abe)", "commanders": ["関藤藤陰", "三浦義建"] }
+            { "side": "Fukuyama Domain (Abe)", "commanders": ["Sekitō Tōin", "Miura Yoshitatsu"] }
           ],
           "outcome": "surrendered"
         }
@@ -2272,7 +2278,7 @@
         "date": { "year": 1336 },
         "type": "other",
         "title": "The Mōri come to Yoshida",
-        "description": "毛利時親 enters Yoshida. The first castle is built on a spur of the mountain some time after."
+        "description": "Mōri Tokichika enters Yoshida. The first castle is built on a spur of the mountain some time after."
       },
       {
         "date": { "year": 1523 },
@@ -2746,7 +2752,7 @@
         "date": { "year": 1673 },
         "type": "other",
         "title": "Kintai Bridge",
-        "description": "吉川広嘉 builds the bridge over the Nishiki River. It is washed away and rebuilt the next year."
+        "description": "Kikkawa Hiroyoshi builds the bridge over the Nishiki River. It is washed away and rebuilt the next year."
       },
       {
         "date": { "year": 1866 },
@@ -3974,7 +3980,9 @@
         "note": "The sources say “attacked”, “captured” or “occupied”; one gives 1341.",
         "conflict": {
           "war": "Wars of the Northern and Southern Courts",
-          "attackers": [{ "side": "Southern Court", "commanders": ["忽那義範", "土居通世"] }],
+          "attackers": [
+            { "side": "Southern Court", "commanders": ["Kutsuna Yoshinori", "Doi (土居通世)"] }
+          ],
           "defenders": [{ "side": "Kōno (Northern Court)", "commanders": ["Kōno Michimori"] }],
           "outcome": "inconclusive"
         }
@@ -3995,7 +4003,7 @@
         "conflict": {
           "war": "Wars of the Northern and Southern Courts",
           "attackers": [{ "side": "Kōno", "commanders": ["Kōno Michitaka"] }],
-          "defenders": [{ "side": "Hosokawa", "commanders": ["細川天竺禅門"] }],
+          "defenders": [{ "side": "Hosokawa", "commanders": ["Hosokawa (細川天竺禅門)"] }],
           "outcome": "fell"
         }
       },
@@ -4024,7 +4032,7 @@
           "defenders": [
             {
               "side": "Kōno Michinao and the Murakami",
-              "commanders": ["Kōno Michinao (弾正少弼通直)", "村上通康"]
+              "commanders": ["Kōno Michinao (the earlier lord of that name)", "Murakami Michiyasu"]
             }
           ],
           "outcome": "fell"
@@ -4045,7 +4053,7 @@
               "strength": "About 30,000"
             }
           ],
-          "defenders": [{ "side": "Kōno", "commanders": ["Kōno Michinao (牛福丸)"] }],
+          "defenders": [{ "side": "Kōno", "commanders": ["Kōno Michinao (the last lord)"] }],
           "outcome": "surrendered"
         }
       },
@@ -4494,7 +4502,7 @@
         "nameJa": "大野氏",
         "from": { "year": 1568 },
         "to": { "year": 1585 },
-        "notableLords": ["大野直昌", "Ōno Naoyuki"],
+        "notableLords": ["Ōno Naoshige", "Ōno Naoyuki"],
         "note": "The sources differ on who held the castle in these years."
       },
       {
@@ -4570,13 +4578,13 @@
         "date": { "year": 1587 },
         "type": "change-of-control",
         "title": "Toda Katsutaka",
-        "description": "Katsutaka makes the castle his main seat. At the end of the year 西園寺公広, a former lord of the region, is lured here and dies."
+        "description": "Katsutaka makes the castle his main seat. At the end of the year Saionji Kinhiro, a former lord of the region, is lured here and dies."
       },
       {
         "date": { "year": 1595 },
         "type": "change-of-control",
         "title": "Tōdō Takatora",
-        "description": "Takatora takes over. In 1597–98 more than a thousand captives are brought here from Korea. One of them, the scholar 姜沆, writes an account of it."
+        "description": "Takatora takes over. In 1597–98 more than a thousand captives are brought here from Korea. One of them, the scholar Gang Hang (姜沆), writes an account of it."
       },
       {
         "date": { "year": 1609 },
@@ -4809,14 +4817,14 @@
         "date": { "year": 1587, "endYear": 1588 },
         "type": "siege",
         "title": "Uprising against the Toda",
-        "description": "A harsh land survey and tax by the new lord Toda Katsutaka set off a rising of local warriors. More than 2,000 of them attack the castles of Marugushi and Kurose (黒瀬). It is put down with the help of 土居清良.",
+        "description": "A harsh land survey and tax by the new lord Toda Katsutaka set off a rising of local warriors. More than 2,000 of them attack the castles of Marugushi and Kurose (黒瀬). It is put down with the help of Doi Kiyoyoshi.",
         "note": "The details come largely from a war tale. Japanese Wikipedia says only that the castle was surrounded.",
         "conflict": {
           "war": "Uprising in Uwa",
           "attackers": [
             { "side": "Local warriors", "strength": "More than 2,000 (at two castles)" }
           ],
-          "defenders": [{ "side": "Toda", "commanders": ["戸田与左衛門"] }],
+          "defenders": [{ "side": "Toda", "commanders": ["Toda (戸田与左衛門)"] }],
           "outcome": "held"
         }
       },
@@ -5027,7 +5035,7 @@
         "nameJa": "大高坂氏",
         "from": { "year": 1336 },
         "to": { "year": 1340, "circa": true },
-        "notableLords": ["大高坂松王丸"],
+        "notableLords": ["Ōtakasaka Matsuōmaru"],
         "note": "The first year of fighting on record."
       },
       {
@@ -5051,12 +5059,14 @@
         "date": { "year": 1336 },
         "type": "battle",
         "title": "Fight at Ōtakasaka Castle",
-        "description": "In the wars between the two imperial courts there is fighting at the main gate of the older castle, and later in the year around it. 大高坂松王丸 defends it for the Southern Court.",
+        "description": "In the wars between the two imperial courts there is fighting at the main gate of the older castle, and later in the year around it. Ōtakasaka Matsuōmaru defends it for the Southern Court.",
         "note": "From Japanese Wikipedia only. The outcome is not stated.",
         "conflict": {
           "war": "Wars of the Northern and Southern Courts",
           "attackers": [{ "side": "Northern Court" }],
-          "defenders": [{ "side": "Southern Court (Ōtakasaka)", "commanders": ["大高坂松王丸"] }],
+          "defenders": [
+            { "side": "Southern Court (Ōtakasaka)", "commanders": ["Ōtakasaka Matsuōmaru"] }
+          ],
           "outcome": "inconclusive"
         }
       },
@@ -5068,8 +5078,12 @@
         "note": "From Japanese Wikipedia only, where one article gives 1341.",
         "conflict": {
           "war": "Wars of the Northern and Southern Courts",
-          "attackers": [{ "side": "Northern Court (lords of Tosa)", "commanders": ["細川定禅"] }],
-          "defenders": [{ "side": "Southern Court (Ōtakasaka)", "commanders": ["大高坂松王丸"] }],
+          "attackers": [
+            { "side": "Northern Court (lords of Tosa)", "commanders": ["Hosokawa Jōzen"] }
+          ],
+          "defenders": [
+            { "side": "Southern Court (Ōtakasaka)", "commanders": ["Ōtakasaka Matsuōmaru"] }
+          ],
           "outcome": "fell"
         }
       },

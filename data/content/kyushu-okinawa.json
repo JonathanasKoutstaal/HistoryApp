@@ -92,7 +92,7 @@
           "attackers": [
             {
               "side": "Former Fukuoka samurai",
-              "commanders": ["越智彦四郎", "武部小四郎"],
+              "commanders": ["Ochi Hikoshirō", "Takebe Koshirō"],
               "strength": "Just under 500 in all"
             }
           ],
@@ -253,7 +253,7 @@
     "founded": {
       "date": { "year": 665 },
       "by": "Yamato court",
-      "note": "Recorded in the Nihon Shoki. The nobles 憶礼福留 and 四比福夫 from Baekje were sent to build it."
+      "note": "Recorded in the Nihon Shoki. The nobles Okurai Fukuru and Shihi Fukubu from Baekje were sent to build it."
     },
     "architecture": {
       "castleType": "kodai-sanjo",
@@ -490,7 +490,7 @@
         "date": { "year": 1592, "month": 5, "day": 12 },
         "type": "other",
         "title": "First invasion of Korea",
-        "description": "The first troops, under Konishi Yukinaga and 宗義智, sail for Korea. Japanese Wikipedia puts the invasion army at 158,000 men in nine corps.",
+        "description": "The first troops, under Konishi Yukinaga and Sō Yoshitoshi, sail for Korea. Japanese Wikipedia puts the invasion army at 158,000 men in nine corps.",
         "note": "Other figures are higher: an old chronicle counts more than 200,000 sent and 100,000 kept at Nagoya."
       },
       {
@@ -1008,7 +1008,7 @@
           "defenders": [
             {
               "side": "Imperial Japanese Army (Kumamoto garrison)",
-              "commanders": ["山川浩"],
+              "commanders": ["Yamakawa Hiroshi"],
               "strength": "332"
             }
           ],
@@ -1344,9 +1344,9 @@
         "High stone walls with many folds, from which attackers could be shot at from the side",
         "Turret bases at regular distances along the whole outer wall; 49 turrets by one count",
         "A main bailey in its own moat, once joined to the second by a single roofed bridge",
-        "Three rebuilt turrets, one with works of the sculptor 北村西望",
+        "Three rebuilt turrets, one with works of the sculptor Kitamura Seibō",
         "A museum on the Christian history of the region in the keep",
-        "The building 御馬見所 of the late Edo period, moved here from the third bailey"
+        "A horse-viewing building (御馬見所) of the late Edo period, moved here from the third bailey"
       ]
     },
     "holders": [
@@ -1565,7 +1565,7 @@
   {
     "id": "092-kumamoto",
     "nicknames": [{ "ja": "銀杏城", "en": "Ginkgo Castle (Ginnan-jō)" }],
-    "summary": "Built by Katō Kiyomasa around 1600, Kumamoto is famous for its steep, curving musha-gaeshi stone walls. In 1877 its government garrison held out against Saigō Takamori's Satsuma army, although the keep and palace had burned at the start of the siege. The keep, rebuilt in concrete in 1960, was badly damaged in the 2016 Kumamoto earthquakes and reopened in 2021; full repair of the castle is expected to take until 2052.",
+    "summary": "Built by Katō Kiyomasa around 1600, Kumamoto is famous for its steep, curving musha-gaeshi stone walls. In 1877 its government garrison held out against Saigō Takamori's Satsuma army, although the keep and palace had burned at the start of the siege. The keep, rebuilt in concrete in 1960, was badly damaged in the 2016 Kumamoto earthquakes and reopened in 2021. Full repair was expected to take until 2052, before another earthquake damaged the walls in July 2026.",
     "founded": {
       "date": { "year": 1469, "circa": true },
       "by": "Ideta Hidenobu",
@@ -1748,8 +1748,23 @@
         "type": "other",
         "title": "Repair schedule extended",
         "description": "The target for completing repairs to the whole castle is pushed back 15 years, to 2052."
+      },
+      {
+        "date": { "year": 2026, "month": 7, "day": 28 },
+        "type": "disaster",
+        "title": "Another earthquake",
+        "description": "Stone walls collapse again and plaster falls from the walls of the Honmaru Goten. The top floor of the keep is unharmed. The castle closes and reopens to visitors on 13 August.",
+        "note": "NHK reported collapsed walls in 28 places; later reports give higher numbers."
       }
     ],
+    "visiting": {
+      "access": "By the castle loop bus “Shiromegurin” from Kumamoto Station. A free shuttle links Sakuranobaba Jōsaien, the south entrance and the Ninomaru car park.",
+      "openingHours": "9:00–17:00 (last entry 16:00); July and August 9:00–19:00 (last entry 18:00). Closed 29 December. On weekdays only the south entrance is open. The north entrance is to be closed from 12 January to 19 March 2027 for work on the walls.",
+      "admission": "Adults (from high school) ¥800, school children up to 15 ¥300, younger children free. Free on 1 January.",
+      "website": "https://castle.kumamoto-guide.jp/",
+      "stampLocation": "At the south ticket office; also at the north ticket office on Saturdays, Sundays and public holidays.",
+      "lastChecked": "2026-12-25"
+    },
     "sources": [
       {
         "title": "Kumamoto Castle — Wikipedia",
@@ -1760,6 +1775,46 @@
         "title": "熊本城 — Wikipedia (Japanese)",
         "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
         "accessed": "2026-12-05"
+      },
+      {
+        "title": "観覧案内 — Kumamoto Castle (official site)",
+        "url": "https://castle.kumamoto-guide.jp/info/",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Access — Kumamoto Castle (official site)",
+        "url": "https://castle.kumamoto-guide.jp/en/access/",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "スタンプの設置場所変更について (2026-05-01) — Kumamoto Castle (official site)",
+        "url": "https://castle.kumamoto-guide.jp/news/detail/1410",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "年末年始の開園について (2026-12-16) — Kumamoto Castle (official site)",
+        "url": "https://castle.kumamoto-guide.jp/news/detail/1504",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "園路（北口券売所方向）の通行止めについて (2026-12-15) — Kumamoto Castle (official site)",
+        "url": "https://castle.kumamoto-guide.jp/news/detail/1506",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "わくわく座で熊本城の見どころを解説しています (earthquake date) — Kumamoto Castle (official site)",
+        "url": "https://castle.kumamoto-guide.jp/news/detail/1497",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "熊本城13日から公開 (2026-08-12) — KAB",
+        "url": "https://www.kab.co.jp/news/article/16804445",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "熊本城 石垣の崩落 28か所で確認 — NHK",
+        "url": "https://news.web.nhk/newsweb/na/na-k10015189231000",
+        "accessed": "2026-12-25"
       }
     ]
   },
@@ -1801,7 +1856,7 @@
           "Sagara Yoshishige",
           "Sagara Yoshiharu",
           "Sagara Yorifusa",
-          "相良頼寛"
+          "Sagara Yorihiro"
         ],
         "note": "From 1199 or 1205; one family for 35 or 37 generations, depending on the source."
       }
@@ -1818,7 +1873,7 @@
         "date": { "year": 1470, "circa": true },
         "type": "construction",
         "title": "Rebuilt",
-        "description": "The castle is rebuilt under 相良為続."
+        "description": "The castle is rebuilt under Sagara Tametsugu."
       },
       {
         "date": { "year": 1526 },
@@ -1892,10 +1947,10 @@
           "attackers": [
             {
               "side": "Imperial Japanese Army",
-              "commanders": ["山田 (major-general)", "山地 (lieutenant colonel)"]
+              "commanders": ["Yamada Akiyoshi (major-general)", "Yamaji (山地, lieutenant colonel)"]
             }
           ],
-          "defenders": [{ "side": "Satsuma army", "commanders": ["村田新八"] }],
+          "defenders": [{ "side": "Satsuma army", "commanders": ["Murata Shinpachi"] }],
           "outcome": "fell"
         }
       },
@@ -2308,7 +2363,7 @@
         "nameJa": "中川氏",
         "from": { "year": 1594 },
         "to": { "year": 1871 },
-        "notableLords": ["Nakagawa Hidenari", "中川久清", "中川久貞"],
+        "notableLords": ["Nakagawa Hidenari", "Nakagawa Hisakiyo", "Nakagawa Hisasada"],
         "note": "Thirteen lords."
       }
     ],
@@ -2338,7 +2393,7 @@
           "attackers": [
             {
               "side": "Shimazu clan",
-              "commanders": ["Shimazu Yoshihiro", "新納忠元"],
+              "commanders": ["Shimazu Yoshihiro", "Niiro Tadamoto"],
               "strength": "Over 30,000"
             }
           ],
@@ -2568,7 +2623,7 @@
         "nameJa": "島津氏",
         "from": { "year": 1577 },
         "to": { "year": 1588 },
-        "notableLords": ["上原尚近"]
+        "notableLords": ["Uehara Naochika"]
       },
       {
         "name": "Itō clan (again)",
@@ -2614,7 +2669,7 @@
           "war": "Itō–Shimazu war",
           "attackers": [{ "side": "Itō clan", "commanders": ["Itō Yoshisuke"] }],
           "defenders": [
-            { "side": "Shimazu clan", "commanders": ["島津忠広", "Shimazu Tadachika"] }
+            { "side": "Shimazu clan", "commanders": ["Shimazu Tadahiro", "Shimazu Tadachika"] }
           ],
           "outcome": "inconclusive"
         }
@@ -2843,7 +2898,7 @@
     },
     "holders": [
       {
-        "name": "上山 clan (hill fort)",
+        "name": "Lords of the earlier hill fort",
         "nameJa": "上山氏",
         "from": { "year": 1300, "circa": true },
         "note": "About the end of the Kamakura period."
@@ -3089,7 +3144,7 @@
       "features": [
         "About 1,500 m of wall in unworked limestone, curved like a folding screen",
         "The Ūshimi enclosure with the highest walls, where horses and men are said to have been trained",
-        "The main gate 平郎門, restored in 1962",
+        "The main gate, Heirōmon (平郎門), restored in 1962",
         "The old path beside the modern steps, narrow and steep for defence",
         "Sacred groves and a shrine of the fire god in the main enclosure",
         "Much Chinese porcelain among the finds; the museum at the site is included in the ticket"
@@ -3309,6 +3364,11 @@
         "title": "今帰仁城 — nippon.com",
         "url": "https://www.nippon.com/ja/guide-to-japan/castle00147098/",
         "accessed": "2026-12-23"
+      },
+      {
+        "title": "Nakijin Castle Ruins (R1-00833) — Japan Tourism Agency",
+        "url": "https://www.mlit.go.jp/tagengo-db/R1-00833.html",
+        "accessed": "2026-12-25"
       }
     ],
     "designations": ["unesco-world-heritage", "historic-site"]
@@ -3636,11 +3696,11 @@
           "attackers": [
             {
               "side": "Shimazu clan (Satsuma)",
-              "commanders": ["Kabayama Hisataka", "平田増宗"],
+              "commanders": ["Kabayama Hisataka", "Hirata Masumune"],
               "strength": "About 3,000"
             }
           ],
-          "defenders": [{ "side": "Ryukyu Kingdom", "commanders": ["Shō Nei", "山崎二休"] }],
+          "defenders": [{ "side": "Ryukyu Kingdom", "commanders": ["Shō Nei", "Yamazaki Nikyū"] }],
           "outcome": "surrendered"
         }
       },
