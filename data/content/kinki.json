@@ -513,7 +513,7 @@
       },
       {
         "date": { "year": 1560 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Azai Nagamasa",
         "description": "Nagamasa defeats the Rokkaku in battle, and his father Hisamasa retires in his favour."
       },
@@ -2129,7 +2129,8 @@
         "date": { "year": 1580 },
         "type": "change-of-control",
         "title": "End of the Otagaki",
-        "description": "The Otagaki have come back while Hidenaga was away. When he returns with 6,400 men they surrender without much resistance."
+        "description": "The Otagaki have come back while Hidenaga was away. When he returns with 6,400 men they surrender without much resistance.",
+        "note": "Asago city’s castle page says that the castle fell."
       },
       {
         "date": { "year": 1585 },

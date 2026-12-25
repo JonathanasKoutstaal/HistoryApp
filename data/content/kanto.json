@@ -1542,7 +1542,7 @@
       },
       {
         "date": { "year": 1610 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Doi Toshikatsu becomes lord",
         "description": "Doi Toshikatsu, who becomes a senior councillor of the shogunate the same year, receives the Sakura Domain."
       },
@@ -2265,7 +2265,7 @@
       },
       {
         "date": { "year": 1868 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Boshin War",
         "description": "Ōkubo Tadanori lets the imperial army pass through Odawara without resistance."
       },

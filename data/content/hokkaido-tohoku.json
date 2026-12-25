@@ -937,7 +937,7 @@
       },
       {
         "date": { "year": 1590 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Under the Sannohe Nanbu",
         "description": "After the Odawara campaign, Toyotomi Hideyoshi confirms Nanbu Nobunao of the Sannohe Nanbu in seven districts, and the Ne Nanbu become his retainers."
       },
@@ -1603,7 +1603,7 @@
       },
       {
         "date": { "year": 1868 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Sendai surrenders",
         "description": "In the Boshin War, Date Yoshikuni leads the Ōuetsu alliance of northern domains, then the Sendai Domain surrenders to the new government. The castle itself is never attacked."
       },
@@ -2103,7 +2103,7 @@
       },
       {
         "date": { "year": 1570 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Mogami Yoshiaki becomes lord",
         "description": "After a quarrel with his father, Mogami Yoshimori, Yoshiaki succeeds as head of the clan and lord of Yamagata."
       },
@@ -3089,7 +3089,7 @@
       },
       {
         "date": { "year": 1783 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Matsudaira Sadanobu becomes lord",
         "description": "Matsudaira Sadanobu, later known for the Kansei Reforms, succeeds as lord of Shirakawa and rules until 1812."
       },

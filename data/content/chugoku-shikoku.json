@@ -2038,7 +2038,7 @@
     "events": [
       {
         "date": { "year": 1619 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Mizuno Katsunari",
         "description": "Fukushima Masanori has been stripped of his lands. Katsunari receives Bingo-Fukuyama, with the task of keeping an eye on the western lords."
       },
@@ -2282,7 +2282,7 @@
       },
       {
         "date": { "year": 1523 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Mōri Motonari",
         "description": "Motonari becomes head of the clan and enters the castle."
       },
@@ -2329,7 +2329,7 @@
       },
       {
         "date": { "year": 1591 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Move to Hiroshima",
         "description": "Terumoto moves to Hiroshima Castle, and Kōriyama loses its role.",
         "note": "A letter of 1594 shows that it was still kept up."
@@ -2719,7 +2719,7 @@
     "events": [
       {
         "date": { "year": 1600 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Kikkawa Hiroie",
         "description": "After Sekigahara the Mōri keep only two provinces. Mōri Terumoto gives Iwakuni to Hiroie, who arrives the next year."
       },
@@ -3788,7 +3788,7 @@
       },
       {
         "date": { "year": 1608 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Takatora moves away",
         "description": "Takatora receives Iga and Ise. Takayoshi stays behind at Imabari.",
         "note": "Other sources give 1609."
@@ -4809,7 +4809,7 @@
       },
       {
         "date": { "year": 1575 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Saionji Nobuhisa",
         "description": "Nobuhisa moves in."
       },

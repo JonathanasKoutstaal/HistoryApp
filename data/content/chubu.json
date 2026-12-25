@@ -2226,7 +2226,7 @@
       },
       {
         "date": { "year": 1548 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Kenshin becomes lord",
         "description": "Nagao Kagetora, later called Uesugi Kenshin, succeeds his brother Harukage and enters the castle.",
         "note": "The sources give the last month of the Japanese year, which may fall in early 1549."
@@ -3420,7 +3420,7 @@
         "date": { "year": 1574 },
         "type": "siege",
         "title": "Taken by an uprising",
-        "description": "A rising led by Tomita Nagashige surrounds Ichijōdani and kills Nobunaga’s governor Katsurada Nagatoshi and his family..",
+        "description": "A rising led by Tomita Nagashige surrounds Ichijōdani and kills Nobunaga’s governor Katsurada Nagatoshi and his family.",
         "conflict": {
           "war": "Echizen uprising",
           "attackers": [
@@ -4016,7 +4016,7 @@
       },
       {
         "date": { "year": 1576 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Handed to Nobutada",
         "description": "Nobunaga gives the castle to his heir Nobutada and moves to Azuchi."
       },
