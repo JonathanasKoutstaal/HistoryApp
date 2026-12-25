@@ -232,7 +232,7 @@
         "note": "Disputed. The large stone keep base survives, but Yamanashi prefecture’s 2017 review found no direct evidence that a keep stood on it, and a visitor in 1706 wrote that there was none. Gold-leaf roof tiles found on the site suggest one may have stood for a time. English Wikipedia describes a four-storey black keep."
       },
       "features": [
-        "On Ichijō-Koyama, a hill cut off from Mount Atago by the stream 藤川",
+        "On Ichijō-Koyama, a hill cut off from Mount Atago by a stream",
         "Stone walls of roughly stacked local stone, up to about 17 m high",
         "The Inari turret, a two-storey turret rebuilt in wood in 2004, with an exhibition inside",
         "The Kurogane (iron) gate of the main bailey, a two-storey gatehouse rebuilt in wood in 2013",
@@ -630,7 +630,7 @@
         "type": "construction",
         "title": "New palace",
         "description": "A new residence is built outside the castle for a lady of the Sanada family; it survives as the Sanada Residence.",
-        "note": "The sources name her as 貞松院."
+        "note": "The sources name her as Teishōin (貞松院)."
       },
       {
         "date": { "year": 1872 },

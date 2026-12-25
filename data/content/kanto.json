@@ -1531,7 +1531,7 @@
         "type": "construction",
         "title": "Kashima Mikitane's castle",
         "description": "On the orders of Chiba Chikatane, lord of Moto-Sakura Castle, Kashima Mikitane begins building a castle on the Kashima plateau. Work stops when Chikatane is assassinated, and a second attempt under Chiba Kunitane stops when he too is killed.",
-        "note": "Traditional account, dated to the Tenbun era: 1532–1552 according to Sakura city, 1532–1555 according to the Japan Castle Foundation. One list in Japanese Wikipedia names the builder 鹿島親幹 instead."
+        "note": "Traditional account, dated to the Tenbun era: 1532–1552 according to Sakura city, 1532–1555 according to the Japan Castle Foundation. One list in Japanese Wikipedia names the builder with different characters (鹿島親幹)."
       },
       {
         "date": { "year": 1585 },
@@ -2008,7 +2008,7 @@
         "type": "siege",
         "title": "Fall of Hachiōji Castle",
         "description": "With Ujiteru and his main retainers at Odawara, the unfinished castle is attacked at night in thick fog from the front and the rear. Uesugi troops find a hidden path and take an enclosure from behind, and the castle falls before nightfall. Toyotomi commanders recorded it as one of the fiercest assaults of the campaign.",
-        "note": "The 23rd day of the 6th month in the Japanese calendar; English Wikipedia writes this as 23 June. Japanese Wikipedia also names Sanada Masayuki among the attackers, and names the defending commanders as 横地監物吉信 (the castellan), 中山勘解由家範 and 近藤出羽守綱秀. It is said that women of the castle, among them Ujiteru's wife, killed themselves by the waterfall below the residence.",
+        "note": "The 23rd day of the 6th month in the Japanese calendar; English Wikipedia writes this as 23 June. Japanese Wikipedia also names Sanada Masayuki among the attackers, and names the defending commanders as Yokochi Yoshinobu (the castellan), Nakayama Ienori and Kondō Tsunahide. It is said that women of the castle, among them Ujiteru's wife, killed themselves by the waterfall below the residence.",
         "conflict": {
           "war": "Toyotomi Hideyoshi's unification of Japan",
           "attackers": [
@@ -2300,6 +2300,15 @@
         "description": "The keep is renovated and strengthened against earthquakes between July 2015 and April 2016."
       }
     ],
+    "visiting": {
+      "access": "10 min on foot from Odawara Station.",
+      "openingHours": "Keep: 9:00–17:00 (last entry 16:30). Closed on the second Wednesday of December and on 31 December; normally also on 1 January.",
+      "admission": "Keep and SAMURAI Museum: adults ¥1,000, school children up to 15 ¥300.",
+      "bestSeason": "Plum blossom from late January to late February; most cherry trees from late March to mid-April.",
+      "website": "https://odawaracastle.com/",
+      "stampLocation": "On the first floor of the keep.",
+      "lastChecked": "2026-12-25"
+    },
     "sources": [
       {
         "title": "Odawara Castle — Wikipedia",
@@ -2310,6 +2319,31 @@
         "title": "小田原城 — Wikipedia (Japanese)",
         "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%9F%8E",
         "accessed": "2026-12-05"
+      },
+      {
+        "title": "天守閣 — Odawara Castle (official site)",
+        "url": "https://odawaracastle.com/castlepark/tennsyukaku/",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "チケット — Odawara Castle (official site)",
+        "url": "https://odawaracastle.com/ticket/",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "交通アクセス — Odawara Castle (official site)",
+        "url": "https://odawaracastle.com/access/",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "花 — Odawara Castle (official site)",
+        "url": "https://odawaracastle.com/flower/",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "よくある質問 (stamp location) — Odawara City",
+        "url": "https://www.city.odawara.kanagawa.jp/faq/msection.php?msec_id=114",
+        "accessed": "2026-12-25"
       }
     ]
   }

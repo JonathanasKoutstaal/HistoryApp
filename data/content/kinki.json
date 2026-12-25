@@ -1228,7 +1228,7 @@
         "type": "siege",
         "title": "Another Iba attack",
         "description": "While Rokkaku Sadayori is campaigning in the north, the Iba attack once more. The deputy he left behind deals with them.",
-        "note": "The deputy is named 後藤左衛門.",
+        "note": "The deputy is named Gotō (後藤左衛門).",
         "conflict": {
           "war": "Iba revolt",
           "attackers": [{ "side": "Iba" }],
@@ -1896,7 +1896,7 @@
           "attackers": [
             {
               "side": "Kamakura shogunate",
-              "commanders": ["Aso Harutoki", "大仏家時", "Nagasaki Takasada"],
+              "commanders": ["Aso Harutoki", "Osaragi (大仏家時)", "Nagasaki Takasada"],
               "strength": "About 25,000 (modern estimate)"
             }
           ],
@@ -2045,7 +2045,7 @@
         "Walls of rough stones, said to be by the Anō masons of Ōmi",
         "Staggered and box-shaped gateways",
         "Roof tiles from the same moulds as tiles of Himeji Castle",
-        "Seen above the clouds from 立雲峡 on the hill opposite"
+        "Seen above the clouds from the Ritsuunkyō gorge on the hill opposite"
       ]
     },
     "holders": [
@@ -2351,7 +2351,7 @@
         "date": { "year": 1868 },
         "type": "change-of-control",
         "title": "Handed to the new government",
-        "description": "The domain submits to an army under 西園寺公望 and hands over the castle.",
+        "description": "The domain submits to an army under Saionji Kinmochi and hands over the castle.",
         "note": "No fighting is mentioned."
       },
       {
@@ -2877,6 +2877,14 @@
         "description": "The keep is covered in scaffolding while its roofs and walls are repaired. It reopens on 27 March 2015."
       }
     ],
+    "visiting": {
+      "access": "20 min on foot from Himeji Station (JR or Sanyō), or by Shinki bus from the north exit to Ōtemon-mae, then 5 min on foot.",
+      "openingHours": "9:00–17:00 (last entry 16:00). Closed 29 and 30 December.",
+      "admission": "Adults ¥2,500, residents of Himeji ¥1,000, under 18 free.",
+      "website": "https://www.himejicastle.jp/",
+      "stampLocation": "At the entrance of the castle’s management office.",
+      "lastChecked": "2026-12-25"
+    },
     "sources": [
       {
         "title": "Himeji Castle — Wikipedia",
@@ -2887,6 +2895,16 @@
         "title": "姫路城 — Wikipedia (Japanese)",
         "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%9F%8E",
         "accessed": "2026-12-05"
+      },
+      {
+        "title": "姫路城 (official site)",
+        "url": "https://www.himejicastle.jp/",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "スタンプ設置場所などの変更一覧 (2026-11-02) — Japan Castle Foundation",
+        "url": "https://jokaku.jp/wp-content/uploads/2026/11/2f31ff9910672a08b8d2955d7b230ad1.pdf",
+        "accessed": "2026-12-25"
       }
     ]
   },
@@ -2996,7 +3014,7 @@
         "date": { "year": 1862 },
         "type": "other",
         "title": "Murder of the chief retainer",
-        "description": "Samurai loyal to the emperor kill the chief retainer 森主税 at the castle."
+        "description": "Samurai loyal to the emperor kill the chief retainer Mori Chikara at the castle."
       },
       {
         "date": { "year": 1872 },
@@ -3220,12 +3238,12 @@
         "date": { "year": 1600 },
         "type": "siege",
         "title": "Attack before Sekigahara",
-        "description": "The lord, Honda Toshimasa, is away with Tokugawa Ieyasu. Troops sent by Ishida Mitsunari attack the castle, and his cousin 本多正広 drives them off.",
-        "note": "Told only briefly. The town names a different attacker, 松蔵重政.",
+        "description": "The lord, Honda Toshimasa, is away with Tokugawa Ieyasu. Troops sent by Ishida Mitsunari attack the castle, and his cousin drives them off.",
+        "note": "Told only briefly. The town names a different attacker (松蔵重政).",
         "conflict": {
           "war": "Sekigahara campaign",
           "attackers": [{ "side": "Western army (sent by Ishida Mitsunari)" }],
-          "defenders": [{ "side": "Honda (eastern army)", "commanders": ["本多正広"] }],
+          "defenders": [{ "side": "Honda (eastern army)", "commanders": ["Honda (本多正広)"] }],
           "outcome": "held"
         }
       },
