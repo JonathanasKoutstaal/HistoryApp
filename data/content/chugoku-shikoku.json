@@ -2276,7 +2276,7 @@
       },
       {
         "date": { "year": 1523 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Mōri Motonari",
         "description": "Motonari becomes head of the clan and enters the castle."
       },
@@ -2323,7 +2323,7 @@
       },
       {
         "date": { "year": 1591 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Move to Hiroshima",
         "description": "Terumoto moves to Hiroshima Castle, and Kōriyama loses its role.",
         "note": "A letter of 1594 shows that it was still kept up."
@@ -3782,7 +3782,7 @@
       },
       {
         "date": { "year": 1608 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Takatora moves away",
         "description": "Takatora receives Iga and Ise. Takayoshi stays behind at Imabari.",
         "note": "Other sources give 1609."
@@ -4801,7 +4801,7 @@
       },
       {
         "date": { "year": 1575 },
-        "type": "change-of-control",
+        "type": "other",
         "title": "Saionji Nobuhisa",
         "description": "Nobuhisa moves in."
       },
